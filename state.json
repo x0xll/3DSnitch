@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T04:04:00Z",
+  "last_run": "2026-11-29T08:14:24Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -115,7 +115,7 @@
     },
     "MeltyPlayer/MeltyTool": {
       "relevant": true,
-      "description": "\u0411\u0430\u0433\u0430\u0442\u043e\u0444\u0443\u043d\u043a\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0438\u0439 \u0456\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442 \u0434\u043b\u044f \u043f\u0435\u0440\u0435\u0433\u043b\u044f\u0434\u0443 \u0442\u0430 \u0432\u0438\u043b\u0443\u0447\u0435\u043d\u043d\u044f \u0456\u0433\u0440\u043e\u0432\u0438\u0445 \u0440\u0435\u0441\u0443\u0440\u0441\u0456\u0432 \u0437 \u0440\u0456\u0437\u043d\u0438\u0445 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 Nintendo 3DS, N64, GameCube \u0442\u0430 \u041f\u041a."
+      "description": "A multi-functional tool for viewing and extracting game resources from various platforms, including Nintendo 3DS, N64, GameCube, and PC."
     },
     "Universal-Team/db": {
       "relevant": true,
@@ -239,7 +239,7 @@
     },
     "better-devils/netpass": {
       "relevant": true,
-      "description": "NetPass \u2014 \u0446\u0435 homebrew-\u0434\u043e\u0434\u0430\u0442\u043e\u043a \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS, \u044f\u043a\u0438\u0439 \u0434\u043e\u0437\u0432\u043e\u043b\u044f\u0454 \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0447\u0430\u043c \u043e\u0442\u0440\u0438\u043c\u0443\u0432\u0430\u0442\u0438 StreetPass-\u043f\u043e\u0432\u0456\u0434\u043e\u043c\u043b\u0435\u043d\u043d\u044f \u0447\u0435\u0440\u0435\u0437 \u0456\u043d\u0442\u0435\u0440\u043d\u0435\u0442 \u0443 \u0432\u0456\u0440\u0442\u0443\u0430\u043b\u044c\u043d\u0438\u0445 \u043b\u043e\u043a\u0430\u0446\u0456\u044f\u0445."
+      "description": "NetPass is a homebrew application for the Nintendo 3DS console that allows users to receive StreetPass data over the internet in virtual locations."
     },
     "Tweebbo/gopenguin-3ds": {
       "relevant": true,
@@ -555,7 +555,7 @@
     },
     "Faveing2/th06-3ds-native": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0434\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457 \u0433\u0440\u0438 Touhou 6 (The Embodiment of Scarlet Devil) \u043d\u0430 Nintendo 3DS \u0437 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f\u043c \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0438 Citro3d."
+      "description": "A native port of the Touhou 6 (The Embodiment of Scarlet Devil) PC decompilation for the Nintendo 3DS using the Citro3d library."
     },
     "tayyab3245/game-stash": {
       "relevant": true,
@@ -639,7 +639,7 @@
     },
     "suniimartens/starred-repos": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043e\u0441\u043e\u0431\u0438\u0441\u0442\u0438\u0439 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0456\u0439 \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0447\u0430 \u0434\u043b\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u043e\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u044f \u0442\u0430 \u043e\u0440\u0433\u0430\u043d\u0456\u0437\u0430\u0446\u0456\u0457 \u0441\u043f\u0438\u0441\u043a\u0443 \u0437\u0456\u0440\u043a\u043e\u0432\u0438\u0445 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0456\u0457\u0432 \u043d\u0430 GitHub."
+      "description": "A personal GitHub repository used to automatically update and organize a user's list of starred repositories."
     },
     "joshbirnholz/dual-screen": {
       "relevant": true,
@@ -915,11 +915,11 @@
     },
     "isaiahboland-dotcom/Carnivores-Rust-Rewrite-and-ConsolePorts": {
       "relevant": true,
-      "description": "\u041f\u0435\u0440\u0435\u043f\u0438\u0441\u0443\u0432\u0430\u043d\u043d\u044f \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u043e\u0457 \u0433\u0440\u0438 Carnivores 2 \u043c\u043e\u0432\u043e\u044e Rust \u0456\u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u043f\u043e\u0440\u0442\u0438\u0440\u0443\u0432\u0430\u043d\u043d\u044f \u043d\u0430 \u0440\u0456\u0437\u043d\u0456 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0438, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 \u043d\u0430 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS \u0442\u0430 Wii U."
+      "description": "A Rust rewrite of the classic game Carnivores 2 with multi-platform port support, including for the Nintendo 3DS and Wii U consoles."
     },
     "z88kat/ZangbandTK": {
       "relevant": true,
-      "description": "ZangbandTK \u2014 \u0446\u0435 \u043a\u0440\u043e\u0441\u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u043d\u0430 roguelike \u0433\u0440\u0430 \u043d\u0430 \u0431\u0430\u0437\u0456 Angband \u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 Nintendo DS \u0442\u0430 3DS."
+      "description": "ZangbandTK is a cross-platform roguelike game based on Angband with support for Nintendo DS and 3DS consoles."
     },
     "KoyFC/FriedProjectManager": {
       "relevant": true,
@@ -2915,7 +2915,7 @@
     },
     "mrgrantham/SAKBox": {
       "relevant": true,
-      "description": "SAKBox \u2014 \u0446\u0435 \u043c\u043e\u043d\u043e\u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0456\u0439 \u043d\u0430 \u0431\u0430\u0437\u0456 Bazel \u0434\u043b\u044f C++ \u043f\u0440\u043e\u0454\u043a\u0442\u0456\u0432, \u0449\u043e \u043c\u0456\u0441\u0442\u0438\u0442\u044c \u0443\u0442\u0438\u043b\u0456\u0442\u0438 \u0442\u0430 \u0456\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u0438 \u0434\u043b\u044f \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0438 \u0437\u0430\u0441\u0442\u043e\u0441\u0443\u043d\u043a\u0456\u0432 \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 Nintendo 3DS \u0442\u0430 DS \u0437\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u043e\u044e devkitPro."
+      "description": "SAKBox is a Bazel-based C++ monorepo providing utilities and development tools for Nintendo 3DS and DS console applications using devkitPro."
     },
     "Raihwy3/eyes-of-gold": {
       "relevant": true,
@@ -3375,7 +3375,7 @@
     },
     "zerofrip/TWL-HD": {
       "relevant": true,
-      "description": "TWL-HD \u2014 \u0446\u0435 \u0435\u043a\u0441\u043f\u0435\u0440\u0438\u043c\u0435\u043d\u0442\u0430\u043b\u044c\u043d\u0438\u0439 \u0444\u0440\u0435\u0439\u043c\u0432\u043e\u0440\u043a \u0432\u0438\u0441\u043e\u043a\u043e\u0457 \u0440\u043e\u0437\u0434\u0456\u043b\u044c\u043d\u043e\u0457 \u0437\u0434\u0430\u0442\u043d\u043e\u0441\u0442\u0456 \u0434\u043b\u044f \u0437\u0430\u043f\u0443\u0441\u043a\u0443 \u0456\u0433\u043e\u0440\u044c Nintendo DS \u043d\u0430 Nintendo 3DS \u0437\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u043e\u044e \u043f\u0435\u0440\u0435\u0445\u043e\u043f\u043b\u0435\u043d\u043d\u044f GXFIFO \u0442\u0430 citro3d."
+      "description": "TWL-HD is an experimental high-resolution framework for running Nintendo DS games on the Nintendo 3DS using GXFIFO interception and citro3d."
     },
     "Nikolaj-Kjaer-Lanng/3Dsolsystem": {
       "relevant": false,
@@ -5403,7 +5403,7 @@
     },
     "masong0508-lab/mandex": {
       "relevant": true,
-      "description": "Mandex \u2014 \u0446\u0435 \u0433\u0440\u0430 \u0432 \u0441\u0442\u0438\u043b\u0456 Angry Birds \u0456\u0437 \u0432\u043e\u043a\u0441\u0435\u043b\u044c\u043d\u043e\u044e \u0441\u0438\u0441\u0442\u0435\u043c\u043e\u044e \u0440\u0443\u0439\u043d\u0443\u0432\u0430\u043d\u044c \u0442\u0430 \u043f\u043e\u0440\u0442\u0438\u0440\u0443\u0432\u0430\u043d\u043d\u044f\u043c \u043d\u0430 Nintendo 3DS."
+      "description": "Mandex is an Angry Birds-style game featuring a voxel destruction system and a Nintendo 3DS port."
     },
     "FurryLilManChild/MSR-nx": {
       "relevant": true,
@@ -6299,7 +6299,7 @@
     },
     "gibletto/mvc2-naomi-dc": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 Marvel vs. Capcom 2 \u0437 \u0430\u0440\u043a\u0430\u0434\u043d\u043e\u0457 \u0441\u0438\u0441\u0442\u0435\u043c\u0438 NAOMI \u0442\u0430 Sega Dreamcast \u0434\u043b\u044f Nintendo 3DS, Windows, Linux, PSP \u0442\u0430 MiSTer."
+      "description": "An unofficial port of Marvel vs. Capcom 2 from the Sega NAOMI and Dreamcast systems to the Nintendo 3DS, Windows, Linux, PSP, and MiSTer platforms."
     },
     "SolRaze/trey": {
       "relevant": true,
@@ -6455,7 +6455,7 @@
     },
     "infosecanalyst-creator/goldbox-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u0440\u0456\u0434\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0456\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0440\u0443\u0448\u0456\u044f SSI Gold Box \u0434\u043b\u044f New Nintendo 3DS, \u043f\u0440\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0439 \u0434\u043b\u044f \u0437\u0430\u043f\u0443\u0441\u043a\u0443 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u0438\u0445 \u0440\u043e\u043b\u044c\u043e\u0432\u0438\u0445 \u0456\u0433\u043e\u0440."
+      "description": "A native port of the SSI Gold Box classic RPG game engine for the New Nintendo 3DS."
     },
     "Octoblimp/PixelRacing-3DS": {
       "relevant": true,
@@ -6723,7 +6723,7 @@
     },
     "infosecanalyst-creator/exult-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u043e\u0440\u0442 \u0456\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0440\u0443\u0448\u0456\u044f Exult \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New Nintendo 3DS, \u043f\u0440\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0439 \u0434\u043b\u044f \u0437\u0430\u043f\u0443\u0441\u043a\u0443 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u043e\u0457 \u0440\u043e\u043b\u044c\u043e\u0432\u043e\u0457 \u0433\u0440\u0438 Ultima VII."
+      "description": "A port of the Exult game engine for the New Nintendo 3DS, designed to run the classic role-playing game Ultima VII."
     },
     "wyrmbound/showdown-3ds": {
       "relevant": true,
@@ -6747,7 +6747,7 @@
     },
     "infosecanalyst-creator/fs2-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u043e\u0440\u0442 \u043a\u043e\u0441\u043c\u0456\u0447\u043d\u043e\u0433\u043e \u0441\u0438\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0430 FreeSpace 2 (fs2_open) \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New Nintendo 3DS, \u0449\u043e \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u043e\u0432\u0443\u0454 \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u0438\u0439 \u043a\u0430\u0441\u0442\u043e\u043c\u043d\u0438\u0439 \u0440\u0435\u043d\u0434\u0435\u0440\u0435\u0440 picaGL."
+      "description": "A port of the space combat simulator FreeSpace 2 (fs2_open) for the New Nintendo 3DS console, utilizing a custom picaGL renderer."
     },
     "infosecanalyst-creator/uqm-3ds": {
       "relevant": true,
@@ -6775,15 +6775,15 @@
     },
     "infosecanalyst-creator/csb-3ds": {
       "relevant": true,
-      "description": "\u0424\u0440\u043e\u043d\u0442\u0435\u043d\u0434 \u0434\u043b\u044f \u0456\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0440\u0443\u0448\u0456\u044f CSBwin, \u0430\u0434\u0430\u043f\u0442\u043e\u0432\u0430\u043d\u0438\u0439 \u0434\u043b\u044f \u0437\u0430\u043f\u0443\u0441\u043a\u0443 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u0438\u0445 \u0440\u043e\u043b\u044c\u043e\u0432\u0438\u0445 \u0456\u0433\u043e\u0440 Dungeon Master \u0442\u0430 Chaos Strikes Back \u043d\u0430 \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0456\u0439 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New 3DS."
+      "description": "A frontend for the CSBwin game engine ported to the New 3DS, allowing users to play classic role-playing games like Dungeon Master and Chaos Strikes Back."
     },
     "infosecanalyst-creator/ja2-3ds": {
       "relevant": true,
-      "description": "\u041d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0456\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0440\u0443\u0448\u0456\u044f Jagged Alliance 2 Stracciatella \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New 3DS \u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u0434\u0432\u043e\u0445 \u0435\u043a\u0440\u0430\u043d\u0456\u0432, \u043a\u0435\u0440\u0443\u0432\u0430\u043d\u043d\u044f \u0441\u0442\u0438\u043b\u0443\u0441\u043e\u043c \u0442\u0430 \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e\u044e \u0456\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0456\u0439\u043d\u043e\u044e \u043f\u0430\u043d\u0435\u043b\u043b\u044e."
+      "description": "An unofficial port of the Jagged Alliance 2 Stracciatella game engine for the New Nintendo 3DS console, featuring dual-screen support, stylus controls, and a custom information panel."
     },
     "infosecanalyst-creator/fallout-ce-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0456\u0433\u0440\u043e\u0432\u0438\u0445 \u0440\u0443\u0448\u0456\u0457\u0432 Fallout 1 \u0442\u0430 Fallout 2 Community Edition \u0434\u043b\u044f \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u043e\u0457 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New Nintendo 3DS."
+      "description": "An unofficial port of the Fallout 1 and Fallout 2 Community Edition game engines specifically for the New Nintendo 3DS handheld console."
     },
     "finthetechguy/Tuxchange": {
       "relevant": true,
@@ -7387,7 +7387,7 @@
     },
     "infosecanalyst-creator/openxcom-3ds": {
       "relevant": true,
-      "description": "OpenXcom-3ds \u2014 \u0446\u0435 \u043f\u043e\u0440\u0442 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u043e\u0457 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0456\u0447\u043d\u043e\u0457 \u0433\u0440\u0438 X-COM: UFO Defense \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 \u0440\u043e\u0434\u0438\u043d\u0438 New 3DS."
+      "description": "OpenXcom-3ds is a port of the classic strategy game X-COM: UFO Defense specifically designed for the New 3DS family of consoles."
     },
     "gemenis2324-web/wave-dash-3dssss": {
       "relevant": true,
@@ -7403,7 +7403,7 @@
     },
     "infosecanalyst-creator/starfleet2-3ds": {
       "relevant": true,
-      "description": "\u0424\u0440\u043e\u043d\u0442\u0435\u043d\u0434 \u043d\u0430 \u0431\u0430\u0437\u0456 DOSBox-3DS \u0434\u043b\u044f \u0433\u0440\u0438 Star Fleet II: Krellan Commander, \u0430\u0434\u0430\u043f\u0442\u043e\u0432\u0430\u043d\u0438\u0439 \u0434\u043b\u044f \u0434\u0432\u043e\u0445 \u0435\u043a\u0440\u0430\u043d\u0456\u0432 \u0442\u0430 \u0441\u0435\u043d\u0441\u043e\u0440\u043d\u043e\u0433\u043e \u043a\u0435\u0440\u0443\u0432\u0430\u043d\u043d\u044f \u043d\u0430 New 3DS XL."
+      "description": "A DOSBox-3DS frontend and adaptation of the game Star Fleet II: Krellan Commander, tailored for dual screens and touch controls on the New 3DS XL."
     },
     "gemenis2324-web/wave-dash-3ds": {
       "relevant": true,
@@ -7523,7 +7523,7 @@
     },
     "infosecanalyst-creator/micropolis-3ds": {
       "relevant": true,
-      "description": "Micropolis-3ds \u2014 \u0446\u0435 \u043f\u043e\u0440\u0442 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u043e\u0457 \u043c\u0456\u0441\u0442\u043e\u0431\u0443\u0434\u0456\u0432\u043d\u043e\u0457 \u0433\u0440\u0438 Micropolis (SimCity) \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New 3DS, \u043e\u043f\u0442\u0438\u043c\u0456\u0437\u043e\u0432\u0430\u043d\u0438\u0439 \u043f\u0456\u0434 \u043e\u0431\u0438\u0434\u0432\u0430 \u0435\u043a\u0440\u0430\u043d\u0438 \u0442\u0430 \u0441\u0442\u0435\u0440\u0435\u043e\u0441\u043a\u043e\u043f\u0456\u0447\u043d\u0435 3D."
+      "description": "Micropolis-3ds is a port of the classic city-building game Micropolis (SimCity) for the Nintendo 3DS console."
     },
     "ihaveamac/pyctr": {
       "relevant": true,
@@ -7767,7 +7767,7 @@
     },
     "infosecanalyst-creator/opensgolf-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u043e\u0440\u0442 \u0432\u0456\u0434\u043a\u0440\u0438\u0442\u043e\u0433\u043e \u0456\u0433\u0440\u043e\u0432\u043e\u0433\u043e \u0440\u0443\u0448\u0456\u044f OpenSGolf \u0434\u043b\u044f \u0433\u0440\u0438 Sid Meier\u2019s SimGolf \u043d\u0430 \u043a\u043e\u043d\u0441\u043e\u043b\u044c New Nintendo 3DS \u0456\u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u0441\u0442\u0438\u043b\u0443\u0441\u0430 \u0442\u0430 \u0441\u0442\u0435\u0440\u0435\u043e\u0441\u043a\u043e\u043f\u0438\u0447\u043d\u043e\u0433\u043e 3D."
+      "description": "A port of the open-source SimGolf game engine (OpenSGolf) for the New Nintendo 3DS, featuring stylus controls and stereoscopic 3D support."
     },
     "j-v/Project-3DS": {
       "relevant": true,
@@ -8255,7 +8255,7 @@
     },
     "nibbles517/pmd-red-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 Pok\u00e9mon Mystery Dungeon: Red Rescue Team \u0434\u043b\u044f Nintendo 3DS, \u044f\u043a\u0438\u0439 \u043f\u0440\u0430\u0446\u044e\u0454 \u0431\u0435\u0437\u043f\u043e\u0441\u0435\u0440\u0435\u0434\u043d\u044c\u043e \u043d\u0430 \u043f\u0440\u043e\u0446\u0435\u0441\u043e\u0440\u0456 ARM11."
+      "description": "A native port of Pok\u00e9mon Mystery Dungeon: Red Rescue Team for the Nintendo 3DS that runs directly on the ARM11 processor."
     },
     "Darknesstate/Pokemon-Save-Editor": {
       "relevant": true,
@@ -9731,7 +9731,7 @@
     },
     "unowncollectables/Pokemon-Black2-White2-New3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0456\u0433\u043e\u0440 Pok\u00e9mon Black 2 \u0442\u0430 White 2, \u0440\u043e\u0437\u0440\u043e\u0431\u043b\u0435\u043d\u0438\u0439 \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New 3DS \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0456 \u0457\u0445\u043d\u044c\u043e\u0457 \u0434\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457."
+      "description": "A native port of Pok\u00e9mon Black 2 and White 2 developed specifically for the New 3DS console based on their decompilation."
     },
     "BIOHAZARDFM/fluxer3ds1": {
       "relevant": true,
@@ -9847,7 +9847,7 @@
     },
     "sl4m3d/miinoraOS": {
       "relevant": true,
-      "description": "MiiNoraOS \u2014 \u0446\u0435 \u043f\u043e\u0432\u043d\u043e\u0446\u0456\u043d\u043d\u0430 \u043e\u043f\u0435\u0440\u0430\u0446\u0456\u0439\u043d\u0430 \u0441\u0438\u0441\u0442\u0435\u043c\u0430, \u0440\u043e\u0437\u0440\u043e\u0431\u043b\u0435\u043d\u0430 \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u0456\u0433\u0440\u043e\u0432\u043e\u0457 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Old Nintendo 3DS."
+      "description": "MiiNoraOS is a custom operating system designed specifically for the Old Nintendo 3DS console."
     },
     "Rankacrosssalvage/Autodesk-3ds-Max-Full-Version-Desktop": {
       "relevant": false,
@@ -10919,7 +10919,7 @@
     },
     "Cheeenxiii/mh3u-decomp": {
       "relevant": true,
-      "description": "Cheeenxiii/mh3u-decomp \u2014 \u0446\u0435 \u043f\u0440\u043e\u0454\u043a\u0442 \u0434\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457 \u0433\u0440\u0438 Monster Hunter 3 Ultimate \u0434\u043b\u044f \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u043e\u0457 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS."
+      "description": "A source code decompilation project for the Nintendo 3DS game Monster Hunter 3 Ultimate."
     },
     "isaacbholm1-svg/3dscannerios": {
       "relevant": false,
@@ -10935,7 +10935,7 @@
     },
     "Nathan1188101/3DS-EDOG-SIM": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u0440\u043e\u0454\u043a\u0442 \u0434\u043e\u043c\u0430\u0448\u043d\u044c\u043e\u0433\u043e \u0440\u043e\u0437\u0440\u043e\u0431\u043d\u0438\u043a\u0430 \u0434\u043b\u044f \u043f\u043e\u0440\u0442\u0443\u0432\u0430\u043d\u043d\u044f \u0456\u043d\u0442\u0435\u0440\u0430\u043a\u0442\u0438\u0432\u043d\u043e\u0457 \u0441\u0438\u043c\u0443\u043b\u044f\u0446\u0456\u0457 Evolutionary Dynamics on Graphs (EDOG) \u0437 \u041f\u041a \u043d\u0430 Nintendo 3DS \u0437\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u043e\u044e devkitPro \u0442\u0430 libctru."
+      "description": "A homebrew project porting the Evolutionary Dynamics on Graphs (EDOG) interactive simulation from PC to the Nintendo 3DS using devkitPro and libctru."
     },
     "BIOHAZARDFM/Fluxer3DS": {
       "relevant": true,
@@ -10971,7 +10971,7 @@
     },
     "TT-Emulator/TT-Emulator": {
       "relevant": true,
-      "description": "TT-Emulator \u2014 \u0446\u0435 Windows-\u0434\u043e\u0434\u0430\u0442\u043e\u043a \u0437 \u0432\u0456\u0434\u043a\u0440\u0438\u0442\u0438\u043c \u043a\u043e\u0434\u043e\u043c (libretro \u0444\u0440\u043e\u043d\u0442\u0435\u043d\u0434), \u044f\u043a\u0438\u0439 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u0443\u0454 \u0435\u043c\u0443\u043b\u044f\u0446\u0456\u044e \u0440\u0456\u0437\u043d\u0438\u0445 \u0456\u0433\u0440\u043e\u0432\u0438\u0445 \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 GBA, GB, GBC, NDS \u0442\u0430 Nintendo 3DS."
+      "description": "TT-Emulator is an open-source Windows libretro frontend application that supports emulating various video game consoles, including Game Boy, GBA, NDS, and the Nintendo 3DS."
     },
     "Wabyu/Mindustry-3ds-": {
       "relevant": true,
@@ -11095,7 +11095,7 @@
     },
     "MajorLOL/ClaudeGG": {
       "relevant": true,
-      "description": "Claude GG \u2014 \u0446\u0435 \u0444\u043e\u0440\u043a \u043f\u0440\u043e\u0435\u043a\u0442\u0443 Pok\u00e9mon Automation \u0434\u043b\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0437\u0430\u0446\u0456\u0457 \u0456\u0433\u043e\u0440 \u043d\u0430 \u0440\u0456\u0437\u043d\u0438\u0445 \u043a\u043e\u043d\u0441\u043e\u043b\u044f\u0445 \u0437 \u0456\u043d\u0442\u0435\u0433\u0440\u043e\u0432\u0430\u043d\u0438\u043c \u0448\u0442\u0443\u0447\u043d\u0438\u043c \u0456\u043d\u0442\u0435\u043b\u0435\u043a\u0442\u043e\u043c Claude \u0442\u0430 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e Nintendo 3DS \u0447\u0435\u0440\u0435\u0437 Wi-Fi."
+      "description": "Claude GG is a fork of the Pok\u00e9mon Automation project designed for game automation on various consoles, featuring integrated AI via Claude and Wi-Fi support for the Nintendo 3DS."
     },
     "strawberaraa/citra_colonycount": {
       "relevant": false,
@@ -11219,7 +11219,7 @@
     },
     "klifetvskill-afk/NitroKick": {
       "relevant": true,
-      "description": "NitroKick \u2014 \u0446\u0435 homebrew-\u0433\u0440\u0430 (\u0430\u0432\u0442\u043e\u0444\u0443\u0442\u0431\u043e\u043b \u043d\u0430 \u043a\u0448\u0442\u0430\u043b\u0442 Rocket League Sideswipe) \u0434\u043b\u044f Nintendo 3DS / 2DS \u0456\u0437 \u0432\u043b\u0430\u0441\u043d\u0438\u043c\u0438 \u043c\u043e\u0434\u0435\u043b\u044f\u043c\u0438, \u0444\u0456\u0437\u0438\u043a\u043e\u044e, \u0430\u0440\u0435\u043d\u0430\u043c\u0438 \u0442\u0430 \u043c\u0443\u043b\u044c\u0442\u0438\u0444\u043e\u0440\u043c\u0430\u0442\u043d\u0438\u043c\u0438 \u0437\u043c\u0430\u0433\u0430\u043d\u043d\u044f\u043c\u0438."
+      "description": "NitroKick is a homebrew project collection for the Nintendo 3DS and 2DS family, including an auto-football game resembling Rocket League Sideswipe, NeonDash, and the action game Umbra."
     },
     "yoshi3110/HoloRoom": {
       "relevant": true,
@@ -11299,7 +11299,7 @@
     },
     "JuuPiero/OpenGL-3DS": {
       "relevant": true,
-      "description": "OpenGL3DS \u2014 \u0446\u0435 \u0440\u0435\u0430\u043b\u0456\u0437\u0430\u0446\u0456\u044f OpenGL \u0434\u043b\u044f homebrew \u043d\u0430 Nintendo 3DS, \u044f\u043a\u0430 \u043f\u0440\u0430\u0446\u044e\u0454 \u043f\u043e\u0432\u0435\u0440\u0445 GPU PICA200 \u0437\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u043e\u044e \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0438 citro3d."
+      "description": "OpenGL3DS is an OpenGL implementation for Nintendo 3DS homebrew that runs on top of the PICA200 GPU using citro3d."
     },
     "PESI3D/topology-3dsmax": {
       "relevant": false,
@@ -11311,7 +11311,7 @@
     },
     "catman-hugo/scalenote-app": {
       "relevant": true,
-      "description": "\u041b\u043e\u043a\u0430\u043b\u044c\u043d\u0438\u0439 \u0437\u0430\u0441\u0442\u043e\u0441\u0443\u043d\u043e\u043a \u0434\u043b\u044f \u043d\u043e\u0442\u0430\u0442\u043e\u043a \u0437 \u0431\u043b\u043e\u0447\u043d\u0438\u043c \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440\u043e\u043c, \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u0440\u0443\u043a\u043e\u043f\u0438\u0441\u043d\u043e\u0433\u043e \u0432\u0432\u043e\u0434\u0443 \u0442\u0430 \u043a\u0430\u043b\u0435\u043d\u0434\u0430\u0440\u0435\u043c, \u044f\u043a\u0438\u0439 \u0437\u0431\u0435\u0440\u0456\u0433\u0430\u0454 \u0434\u0430\u043d\u0456 \u0443 \u0437\u0432\u0438\u0447\u0430\u0439\u043d\u0438\u0445 \u0444\u0430\u0439\u043b\u0430\u0445 Markdown."
+      "description": "A local note-taking application with a block editor, handwriting support, and a calendar that stores data in Markdown files."
     },
     "Yota1430/MyLuma3DS": {
       "relevant": true,
@@ -11343,7 +11343,7 @@
     },
     "nibbles517/sa3-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0434\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457 \u0433\u0440\u0438 Sonic Advance 3 (sa3) \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS, \u044f\u043a\u0438\u0439 \u0432\u0438\u043a\u043e\u043d\u0443\u0454 \u043a\u043e\u0434 \u0431\u0435\u0437\u043f\u043e\u0441\u0435\u0440\u0435\u0434\u043d\u044c\u043e \u043d\u0430 \u043f\u0440\u043e\u0446\u0435\u0441\u043e\u0440\u0456 ARM11 \u0431\u0435\u0437 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f \u0435\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0430 GBA."
+      "description": "A native port and decompilation of the game Sonic Advance 3 for the Nintendo 3DS, running directly on the ARM11 processor without a GBA emulator."
     },
     "ogumaza/sppwav": {
       "relevant": true,
@@ -11351,11 +11351,11 @@
     },
     "davzzzd/Stadium2-n3ds": {
       "relevant": true,
-      "description": "\u0420\u0456\u0434\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 Pok\u00e9mon Stadium 2 \u0437 N64 \u0434\u043b\u044f New Nintendo 3DS \u0437\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u043e\u044e \u0441\u0442\u0430\u0442\u0438\u0447\u043d\u043e\u0457 \u0440\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457."
+      "description": "A native port of Pok\u00e9mon Stadium 2 from the Nintendo 64 for the New Nintendo 3DS using static recompilation."
     },
     "micahnalder14-ship-it/Pokemon-Unbound-3DS": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 Pok\u00e9mon Unbound \u0434\u043b\u044f Nintendo 3DS \u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u0434\u0432\u043e\u0445 \u0435\u043a\u0440\u0430\u043d\u0456\u0432, \u044f\u043a\u0438\u0439 \u0441\u0442\u0432\u043e\u0440\u044e\u0454 \u043e\u043a\u0440\u0435\u043c\u0438\u0439 \u0437\u0430\u0441\u0442\u043e\u0441\u0443\u043d\u043e\u043a \u0434\u043b\u044f HOME Menu."
+      "description": "A port of the ROM hack Pok\u00e9mon Unbound for the Nintendo 3DS that features dual-screen support and installs as a standalone app on the HOME Menu."
     },
     "KaykCaputo/Whats3DS": {
       "relevant": true,
@@ -11399,7 +11399,7 @@
     },
     "JuuPiero/ThreeDS": {
       "relevant": true,
-      "description": "ThreeDS \u2014 \u0446\u0435 \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0430 3D-\u0433\u0440\u0430\u0444\u0456\u043a\u0438 \u0434\u043b\u044f homebrew \u043d\u0430 Nintendo 3DS, \u043d\u0430\u043f\u0438\u0441\u0430\u043d\u0430 \u043d\u0430 C++17 \u0437 API \u0437\u0430 \u043f\u043e\u0434\u043e\u0431\u043e\u044e three.js \u0442\u0430 \u043f\u043e\u0431\u0443\u0434\u043e\u0432\u0430\u043d\u0430 \u043f\u043e\u0432\u0435\u0440\u0445 Opengl3DS."
+      "description": "ThreeDS is a C++17 3D graphics library for Nintendo 3DS homebrew featuring a three.js-like API built on top of Opengl3DS."
     },
     "danimesq/ImpossibleEngine": {
       "relevant": true,
@@ -11428,6 +11428,86 @@
     "TernaryOx805175/Yo-kai-Watch-3DS-No-Outlines-Codes": {
       "relevant": true,
       "description": "A modding project providing cheat codes to remove outlines in Yo-kai Watch games on the Nintendo 3DS."
+    },
+    "snake759494/ex-troopers-3ds-korean-patch": {
+      "relevant": true,
+      "description": "An unofficial Korean language patch for the Nintendo 3DS action shooter game E.X. Troopers (Japanese version)."
+    },
+    "GLITCHKISS/unlinker": {
+      "relevant": true,
+      "description": "A Python tool to unpack and decode the LINKDATA archives from the Nintendo 3DS game Hyrule Warriors Legends into categorized individual game assets."
+    },
+    "SimplySasha/3dsexgame": {
+      "relevant": true,
+      "description": "A Nintendo 3DS homebrew project repository named 3dsexgame."
+    },
+    "AveyCole/cirrus-3ds": {
+      "relevant": true,
+      "description": "Cirrus is a weather app homebrew port for the Nintendo 3DS and New 2DS XL featuring a living sky, procedural soundscape, and Open-Meteo forecasts."
+    },
+    "AveyCole/faded-signal": {
+      "relevant": true,
+      "description": "A hazy, tape-worn polysynth and groovebox homebrew application for the New 3DS and New 2DS XL."
+    },
+    "dunianaya/gameportal": {
+      "relevant": false,
+      "description": "An interactive retro and modern video game portal built with Three.js that showcases 25 game consoles, including the Nintendo 3DS, via web-based streaming and emulation links."
+    },
+    "mrOt4/babel-recomp": {
+      "relevant": true,
+      "description": "A native static-recompilation port of the SNES game Illusion of Gaia for multiple platforms, including the Nintendo 3DS."
+    },
+    "sakuteck/3Dshogi": {
+      "relevant": true,
+      "description": "A 3D Shogi (Japanese chess) game application for the Nintendo 3DS featuring online multiplayer support."
+    },
+    "ladianegadelha26-arch/DekUI-Switch": {
+      "relevant": true,
+      "description": "DekUI-Switch (also known as Raika Azahar) is an open-source Nintendo 3DS emulator designed to run on the Nintendo Switch."
+    },
+    "harvy1997/nds_to_3ds_cias": {
+      "relevant": true,
+      "description": "A command-line tool written in Rust that converts Nintendo DS (.nds) ROMs into individual CIA forwarders for the Nintendo 3DS HOME menu, utilizing nds-bootstrap."
+    },
+    "Angle-Brackets/UprisingRecompiled": {
+      "relevant": true,
+      "description": "A native source-code recompilation project that brings the Nintendo 3DS game Kid Icarus: Uprising to PC (Windows, macOS, Linux/Steam Deck) and the Nintendo Switch."
+    },
+    "imprezatech13/ee": {
+      "relevant": true,
+      "description": "Brickplate 2013 is a single-player blocky baseplate sandbox homebrew game for the Nintendo 3DS."
+    },
+    "3devann-lab/ShopBrew": {
+      "relevant": true,
+      "description": "ShopBrew is a homebrew app store and title manager for the Nintendo 3DS featuring an eShop-style UI, stereoscopic 3D elements, and FBI-level title management capabilities."
+    },
+    "meerok/YT3D": {
+      "relevant": true,
+      "description": "YT3D is an unofficial video streaming client application for the Nintendo 3DS paired with a local Python helper server that transcodes media on demand."
+    },
+    "kommit/RagingLoopRE": {
+      "relevant": true,
+      "description": "An unofficial web and Nintendo 3DS port of the visual novel game Raging Loop."
+    },
+    "Kondodude778/Twilight-princess-redux-TP-N3DS-PORT-": {
+      "relevant": true,
+      "description": "A native New Nintendo 3DS source port project of The Legend of Zelda: Twilight Princess based on Dusklight and the Twilight Princess decompilation."
+    },
+    "natsukielxd-cloud/butterscotch-Port-R36s-clon": {
+      "relevant": false,
+      "description": "Butterscotch is an open-source re-implementation of GameMaker: Studio's runner in C, allowing GameMaker games to be played on various unsupported platforms."
+    },
+    "Alsainz1/geometrydash-gamecube": {
+      "relevant": false,
+      "description": "A demake and port of Geometry Dash for the Nintendo GameCube."
+    },
+    "Yello4/rsdkv5u-ios": {
+      "relevant": false,
+      "description": "An iOS port of the RSDKv5U Retro Engine decompilation, allowing users to play games like Sonic Mania and Sonic Origins data packs on iOS devices."
+    },
+    "samuelaji/pemrosesan-citra-mri": {
+      "relevant": false,
+      "description": ""
     }
   }
 }
