@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T03:44:26Z",
+  "last_run": "2026-11-29T03:51:14Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -3991,7 +3991,7 @@
     },
     "FlamingDoritos/Metal-Max-4-Claude-translation": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u0440\u043e\u0454\u043a\u0442 \u043c\u043e\u0434\u0438\u0444\u0456\u043a\u0430\u0446\u0456\u0457 \u0434\u043b\u044f \u0430\u043d\u0433\u043b\u043e\u043c\u043e\u0432\u043d\u043e\u0433\u043e \u043f\u0435\u0440\u0435\u043a\u043b\u0430\u0434\u0443 \u0433\u0440\u0438 Metal Max 4: The Diva of Moonlight \u043d\u0430 Nintendo 3DS."
+      "description": "A ROM hacking and translation project aimed at bringing the Nintendo 3DS game Metal Max 4: The Diva of Moonlight into English."
     },
     "janakaron/eternum": {
       "relevant": true,
@@ -11391,7 +11391,7 @@
     },
     "danimesq/RustMultiConsoleFoundation": {
       "relevant": true,
-      "description": "RustMultiConsoleFoundation \u2014 \u0446\u0435 \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0430 \u0434\u043b\u044f \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0438 \u0456\u0433\u043e\u0440 \u043d\u0430 Rust, \u0440\u043e\u0437\u0440\u0430\u0445\u043e\u0432\u0430\u043d\u0430 \u043d\u0430 \u0440\u0456\u0437\u043d\u0456 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0438, \u0432\u043a\u043b\u044e\u0447\u043d\u043e \u0437 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u0438\u043c\u0438 \u043a\u043e\u043d\u0441\u043e\u043b\u044f\u043c\u0438."
+      "description": "A cross-platform game development library written in Rust targeting various platforms, including classic video game consoles."
     },
     "danimesq/StreetChavesRust": {
       "relevant": true,
