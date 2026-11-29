@@ -188,7 +188,7 @@ New releases:
 
 If several releases were published, write ONE combined "release_summary" for all of them; never repeat the same sentence per release. If release notes add nothing beyond the commit changes, keep "release_summary" very short.
 
-Write the text values of "what_it_is", "what_changed" and "release_summary" in Ukrainian. Keep project names, file names, version numbers and technical terms (e.g. homebrew, CFW, CIA, 3DSX) in their original form.
+Write the text values of "what_it_is", "what_changed" and "release_summary" in English. Keep project names, file names, version numbers and technical terms (e.g. homebrew, CFW, CIA, 3DSX) in their original form.
 
 Reply with ONLY a JSON object:
 {{"relevant": true/false, "what_it_is": "1-2 sentence description of the project", "what_changed": "1-2 sentence plain-language summary of the recent changes", "release_summary": "short summary of release notes, or empty string if no release"}}"""
