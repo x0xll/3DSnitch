@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T03:53:07Z",
+  "last_run": "2026-11-29T04:04:00Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -1971,7 +1971,7 @@
     },
     "gonzalo-araoz/SV3DS-releases": {
       "relevant": true,
-      "description": "SV3DS \u2014 \u0446\u0435 \u043d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u043f\u043e\u043f\u0443\u043b\u044f\u0440\u043d\u043e\u0433\u043e \u0441\u0438\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0430 \u0444\u0435\u0440\u043c\u0438 Stardew Valley \u0434\u043b\u044f \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u043e\u0457 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS \u0443 \u0444\u043e\u0440\u043c\u0430\u0442\u0430\u0445 .3dsx \u0442\u0430 .cia."
+      "description": "SV3DS is an unofficial port of the popular farm simulation game Stardew Valley for the Nintendo 3DS handheld console, distributed in .3dsx and .cia formats."
     },
     "ztdd2018/AutodeskCleaner": {
       "relevant": false,
@@ -11424,6 +11424,10 @@
     "CitrateNetwork/citrate-studio": {
       "relevant": false,
       "description": "Citrate Studio \u2014 \u0446\u0435 \u0440\u0456\u0434\u043d\u0438\u0439 \u0434\u0435\u0441\u043a\u0442\u043e\u043f\u043d\u0438\u0439 \u0434\u043e\u0434\u0430\u0442\u043e\u043a \u043d\u0430 Rust \u0442\u0430 Slint \u0434\u043b\u044f \u043a\u0435\u0440\u0443\u0432\u0430\u043d\u043d\u044f AI-\u0430\u0433\u0435\u043d\u0442\u0430\u043c\u0438 \u0442\u0430 \u043f\u0435\u0440\u0435\u0433\u043b\u044f\u0434\u0443 \u0434\u043e\u0442\u0440\u0438\u043c\u0430\u043d\u043d\u044f \u043f\u043e\u043b\u0456\u0442\u0438\u043a\u0438 \u0431\u0435\u0437\u043f\u0435\u043a\u0438 \u0432 \u043c\u0435\u0440\u0435\u0436\u0456 Citrate Network."
+    },
+    "TernaryOx805175/Yo-kai-Watch-3DS-No-Outlines-Codes": {
+      "relevant": true,
+      "description": "A modding project providing cheat codes to remove outlines in Yo-kai Watch games on the Nintendo 3DS."
     }
   }
 }
