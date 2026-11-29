@@ -277,15 +277,15 @@ def main():
             f"🎮 <b>{e(full_name)}</b>",
             e(state["repos"][full_name]["description"]),
             "",
-            f"<b>Зміни:</b> {e(result.get('what_changed', ''))}",
+            f"<b>Changes:</b> {e(result.get('what_changed', ''))}",
         ]
         rel_summary = e(result.get("release_summary", ""))
         if len(new_releases) == 1:
             r = new_releases[0]
-            lines.append(f"\n🚀 <b>Нова версія {e(r['tag_name'])}</b>: {rel_summary}")
+            lines.append(f"\n🚀 <b>New Version {e(r['tag_name'])}</b>: {rel_summary}")
             lines.append(r["html_url"])
         elif len(new_releases) > 1:
-            lines.append(f"\n🚀 <b>Нові версії ({len(new_releases)})</b>: {rel_summary}")
+            lines.append(f"\n🚀 <b>New Versions ({len(new_releases)})</b>: {rel_summary}")
             for r in new_releases[:10]:
                 url = html.escape(r["html_url"], quote=True)
                 lines.append(f'• <a href="{url}">{e(r["tag_name"])}</a>')
