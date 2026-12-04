@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T04:37:00Z",
+  "last_run": "2026-12-04T09:30:43Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -735,7 +735,7 @@
     },
     "EstebanPdN/dusklight-3ds": {
       "relevant": true,
-      "description": "Dusklight-3ds is an experimental native port of Twilight Princess for the New Nintendo 3DS, built using the Dusklight engine and game de-compilation."
+      "description": "Dusklight-3ds is an experimental native port of Zelda: Twilight Princess for the New Nintendo 3DS, built using the Dusklight engine and game de-compilation."
     },
     "DiogoPCS/AI-Agentic-3DSAMS-Div1": {
       "relevant": false,
@@ -1851,11 +1851,11 @@
     },
     "folium-app/Folium": {
       "relevant": true,
-      "description": "Folium \u2014 \u0446\u0435 \u0431\u0430\u0433\u0430\u0442\u043e\u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u043d\u0438\u0439 \u0434\u043e\u0434\u0430\u0442\u043e\u043a-\u0435\u043c\u0443\u043b\u044f\u0442\u043e\u0440 \u0434\u043b\u044f \u043f\u0440\u0438\u0441\u0442\u0440\u043e\u0457\u0432 Apple, \u044f\u043a\u0438\u0439 \u0434\u043e\u0437\u0432\u043e\u043b\u044f\u0454 \u0433\u0440\u0430\u0442\u0438 \u0432 \u0456\u0433\u0440\u0438 \u0437 retro-\u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 \u0442\u0430 \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u0438\u0445 \u0441\u0438\u0441\u0442\u0435\u043c, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 Nintendo 3DS \u0442\u0430 DS."
+      "description": "Folium is a multi-platform emulator application for Apple devices that allows users to play games from retro consoles and handheld systems, including the Nintendo 3DS and DS."
     },
     "folium-app/Cytrus": {
       "relevant": true,
-      "description": "Cytrus \u2014 \u0446\u0435 \u0435\u043c\u0443\u043b\u044f\u0442\u043e\u0440 Nintendo 3DS, \u0437\u0430\u0441\u043d\u043e\u0432\u0430\u043d\u0438\u0439 \u043d\u0430 \u043f\u0440\u043e\u0454\u043a\u0442\u0456 Azahar \u0442\u0430 \u043e\u0440\u0438\u0433\u0456\u043d\u0430\u043b\u044c\u043d\u043e\u043c\u0443 \u0435\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0456 Citra."
+      "description": "Cytrus is a Nintendo 3DS emulator based on the Azahar project and the original Citra emulator."
     },
     "ankushKun/3dsFM": {
       "relevant": true,
@@ -4171,7 +4171,7 @@
     },
     "codescv/psx3ds": {
       "relevant": true,
-      "description": "PSX3DS \u2014 \u0446\u0435 \u0435\u043c\u0443\u043b\u044f\u0442\u043e\u0440 \u043f\u0435\u0440\u0448\u043e\u0457 PlayStation (PSX), \u043e\u043f\u0442\u0438\u043c\u0456\u0437\u043e\u0432\u0430\u043d\u0438\u0439 \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS \u0437 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f\u043c ARM11v6K Dynarec JIT \u0442\u0430 \u0430\u043f\u0430\u0440\u0430\u0442\u043d\u043e\u0433\u043e \u043f\u0440\u0438\u0441\u043a\u043e\u0440\u0435\u043d\u043d\u044f PICA200."
+      "description": "PSX3DS is a PlayStation 1 (PSX) emulator optimized specifically for the Nintendo 3DS console using an ARM11v6K Dynarec JIT and PICA200 hardware acceleration."
     },
     "Im-Monee/galaxyctr-beta": {
       "relevant": true,
@@ -4771,7 +4771,7 @@
     },
     "CrowbarDS/Half-Life-NDS-Port": {
       "relevant": true,
-      "description": "An unofficial port of the classic 1998 game Half-Life and its expansions for the Nintendo DS, DSi, and Nintendo 3DS family of systems."
+      "description": "An unofficial port of the 1998 classic game Half-Life and its expansions tailored for Nintendo handheld systems including the DS, DSi, and Nintendo 3DS family."
     },
     "ZHDreamer/InputRedirectionClient-Swift": {
       "relevant": true,
@@ -6299,7 +6299,7 @@
     },
     "gibletto/mvc2-naomi-dc": {
       "relevant": true,
-      "description": "An unofficial port of Marvel vs. Capcom 2 from Sega NAOMI and Dreamcast to the Nintendo 3DS, Windows, Linux, PSP, and MiSTer platforms."
+      "description": "An unofficial port of Marvel vs. Capcom 2 from Sega NAOMI and Dreamcast to multiple platforms, including the Nintendo 3DS, Windows, Linux, and PSP."
     },
     "SolRaze/trey": {
       "relevant": true,
@@ -9731,7 +9731,7 @@
     },
     "unowncollectables/Pokemon-Black2-White2-New3ds": {
       "relevant": true,
-      "description": "A native Nintendo 3DS port of Pok\u00e9mon Black 2 and White 2 based on game decompilation."
+      "description": "A native Nintendo 3DS port of Pok\u00e9mon Black 2 and White 2 based on game decompilation, specifically targeted for the New 3DS hardware."
     },
     "BIOHAZARDFM/fluxer3ds1": {
       "relevant": true,
@@ -10083,7 +10083,7 @@
     },
     "ApacheThunder/nrioTool": {
       "relevant": true,
-      "description": "ApacheThunder/nrioTool \u2014 \u0446\u0435 \u0456\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442 \u0434\u043b\u044f \u0434\u0430\u043c\u043f\u0443 \u043f\u0440\u0438\u0445\u043e\u0432\u0430\u043d\u0438\u0445 \u0441\u0435\u043a\u0446\u0456\u0439 SRL-ROM \u0437 \u043a\u0430\u0440\u0442\u0440\u0438\u0434\u0436\u0456\u0432 N-Card \u0442\u0430 \u0457\u0445\u043d\u0456\u0445 \u043a\u043b\u043e\u043d\u0456\u0432 (\u0442\u0430\u043a\u0438\u0445 \u044f\u043a DS-Linker \u0442\u0430 NeoFlash MK5) \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 Nintendo DS, DSi \u0442\u0430 3DS."
+      "description": "nrioTool is a utility designed for dumping and managing hidden SRL-ROM sections from N-Card flashcarts and their clones across Nintendo DS, DSi, and 3DS systems."
     },
     "struktured-labs/bis": {
       "relevant": true,
@@ -10439,7 +10439,7 @@
     },
     "kickofline/fallout-forecast-clients": {
       "relevant": true,
-      "description": "A collection of alternative clients and tools for the Fallout Forecast Open Protocol, featuring development support for the Nintendo 3DS, Android, and other devices."
+      "description": "A collection of alternative clients and tools for the Fallout Forecast Open Protocol, featuring support for the Nintendo 3DS, Android, and other platforms."
     },
     "wmtechpr/gpSP_3ds": {
       "relevant": true,
@@ -10819,7 +10819,7 @@
     },
     "v-man92-commits/DSPicoDrive": {
       "relevant": true,
-      "description": "DSPicoDrive is a homebrew application for Nintendo DS and DSi consoles that uses DSpico hardware to turn the console into a USB mass storage device with Wi-Fi disk image mounting capabilities."
+      "description": "DSPicoDrive is a homebrew application for Nintendo DS and DSi consoles that interfaces with DSpico hardware for USB mass storage and Wi-Fi disk image mounting."
     },
     "dodosiiii/FlashGamesHub-Data": {
       "relevant": true,
@@ -11087,7 +11087,7 @@
     },
     "scarletnx/amberlith": {
       "relevant": true,
-      "description": "Amberlith is a multi-platform testing and benchmarking program used to compare the behavior of consoles and emulators, with builds available for the Nintendo 3DS in 3DSX format."
+      "description": "Amberlith is a multi-platform testing and benchmarking program designed to compare console and emulator behavior, featuring builds for the Nintendo 3DS in 3DSX format."
     },
     "comaro-sudo/MMBN-Decomp": {
       "relevant": true,
@@ -12039,7 +12039,7 @@
     },
     "publidmlan/ir3ds": {
       "relevant": true,
-      "description": "A cross-platform client (GUI and CLI) written in Rust for Luma3DS's Input Redirection feature, allowing users to control a Nintendo 3DS using a mouse, keyboard, or game controller."
+      "description": "A cross-platform Rust client (GUI and CLI) for Luma3DS's Input Redirection feature that allows controlling a Nintendo 3DS using a keyboard, mouse, or game controller."
     },
     "ellmiraatt/Tugas-Pengolahan-Citra-Video": {
       "relevant": false,
@@ -12359,7 +12359,7 @@
     },
     "journalrobrew/robrewupdate": {
       "relevant": true,
-      "description": "RoBrew is an online homebrew game for the Nintendo 3DS that enables players to construct environments, script them using Lua, and play together."
+      "description": "RoBrew is an online homebrew game for the Nintendo 3DS that allows players to build environments, script them using Lua, and play together."
     },
     "sethfrnz33-droid/BrickBase": {
       "relevant": true,
@@ -12695,7 +12695,7 @@
     },
     "kerobero0311/homebrew-station": {
       "relevant": true,
-      "description": "Homebrew Station is a French static website and guide providing setup instructions and an up-to-date catalog of homebrew tools for various Nintendo consoles, including the 3DS, Switch, Wii U, DSi, DS, and Wii."
+      "description": "Homebrew Station is a French static website and guide providing setup instructions and an up-to-date catalog of homebrew tools for various Nintendo consoles, including the 3DS."
     },
     "faqro/wiistero": {
       "relevant": true,
@@ -12823,7 +12823,7 @@
     },
     "creator1116/n-gon-3ds": {
       "relevant": true,
-      "description": "A standalone homebrew port of the 2D physics rogue-lite platformer shooter n-gon specifically for the New Nintendo 3DS XL."
+      "description": "A standalone homebrew port of the 2D physics rogue-lite platformer shooter n-gon for the New Nintendo 3DS XL."
     },
     "andresdvx/poket-reader": {
       "relevant": true,
@@ -12831,11 +12831,11 @@
     },
     "RealBloxs/Autoclicker-3ds": {
       "relevant": true,
-      "description": "An autoclicker utility designed for the Nintendo 3DS console."
+      "description": "An autoclicker utility designed specifically for the Nintendo 3DS console."
     },
     "WarriorCrystal/Inviz3Dmals": {
       "relevant": true,
-      "description": "An unofficial native port of the PSP game Invizimals for the New Nintendo 3DS, utilizing a static recompiler and runtime tools to build an installable .cia file."
+      "description": "An unofficial native port of the PSP game Invizimals for the New Nintendo 3DS, using a static recompiler and runtime tools to build an installable .cia file."
     },
     "Tru3onYT/Randomon-by-Tru3": {
       "relevant": true,
@@ -12843,7 +12843,7 @@
     },
     "unowncollectables/Serious-Sam-New3ds": {
       "relevant": true,
-      "description": "A native New Nintendo 3DS port of Serious Sam Classic: The First Encounter, designed to run on real hardware using user-supplied .gro game data."
+      "description": "A native port of Serious Sam Classic: The First Encounter for the New Nintendo 3DS, designed to run on real hardware."
     },
     "magicdongson/lantern": {
       "relevant": true,
@@ -12987,7 +12987,7 @@
     },
     "NoSkillTimbs/Oot-mod-studio": {
       "relevant": true,
-      "description": "A Windows desktop tool for creating and managing mods for The Legend of Zelda: Ocarina of Time across multiple platforms including the Nintendo 3DS."
+      "description": "A Windows desktop tool designed for creating and managing mods for The Legend of Zelda: Ocarina of Time across multiple platforms, including the Nintendo 3DS."
     },
     "dltmdgh0423/3dst-lab-site": {
       "relevant": false,
@@ -13156,6 +13156,46 @@
     "citrahidayat96/citrahidayat96": {
       "relevant": false,
       "description": "A personal GitHub profile repository for user citrahidayat96, highlighting web development, serverless notes, and tech stack preferences."
+    },
+    "wat-suzuki/mono3ds-rgds": {
+      "relevant": true,
+      "description": "A custom firmware and hobby experiment project that brings a lightweight 3DS emulator build (Azahar) to the RG DS handheld console."
+    },
+    "pocket-nexus/pocket-typegpu": {
+      "relevant": true,
+      "description": "A cross-compilation toolchain and runtime bringing TypeGPU TypeScript shaders and compute to legacy consoles including the Nintendo 3DS, PS3, Vita, and PSP."
+    },
+    "sp00nznet/clamshell": {
+      "relevant": true,
+      "description": "Clamshell is a browser-based build of the Azahar Nintendo 3DS emulator, compiled with Emscripten to run homebrew .3dsx files directly in web pages."
+    },
+    "SHMH-MCPs/max-mcp-releases": {
+      "relevant": false,
+      "description": "An MCP server plug-in for Autodesk 3ds Max that allows AI assistants to interact with open 3D scenes."
+    },
+    "MarshMeadowAlt/FPA-Theme-For-3DS-backup": {
+      "relevant": true,
+      "description": "A custom HOME Menu theme modification designed for the Nintendo 3DS console."
+    },
+    "kielpease/MaxToBlender": {
+      "relevant": false,
+      "description": "A system and script to convert 3ds Max files with V-Ray materials and scenes into Blender format."
+    },
+    "philfostervfx/Philly-Arcade": {
+      "relevant": true,
+      "description": "Philly Arcade is a native homebrew collection of arcade games (Flappy Philly, Philly Stack, and Philly Sweeper) built specifically for the Nintendo 3DS using citro3d, featuring stereoscopic 3D, touch controls, and chiptune music."
+    },
+    "152562627/pcb-insight-glcm-hog-svm": {
+      "relevant": false,
+      "description": "An academic prototype for automated PCB defect inspection using GLCM, HOG, and SVM classification."
+    },
+    "Super-Chama/esp32-citra": {
+      "relevant": true,
+      "description": "A firmware and Web Bluetooth control project that brings the Citra emulator mascot to a palm-sized ESP32 hardware cube with a color screen."
+    },
+    "2522510021-CitraYuliarti/CitraY33": {
+      "relevant": true,
+      "description": "CitraY33 is a fork or derivative of the Citra Nintendo 3DS emulator."
     }
   }
 }
