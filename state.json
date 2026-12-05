@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-05T11:32:24Z",
+  "last_run": "2026-12-05T19:55:45Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -239,7 +239,7 @@
     },
     "better-devils/netpass": {
       "relevant": true,
-      "description": "NetPass is a homebrew application for the Nintendo 3DS console that allows users to receive StreetPass data over the internet."
+      "description": "NetPass is a homebrew application for the Nintendo 3DS console that enables users to receive StreetPass data over the internet."
     },
     "Tweebbo/gopenguin-3ds": {
       "relevant": true,
@@ -1247,7 +1247,7 @@
     },
     "mgeuddlyii/3ds-ai-agent-tool": {
       "relevant": true,
-      "description": "A homebrew application for the New Nintendo 3DS family of consoles that acts as an AI agent with voice input, chat capabilities, and an integrated offline game guide."
+      "description": "A homebrew application for the New Nintendo 3DS family that provides an AI agent with voice input, chat capabilities, and an offline game guide."
     },
     "Karolynaz/devil-3ds": {
       "relevant": true,
@@ -3683,7 +3683,7 @@
     },
     "citracker/CITracker": {
       "relevant": true,
-      "description": "CITracker \u0446\u0435 \u0432\u0435\u0431\u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430 \u0434\u043b\u044f \u0432\u0456\u0434\u0441\u0442\u0435\u0436\u0435\u043d\u043d\u044f \u0441\u0442\u0430\u0442\u0443\u0441\u0456\u0432 \u0441\u0443\u043c\u0456\u0441\u043d\u043e\u0441\u0442\u0456 \u0456\u0433\u043e\u0440 \u0434\u043b\u044f \u0435\u043c\u0443\u043b\u044f\u0442\u043e\u0440\u0430 Nintendo 3DS Citra."
+      "description": "CITracker is a web platform for tracking game compatibility statuses for the Nintendo 3DS emulator Citra."
     },
     "47alanlima-hub/citra": {
       "relevant": false,
@@ -3979,7 +3979,7 @@
     },
     "davidabejon/3DSpotify": {
       "relevant": true,
-      "description": "\u041d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043a\u043b\u0456\u0454\u043d\u0442 Spotify \u0434\u043b\u044f \u043f\u043e\u0440\u0442\u0430\u0442\u0438\u0432\u043d\u043e\u0457 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS, \u044f\u043a\u0438\u0439 \u0434\u043e\u0437\u0432\u043e\u043b\u044f\u0454 \u0448\u0443\u043a\u0430\u0442\u0438 \u0442\u0430 \u0432\u0456\u0434\u0442\u0432\u043e\u0440\u044e\u0432\u0430\u0442\u0438 \u043c\u0443\u0437\u0438\u043a\u0443."
+      "description": "3DSpotify is an unofficial Spotify client for the Nintendo 3DS handheld console, allowing users to search for and play music."
     },
     "kiitkaet/3ds-homebrew": {
       "relevant": true,
@@ -4039,7 +4039,7 @@
     },
     "Dr-Wily/pretendo-LAN": {
       "relevant": true,
-      "description": "Pretendo LAN \u2014 \u0446\u0435 \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u0438\u0439 \u0441\u0435\u0440\u0432\u0435\u0440 \u043c\u0435\u0440\u0435\u0436\u0456 Pretendo \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 Wii U \u0442\u0430 3DS, \u044f\u043a\u0438\u0439 \u0434\u043e\u0437\u0432\u043e\u043b\u044f\u0454 \u0433\u0440\u0430\u0442\u0438 \u0432 \u043c\u0435\u0440\u0435\u0436\u0456 \u0447\u0435\u0440\u0435\u0437 LAN \u0431\u0435\u0437 \u043f\u0456\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u043d\u044f \u0434\u043e \u0456\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u0443."
+      "description": "Pretendo LAN is a local network server for Pretendo on Wii U and 3DS consoles, enabling online multiplayer via LAN without an internet connection."
     },
     "phantomhaif/vc-warehouse-simulation": {
       "relevant": false,
@@ -4251,7 +4251,7 @@
     },
     "mk7re/MK7-Memory": {
       "relevant": true,
-      "description": "MK7-Memory is a collection of data structures and reverse engineering tools specifically for Mario Kart 7 on the Nintendo 3DS."
+      "description": "A collection of data structures and reverse engineering tools specifically for Mario Kart 7 on the Nintendo 3DS."
     },
     "andrefeeelipe/Cartucho": {
       "relevant": true,
@@ -4771,7 +4771,7 @@
     },
     "CrowbarDS/Half-Life-NDS-Port": {
       "relevant": true,
-      "description": "An unofficial port of the classic game Half-Life and its expansions tailored for Nintendo handheld consoles including the Nintendo DS, DSi, and Nintendo 3DS families."
+      "description": "An unofficial port of the classic game Half-Life and its expansions for Nintendo handheld consoles, including the Nintendo DS, DSi, and Nintendo 3DS."
     },
     "ZHDreamer/InputRedirectionClient-Swift": {
       "relevant": true,
@@ -7003,7 +7003,7 @@
     },
     "mrissaoussama/SaveTinker": {
       "relevant": true,
-      "description": "SaveTinker \u2014 \u0446\u0435 \u0434\u043e\u043c\u0430\u0448\u043d\u0456\u0439 \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440 \u0437\u0431\u0435\u0440\u0435\u0436\u0435\u043d\u044c \u0434\u043b\u044f Nintendo 3DS, Switch \u0442\u0430 PC, \u044f\u043a\u0438\u0439 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u043e\u0432\u0443\u0454 Lua-\u0441\u043a\u0440\u0438\u043f\u0442\u0438 \u0434\u043b\u044f \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u0438 \u0440\u0456\u0437\u043d\u0438\u0445 \u0456\u0433\u043e\u0440."
+      "description": "SaveTinker is a homebrew save editor for the Nintendo 3DS, Switch, and PC that uses Lua scripts to support various games."
     },
     "sgurjot017/PayFlow": {
       "relevant": false,
@@ -7531,7 +7531,7 @@
     },
     "Coleynorris/Console3DS": {
       "relevant": true,
-      "description": "A DIY handheld device based on the ESP32 featuring a touchscreen, buttons, and joystick, designed to act as a physical controller and bottom screen for the Azahar 3DS PC emulator."
+      "description": "A DIY handheld device based on the ESP32 designed to act as a physical controller and bottom screen for the Azahar 3DS PC emulator."
     },
     "Pierremoraes-ofc/pr_3dsound": {
       "relevant": false,
@@ -7799,7 +7799,7 @@
     },
     "zando95/CTR-3D": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 Crash Team Racing \u0434\u043b\u044f Nintendo 3DS, \u0441\u0442\u0432\u043e\u0440\u0435\u043d\u0438\u0439 \u043d\u0430 \u0431\u0430\u0437\u0456 \u0434\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457 \u043e\u0440\u0438\u0433\u0456\u043d\u0430\u043b\u044c\u043d\u043e\u0457 \u0433\u0440\u0438 \u0434\u043b\u044f PS1."
+      "description": "A port of Crash Team Racing for the Nintendo 3DS, based on the original PS1 game's decompilation."
     },
     "forgesquad32-max/Tilepuzzle": {
       "relevant": true,
@@ -8379,7 +8379,7 @@
     },
     "afsenovilla/Tombi-Decomp": {
       "relevant": true,
-      "description": "A decompilation and native port project of the classic PlayStation game Tombi! (Tomba!) with multi-platform support including the Nintendo 3DS."
+      "description": "A decompilation and native port project of the classic PlayStation game Tombi! (Tomba!) with multi-platform support, including a Nintendo 3DS version."
     },
     "sunkpoet-lang/mvc2-naomi-dc": {
       "relevant": true,
@@ -8899,7 +8899,7 @@
     },
     "Jellyfin-PG/RetroKit": {
       "relevant": true,
-      "description": "RetroKit is a WebAssembly-based emulation runtime environment that supports Nintendo 3DS emulation and other systems using EmulatorJS adapters."
+      "description": "RetroKit is a WebAssembly-based emulation runtime environment designed to support Nintendo 3DS emulation and other systems using EmulatorJS adapters."
     },
     "Jdiller-86/Jellyfin3DS": {
       "relevant": true,
@@ -9107,7 +9107,7 @@
     },
     "ReiKatari/STORM_3DS": {
       "relevant": true,
-      "description": "STORM 3DS is a hybrid Nintendo 3DS emulator for Android and Windows based on the Azahar core, Citra MMJ optimizations, and librashader."
+      "description": "STORM 3DS is a hybrid Nintendo 3DS emulator for Android and Windows built on the Azahar core, Citra MMJ optimizations, and librashader."
     },
     "roman-chencode1904b4/cad-3d-engineering-suite-autodesk-2026-autocad-revit-porta": {
       "relevant": false,
@@ -10995,7 +10995,7 @@
     },
     "bobik3760-sudo/Fixes-kvaslisa-port-for-3ds": {
       "relevant": true,
-      "description": "A Nintendo 3DS homebrew port of a game by bobik3760-sudo, adapted to utilize the handheld console's dual-screen hardware."
+      "description": "A Nintendo 3DS homebrew game port adapted to utilize the handheld console's dual-screen hardware."
     },
     "codewithmxm/MKW-3DS": {
       "relevant": true,
@@ -11211,7 +11211,7 @@
     },
     "rzkowskii/DC-3DS": {
       "relevant": true,
-      "description": "A project focused on creating native ports of classic Sega Dreamcast games to the Nintendo 3DS using reverse engineering and development libraries like libctru and citro3d."
+      "description": "A homebrew project focused on creating native ports of classic Sega Dreamcast games to the Nintendo 3DS using reverse engineering and development libraries like libctru and citro3d."
     },
     "vaibhavkapur/Payments-Infrastructure": {
       "relevant": false,
@@ -11515,7 +11515,7 @@
     },
     "bird-eater/Ao3-3ds2": {
       "relevant": true,
-      "description": "A Nintendo 3DS homebrew application that allows users to access and interact with the Archive of Our Own (AO3) fanfiction platform."
+      "description": "A Nintendo 3DS homebrew application designed to let users access and browse the Archive of Our Own (AO3) fanfiction platform directly from their handheld console."
     },
     "Haxixer/Getting_over_it_3ds": {
       "relevant": true,
@@ -11567,7 +11567,7 @@
     },
     "tristangnl/Circle-Pad-Pro-3ds-homebrew-example": {
       "relevant": true,
-      "description": "A homebrew example program and library for the Nintendo 3DS designed to help developers add Circle Pad Pro and New 3DS C-Stick input support to their projects."
+      "description": "A homebrew example program and library for the Nintendo 3DS that helps developers implement Circle Pad Pro and New 3DS C-Stick input support."
     },
     "AveyCole/FM13DS": {
       "relevant": true,
@@ -12351,7 +12351,7 @@
     },
     "MajorLOL/AIPlaysAll": {
       "relevant": true,
-      "description": "An automated controller input and Pok\u00e9mon Automation fork that supports multiple consoles, including the Nintendo 3DS, for automated gameplay and macros."
+      "description": "An automated controller input and Pok\u00e9mon Automation fork that provides automated gameplay, macros, and AI-driven tasks supporting multiple consoles including the Nintendo 3DS."
     },
     "goyagoya2986/Tricord-3rd": {
       "relevant": true,
@@ -12603,7 +12603,7 @@
     },
     "Jakewilla91/mua-3ds-port": {
       "relevant": true,
-      "description": "A project layout and porting skeleton for bringing the game Marvel: Ultimate Alliance from the Wii to the Nintendo 3DS."
+      "description": "A porting project and layout skeleton for bringing the game Marvel: Ultimate Alliance from the Wii to the Nintendo 3DS."
     },
     "open-southeners/RomTools": {
       "relevant": true,
@@ -12695,7 +12695,7 @@
     },
     "kerobero0311/homebrew-station": {
       "relevant": true,
-      "description": "Homebrew Station is a French static website and guide providing setup instructions and an up-to-date catalog of homebrew tools for various Nintendo consoles, including the 3DS."
+      "description": "Homebrew Station is a French static website and guide that provides setup instructions and an up-to-date catalog of homebrew tools for various Nintendo consoles, including the 3DS."
     },
     "faqro/wiistero": {
       "relevant": true,
@@ -13047,7 +13047,7 @@
     },
     "Hunter-Xuman/Modern-PM-Modstores": {
       "relevant": true,
-      "description": "An online repository of community-made mods for Paper Mario games that supports Nintendo 3DS via Universal Updater alongside Wii U and Switch."
+      "description": "An online repository and modstore for community-made Paper Mario game modifications that supports the Nintendo 3DS via Universal Updater alongside the Wii U and Switch."
     },
     "antu2010/DiiscordU": {
       "relevant": false,
@@ -13347,7 +13347,7 @@
     },
     "mchjcr/Pet3DS": {
       "relevant": true,
-      "description": "Pet3DS is a homebrew application for the Nintendo 3DS that brings animated desktop pets from VS Code Pets directly onto the system's HOME Menu."
+      "description": "Pet3DS is a homebrew application for the Nintendo 3DS that brings animated desktop pets onto the system's HOME Menu."
     },
     "DarknessMetal7/Pokedex-3DS-edition": {
       "relevant": true,
@@ -13403,7 +13403,7 @@
     },
     "sp00nznet/gibson-pocket-3ds": {
       "relevant": true,
-      "description": "GIBSON POCKET is a real SSH terminal homebrew application designed for the New 3DS, featuring a retro aesthetic, touch keyboard, and live system monitoring panels."
+      "description": "GIBSON POCKET is a retro-styled SSH terminal homebrew application designed specifically for the New 3DS, complete with a touch keyboard and live system monitoring."
     },
     "3Dstory/3Dstory-VC": {
       "relevant": false,
@@ -13443,7 +13443,7 @@
     },
     "snake759494/nobunaga-no-yabou-2-3ds-korean-patch": {
       "relevant": true,
-      "description": "An unofficial Korean translation patch for the Nintendo 3DS game Nobunaga's Ambition 2 (\u4fe1\u9577\u306e\u91ce\u671b2), translating historical events, menus, and graphics."
+      "description": "An unofficial Korean translation patch for the Nintendo 3DS game Nobunaga's Ambition 2, translating menus, historical events, and graphics."
     },
     "rust3ds/ctru-rs": {
       "relevant": true,
@@ -13455,7 +13455,7 @@
     },
     "flashporter/flxteroids": {
       "relevant": true,
-      "description": "FlxTeroids is a port of Adam Atomic's FlxTeroids game to the Nintendo 3DS, translated from ActionScript to C using FlashPorter."
+      "description": "FlxTeroids is a port of Adam Atomic's FlxTeroids game to the Nintendo 3DS, translated from ActionScript to C."
     },
     "flashporter/flxcollisions": {
       "relevant": true,
@@ -13467,15 +13467,15 @@
     },
     "flashporter/replaydemo": {
       "relevant": true,
-      "description": "Replay Demo is a Nintendo 3DS port of a Flash game by deadkidsong, translated from ActionScript to C using FlashPorter."
+      "description": "Replay Demo is a Nintendo 3DS port of a Flash game originally created by deadkidsong, translated from ActionScript to C."
     },
     "flashporter/ezplatformer": {
       "relevant": true,
-      "description": "A Nintendo 3DS port of Adam Atomic's platformer game EZPlatformer, translated from ActionScript to C using FlashPorter."
+      "description": "A Nintendo 3DS port of Adam Atomic's platformer game EZPlatformer, converted from ActionScript to C using FlashPorter."
     },
     "flashporter/flxbloom": {
       "relevant": true,
-      "description": "A Nintendo 3DS port of Adam Atomic's game FlxBloom, translated from ActionScript to C using FlashPorter."
+      "description": "A Nintendo 3DS port of Adam Atomic's game FlxBloom, translated from ActionScript to C."
     },
     "flashporter/flxblur": {
       "relevant": true,
@@ -13487,11 +13487,11 @@
     },
     "flashporter/kingdom": {
       "relevant": true,
-      "description": "A Nintendo 3DS port of the indie game Kingdom by noio, translated from ActionScript to C using FlashPorter."
+      "description": "A Nintendo 3DS port of the indie game Kingdom, translated from ActionScript to C."
     },
     "oledz-i/Hinoki": {
       "relevant": true,
-      "description": "Hinoki is an experimental emulator for iOS/iPadOS that combines PS Vita and Nintendo 3DS emulation into a single native app."
+      "description": "Hinoki is an experimental iOS/iPadOS emulator combining PS Vita and Nintendo 3DS emulation into a single native application."
     },
     "Nekosphere-Backup/Neko-s-Index-Backup-Fallback-Clone": {
       "relevant": false,
@@ -13516,6 +13516,206 @@
     "AbhiramUpadrashta/Citraplay": {
       "relevant": false,
       "description": "A modern media player application for macOS named Citraplay (formerly BubbleMac Player), designed to play various video and audio formats."
+    },
+    "mooki000/kanken-training-2-decomp": {
+      "relevant": true,
+      "description": "A work-in-progress matching decompilation project for the Nintendo 3DS game Kanken Training 2."
+    },
+    "ananaya-1972/3dsen-vr-windows-nes-emulator": {
+      "relevant": false,
+      "description": "A Windows virtual reality utility and NES emulator that converts supported NES games into 3D scenes for VR headsets."
+    },
+    "amonracdigal18/3dsen-pc-windows-nes-emulator": {
+      "relevant": false,
+      "description": "A PC emulator that renders NES games in 3D voxel scenes on Windows, unrelated to the Nintendo 3DS console."
+    },
+    "amonracdape-1980/3dsen-maker-windows-nes-emulator": {
+      "relevant": false,
+      "description": "3dSen Maker is a Windows PC NES emulator and 3D scene-making utility that lets users play compatible NES games in 3D and edit their depth and camera views."
+    },
+    "imanshirani/Cycles-for-3ds-max-feedback": {
+      "relevant": false,
+      "description": "A feedback and bug reporting repository for the Cycles rendering plugin in Autodesk 3ds Max."
+    },
+    "mkworldbigfan/Fruit-Tunes": {
+      "relevant": true,
+      "description": "Fruit-Tunes is a homebrew music player for the Nintendo 3DS designed as a feature-rich alternative to Nintendo 3DS Sound, supporting various audio formats, lyrics, and PC synchronization."
+    },
+    "Monta0127/hamdoku-3ds": {
+      "relevant": true,
+      "description": "Hamdoku is a Queens-style puzzle game for the Nintendo 3DS available in CIA and 3DSX formats, featuring bilingual support (English/Japanese) and signed in-app updates."
+    },
+    "Aniwyhy/3DS-TouchCentre": {
+      "relevant": true,
+      "description": "A homebrew application for the Nintendo 3DS and 2DS that allows the console to be used as a Wi-Fi trackpad, macro deck, and virtual game controller for Windows and macOS."
+    },
+    "GotazZ/Yo-Kai-Save-Editor-Releases": {
+      "relevant": true,
+      "description": "Yo-Kai Save Editor is a save editor application for the Nintendo 3DS, distributed in .3dsx and .cia formats."
+    },
+    "Oofmmou/server-3ds": {
+      "relevant": false,
+      "description": "An ambiguous repository with a placeholder description and generic file upload commits."
+    },
+    "ILIuIcIaI/ProjectDarkMoon": {
+      "relevant": true,
+      "description": "Project Dark Moon is an unofficial native Windows port of the Nintendo 3DS game Luigi's Mansion 2 that compiles a user's own cartridge dump to run on PC."
+    },
+    "4t59m4f784-creator/SMKSYNTH-Pocket-Studio": {
+      "relevant": true,
+      "description": "SMKSYNTH Pocket Studio is a portable synthesizer and sequencer homebrew application designed specifically for the New Nintendo 3DS XL."
+    },
+    "Monta0127/AuroraOS-FTPServer": {
+      "relevant": true,
+      "description": "An FTP server application for the Nintendo 3DS running under the AuroraOS homebrew environment, allowing wireless file transfers to and from the SD card."
+    },
+    "bogdanbegmat/OpenTraffic": {
+      "relevant": false,
+      "description": "An independent reimplementation of CityTraffic for Autodesk 3ds Max 2025 and 2027."
+    },
+    "thatCharlotte/Zoltraak": {
+      "relevant": true,
+      "description": "A game development library created for the Nintendo 3DS console."
+    },
+    "kindredgold/kindredgold-wifi-setup": {
+      "relevant": true,
+      "description": "A homebrew app for modded Nintendo 3DS and DSi consoles that copies the console's Wi-Fi firmware into a ROM for the Kindred Gold fan project to enable WPA2 support for Adventure Sync."
+    },
+    "flashporter/fearless": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of the game Fear Less! created using FlashPorter, running via 3DSX or CIA formats."
+    },
+    "flashporter/levelup": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of the game Level Up! by Duncan Saunders, translated from ActionScript to C using FlashPorter."
+    },
+    "flashporter/anodyne": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of the indie game Anodyne, created using the FlashPorter tool."
+    },
+    "flashporter/snailiad": {
+      "relevant": true,
+      "description": "Snailiad is a port of the game Snailiad to the Nintendo 3DS, translated from ActionScript to C using FlashPorter."
+    },
+    "flashporter/tilemapdemo": {
+      "relevant": true,
+      "description": "A homebrew game demo for the Nintendo 3DS that runs translated ActionScript code via FlashPorter."
+    },
+    "flashporter/mode": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of Adam Atomic's game \"Mode\", translated from ActionScript to C using FlashPorter."
+    },
+    "flashporter/canabalt": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of the classic indie game Canabalt, translated from ActionScript to C using FlashPorter."
+    },
+    "flashporter/splitscreen": {
+      "relevant": true,
+      "description": "A Nintendo 3DS homebrew port of a Flash ActionScript game generated using the FlashPorter tool."
+    },
+    "flashporter/blockscometh": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of the game The Blocks Cometh, translated from ActionScript to C using FlashPorter and packaged as 3DSX and CIA homebrew formats."
+    },
+    "flashporter/robotwantskitty": {
+      "relevant": true,
+      "description": "Robot Wants Kitty is a port of the Hamumu Software game for the Nintendo 3DS, translated from ActionScript to C using FlashPorter."
+    },
+    "flashporter/particlesdemo": {
+      "relevant": true,
+      "description": "A Nintendo 3DS homebrew game port of a Flash ActionScript project created using FlashPorter."
+    },
+    "flashporter/collisionsdemo": {
+      "relevant": true,
+      "description": "A Nintendo 3DS port of a Flash/ActionScript game called Collisions Demo, created using the FlashPorter tool and built for homebrew use."
+    },
+    "flashporter/savedemo": {
+      "relevant": true,
+      "description": "A Nintendo 3DS homebrew port of the game Save Demo, converted from ActionScript to C using FlashPorter."
+    },
+    "watermelonqfilms/Melon-motion": {
+      "relevant": true,
+      "description": "Melon-motion is a port of Alight Motion intended for the Nintendo 3DS homebrew format (3dsx)."
+    },
+    "toadharvard/amiipad": {
+      "relevant": true,
+      "description": "Amiipad is a homebrew application for CFW Nintendo Switch consoles that turns the console into a wireless Switch Pro Controller with virtual NFC amiibo support and a Wii U / 3DS-inspired user interface."
+    },
+    "Plazzzma/ezflash2-ds-manager": {
+      "relevant": true,
+      "description": "A Nintendo DS homebrew tool used to manage games and saves on an EZ-Flash II GBA flash cartridge directly from Slot-2 using a DS or DS Lite."
+    },
+    "Eitan1414/3Dii-u-Everywhere": {
+      "relevant": true,
+      "description": "An unofficial Android and Linux port of the 3Dii U project, which recompiles Nintendo 3DS software into Wii U applications."
+    },
+    "Tangozozo/ShinyForge": {
+      "relevant": true,
+      "description": "A 100% client-side web application that patches Pok\u00e9mon ROMs from generation 2 through 7 (including Nintendo 3DS titles like X/Y, ORAS, Sun/Moon, US/UM) to modify shiny encounter rates via legal assembly injection and binary patches."
+    },
+    "darrtheexplor/Project-2-PCV": {
+      "relevant": false,
+      "description": "A computer vision project for stereo camera measurement using Python, OpenCV, and NumPy to measure subject and object dimensions."
+    },
+    "mutiarasulistiani2000-afk/Pengenalan-Pola-Citra-Kunyit-dan-Temulawak": {
+      "relevant": false,
+      "description": ""
+    },
+    "joslinnn02/Pengolahan-Citra-Digital_Kelompok-6": {
+      "relevant": false,
+      "description": "A digital image processing project for water hyacinth segmentation using HSV color space and Genetic Algorithms in Python."
+    },
+    "RahardianAnanta01/deteksi-gambar": {
+      "relevant": false,
+      "description": "A computer vision and machine learning web application built with Streamlit for binary classification of shoe arrangement as neat or messy."
+    },
+    "Fu4di4chmd/KLASIFIKASI-CITRA": {
+      "relevant": false,
+      "description": "An image classification project using KNN and GLCM features to classify footwear organization as neat or messy."
+    },
+    "citrasutanto26/citrasutanto26": {
+      "relevant": false,
+      "description": "A personal GitHub profile repository for a full-stack generalist developer named Citra Sutanto."
+    },
+    "Puja528/Pengolahan-Citra-Digital": {
+      "relevant": false,
+      "description": "A digital image processing project created using Google Colab."
+    },
+    "citragunawan26/citragunawan26": {
+      "relevant": false,
+      "description": "A personal GitHub profile repository for a developer named Citra Gunawan focused on real-time collaboration tools and WebSocket backends."
+    },
+    "citraweber18/citraweber18": {
+      "relevant": false,
+      "description": "A personal GitHub profile repository for an open-source contributor focused on bug fixes and container optimization."
+    },
+    "XakiTooo/Citra-Studio": {
+      "relevant": false,
+      "description": "A local image and video processing editor web application built with Node.js and Vite."
+    },
+    "pavitaelita12-png/dashboard-citra-medis": {
+      "relevant": false,
+      "description": ""
+    },
+    "citrabrenner29/citrabrenner29": {
+      "relevant": false,
+      "description": "A personal profile or portfolio repository focusing on API design, webhook reliability, and OCaml development."
+    },
+    "Febrian-28/segmentasi-otsu-area-banjir-pada-citra-SAR": {
+      "relevant": false,
+      "description": "An image processing project implementing Mean Filter and Gaussian Filter experiments for flood area segmentation using Otsu Thresholding on SAR images."
+    },
+    "rizky1312kurniawan-pixel/pengolahan-citra": {
+      "relevant": false,
+      "description": "An image processing project unrelated to the Nintendo 3DS."
+    },
+    "rafiramdhani12/document_scanner": {
+      "relevant": false,
+      "description": "A document scanner application developed as a final project for an image processing course."
+    },
+    "DivSyanKa-DivaSyandaEka/Klasifikasi-Kematangan-1pisang-PCD-Project": {
+      "relevant": false,
+      "description": "A digital image processing university course project for classifying banana ripeness using HSV segmentation, GLCM feature extraction, and machine learning models in a Streamlit web app."
     }
   }
 }
