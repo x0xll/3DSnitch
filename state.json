@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T05:37:05Z",
+  "last_run": "2026-12-17T04:49:07Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -239,7 +239,7 @@
     },
     "better-devils/netpass": {
       "relevant": true,
-      "description": "NetPass is a homebrew application for the Nintendo 3DS console that allows users to receive StreetPass data over the internet."
+      "description": "NetPass is a homebrew application for the Nintendo 3DS console that enables users to receive StreetPass data over the internet."
     },
     "Tweebbo/gopenguin-3ds": {
       "relevant": true,
@@ -263,7 +263,7 @@
     },
     "isaiahboland-dotcom/FlashGame-Lego-Dino-Attack-3dsport": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u043a\u043b\u0430\u0441\u0438\u0447\u043d\u043e\u0457 Flash-\u0433\u0440\u0438 Lego Dino Attack \u0434\u043b\u044f Nintendo 3DS, \u0441\u0442\u0432\u043e\u0440\u0435\u043d\u0438\u0439 \u0437\u0430 \u0434\u043e\u043f\u043e\u043c\u043e\u0433\u043e\u044e devkitARM \u0442\u0430 \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a citro2d/citro3d."
+      "description": "An unofficial port of the classic Flash game Lego Dino Attack for the Nintendo 3DS, built using devkitARM and the citro2d/citro3d libraries."
     },
     "Mithweth/icebreaker-3ds": {
       "relevant": true,
@@ -499,7 +499,7 @@
     },
     "ankushKun/3dsDL": {
       "relevant": true,
-      "description": "A homebrew download application for the Nintendo 3DS intended as an alternative to FBI for downloading files via direct links and QR codes."
+      "description": "A homebrew download application for the Nintendo 3DS designed as an alternative to FBI for downloading files via direct links and QR codes."
     },
     "Ramanathan0310/DScord": {
       "relevant": true,
@@ -563,7 +563,7 @@
     },
     "ToolAssisted-run/chimera-core-azahar": {
       "relevant": true,
-      "description": "A Nintendo 3DS and New 3DS emulator core adapted from the Azahar Citra fork for the Chimera platform."
+      "description": "A Nintendo 3DS and New 3DS emulator core adapted from the Azahar Citra fork for the Chimera tool-assisted platform."
     },
     "markmcfuzz/HaloCE-Max-Toolkit": {
       "relevant": false,
@@ -791,7 +791,7 @@
     },
     "ponuno/WoW3DS": {
       "relevant": true,
-      "description": "WoW3DS \u2014 \u0446\u0435 \u043d\u0435\u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 World of Warcraft (Vanilla 1.12.1) \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 New Nintendo 3DS / New 2DS XL, \u043d\u0430\u043f\u0438\u0441\u0430\u043d\u0438\u0439 \u043d\u0430 C++ \u0437 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u0430\u043d\u043d\u044f\u043c devkitARM \u0442\u0430 libctru/citro3d."
+      "description": "WoW3DS is an unofficial port of World of Warcraft (Vanilla 1.12.1) for the New Nintendo 3DS and New 2DS XL consoles, developed in C++ using devkitARM and libctru/citro3d."
     },
     "OTPR26/OOT3DHud": {
       "relevant": true,
@@ -1283,7 +1283,7 @@
     },
     "joanjuz/Definitive-Randomizer": {
       "relevant": true,
-      "description": "An application designed for randomizing and modifying Pok\u00e9mon games across multiple platforms, including Nintendo 3DS, DS, and Switch."
+      "description": "An application designed for randomizing and modifying Pok\u00e9mon games across multiple platforms, including the Nintendo 3DS, DS, and Switch."
     },
     "Korimi01/Wardrobe": {
       "relevant": true,
@@ -2651,7 +2651,7 @@
     },
     "unowncollectables/3ds-platinum": {
       "relevant": true,
-      "description": "A native port of Pok\u00e9mon Platinum designed for the New Nintendo 3DS family of consoles, featuring stereoscopic 3D and widescreen support."
+      "description": "A native port of Pok\u00e9mon Platinum specifically designed for the New Nintendo 3DS family of consoles, featuring stereoscopic 3D and widescreen support."
     },
     "manu-romero-411/3ds-new-retroarch-forwarder": {
       "relevant": true,
@@ -2915,7 +2915,7 @@
     },
     "mrgrantham/SAKBox": {
       "relevant": true,
-      "description": "A Bazel-based C++ monorepo providing utilities and development tools for Nintendo 3DS and DS console applications using devkitPro."
+      "description": "A Bazel-based C++ monorepo offering utilities and development tools for Nintendo 3DS and DS console applications using devkitPro."
     },
     "Raihwy3/eyes-of-gold": {
       "relevant": true,
@@ -3899,7 +3899,7 @@
     },
     "ohasanov-hbrw/osus-revented": {
       "relevant": true,
-      "description": "\u041a\u0440\u043e\u0441\u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u043d\u0438\u0439 \u0456\u0433\u0440\u043e\u0432\u0438\u0439 \u043a\u043b\u0456\u0454\u043d\u0442 osu!, \u043d\u0430\u043f\u0438\u0441\u0430\u043d\u0438\u0439 \u043d\u0430 C++ \u0456\u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS."
+      "description": "A cross-platform osu! rhythm game client written in C++ with support for the Nintendo 3DS console."
     },
     "mainexploit/mk7-tt-revamp": {
       "relevant": true,
@@ -4419,7 +4419,7 @@
     },
     "Mr-Shizzy/Game-Format-Converter": {
       "relevant": true,
-      "description": "\u0413\u0435\u043d\u0435\u0440\u0430\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043d\u0432\u0435\u0440\u0442\u0435\u0440 \u0456 \u0444\u0440\u043e\u043d\u0442\u0435\u043d\u0434 \u0434\u043b\u044f chdman \u0442\u0430 \u0456\u043d\u0448\u0438\u0445 \u0456\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u0456\u0432, \u0449\u043e \u0434\u043e\u0437\u0432\u043e\u043b\u044f\u0454 \u043f\u0440\u0430\u0446\u044e\u0432\u0430\u0442\u0438 \u0437 \u043e\u0431\u0440\u0430\u0437\u0430\u043c\u0438 \u0456\u0433\u043e\u0440 \u0434\u043b\u044f \u0440\u0456\u0437\u043d\u0438\u0445 \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439, \u0432\u043a\u043b\u044e\u0447\u043d\u043e \u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u0444\u043e\u0440\u043c\u0430\u0442\u0456\u0432 Nintendo 3DS."
+      "description": "A game format converter and frontend tool for managing game ROMs across various consoles."
     },
     "q2t-project/3DSL": {
       "relevant": false,
@@ -6855,7 +6855,7 @@
     },
     "Akoi89/puyopuyotetris-3ds-english-patch": {
       "relevant": true,
-      "description": "\u0424\u0430\u043d\u0430\u0442\u0441\u044c\u043a\u0438\u0439 \u0430\u043d\u0433\u043b\u043e\u043c\u043e\u0432\u043d\u0438\u0439 \u043f\u0435\u0440\u0435\u043a\u043b\u0430\u0434 \u0434\u043b\u044f \u044f\u043f\u043e\u043d\u0441\u044c\u043a\u043e\u0457 \u0432\u0435\u0440\u0441\u0456\u0457 \u0433\u0440\u0438 Puyo Puyo Tetris \u043d\u0430 Nintendo 3DS, \u044f\u043a\u0438\u0439 \u0432\u0438\u043a\u043e\u0440\u0438\u0441\u0442\u043e\u0432\u0443\u0454 \u043e\u0444\u0456\u0446\u0456\u0439\u043d\u0456 \u0442\u0435\u043a\u0441\u0442\u0438 \u0442\u0430 \u043e\u0437\u0432\u0443\u0447\u0443\u0432\u0430\u043d\u043d\u044f \u0437 PC-\u0432\u0435\u0440\u0441\u0456\u0457."
+      "description": "A fan-made English translation patch for the Japanese Nintendo 3DS version of Puyo Puyo Tetris, utilizing official text and voice acting from the PC release."
     },
     "vilbur/MAXSCRIPT-Quad-Menus-Config": {
       "relevant": false,
@@ -7003,7 +7003,7 @@
     },
     "mrissaoussama/SaveTinker": {
       "relevant": true,
-      "description": "SaveTinker is a cross-platform homebrew save editor for the Nintendo 3DS, Switch, and PC that utilizes Lua scripts to support various games."
+      "description": "SaveTinker is a cross-platform homebrew save editor for the Nintendo 3DS, Switch, and PC that uses Lua scripts to support various games."
     },
     "sgurjot017/PayFlow": {
       "relevant": false,
@@ -7419,7 +7419,7 @@
     },
     "JeremKOYTB/TriCoreDownloader": {
       "relevant": true,
-      "description": "A graphical tool for downloading, decrypting, and verifying official firmware files for Nintendo consoles including the Nintendo 3DS, Wii U, and Switch."
+      "description": "A graphical tool for downloading, decrypting, and verifying official firmware files and titles for Nintendo consoles including the Nintendo 3DS, Wii U, and Switch."
     },
     "esc-world/DS-Stereo3D-N3DS": {
       "relevant": true,
@@ -7519,7 +7519,7 @@
     },
     "ponuno/PICASR-FSR-for-3DS": {
       "relevant": true,
-      "description": "\u0411\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0430 \u043f\u0440\u043e\u0441\u0442\u043e\u0440\u043e\u0432\u043e\u0433\u043e \u0430\u043f\u0441\u043a\u0435\u0439\u043b\u0456\u043d\u0433\u0443 \u0442\u0430 \u043f\u043e\u0441\u0442\u043e\u0431\u0440\u043e\u0431\u043a\u0438 \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0456 FSR 1.0, \u0430\u0434\u0430\u043f\u0442\u043e\u0432\u0430\u043d\u0430 \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u0430\u043f\u0430\u0440\u0430\u0442\u043d\u043e\u0433\u043e \u0437\u0430\u0431\u0435\u0437\u043f\u0435\u0447\u0435\u043d\u043d\u044f PICA200 GPU \u0432 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS."
+      "description": "A spatial upscaling and post-processing library based on FSR 1.0, specifically adapted for the PICA200 GPU hardware in the Nintendo 3DS."
     },
     "infosecanalyst-creator/micropolis-3ds": {
       "relevant": true,
@@ -7987,7 +7987,7 @@
     },
     "ChonkHouseDev/pokestadium-3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043d\u0430\u0442\u0438\u0432\u043d\u0438\u0439 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 Pok\u00e9mon Stadium \u0437 N64 \u0434\u043b\u044f Nintendo 3DS, \u0441\u0442\u0432\u043e\u0440\u0435\u043d\u0438\u0439 \u043d\u0430 \u043e\u0441\u043d\u043e\u0432\u0456 \u0434\u0435\u043a\u043e\u043c\u043f\u0456\u043b\u044f\u0446\u0456\u0457 \u043f\u0440\u043e\u0454\u043a\u0442\u0443 pret/pokestadium."
+      "description": "A native port of the N64 game Pok\u00e9mon Stadium for the Nintendo 3DS, based on the pret/pokestadium decompile project."
     },
     "RNDMDDE/3DSMessage": {
       "relevant": true,
@@ -8379,7 +8379,7 @@
     },
     "afsenovilla/Tombi-Decomp": {
       "relevant": true,
-      "description": "A native port and decompilation project of the classic PlayStation game Tombi! (Tomba!), featuring multi-platform support including a Nintendo 3DS version."
+      "description": "A native port and decompilation project of the classic PlayStation game Tombi! (Tomba!) with multi-platform support, including a Nintendo 3DS version."
     },
     "sunkpoet-lang/mvc2-naomi-dc": {
       "relevant": true,
@@ -8811,7 +8811,7 @@
     },
     "tobid7/palladium": {
       "relevant": true,
-      "description": "Palladium is a framework and game engine built on RenderD7 for developing homebrew applications and games on the Nintendo 3DS."
+      "description": "Palladium is a framework and game engine built on RenderD7 designed for developing homebrew applications and games on the Nintendo 3DS."
     },
     "Digital-Citra-Kreatif/MockupDemo": {
       "relevant": false,
@@ -8899,7 +8899,7 @@
     },
     "Jellyfin-PG/RetroKit": {
       "relevant": true,
-      "description": "RetroKit is a WebAssembly-based emulation runtime environment designed to support Nintendo 3DS emulation (via Azahar) and other retro gaming systems."
+      "description": "RetroKit is a WebAssembly-based emulation runtime environment designed to support retro gaming systems and Nintendo 3DS emulation via Azahar."
     },
     "Jdiller-86/Jellyfin3DS": {
       "relevant": true,
@@ -9103,7 +9103,7 @@
     },
     "Bamboo01/ur-quan-masters-3ds-port": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 The Ur-Quan Masters (open-source \u0432\u0435\u0440\u0441\u0456\u044f Star Control II) \u0434\u043b\u044f Nintendo 3DS, \u0449\u043e \u0432\u043a\u043b\u044e\u0447\u0430\u0454 \u043f\u043e\u0432\u043d\u0443 \u043a\u0430\u043c\u043f\u0430\u043d\u0456\u044e, Super Melee, \u043e\u0437\u0432\u0443\u0447\u0435\u043d\u043d\u044f \u0442\u0430 \u043c\u0443\u0437\u0438\u043a\u0443."
+      "description": "A Nintendo 3DS port of The Ur-Quan Masters, the open-source version of Star Control II complete with campaign, Super Melee mode, voice acting, and music."
     },
     "ReiKatari/STORM_3DS": {
       "relevant": true,
@@ -9151,7 +9151,7 @@
     },
     "colbyshores/forsaken-3ds": {
       "relevant": true,
-      "description": "A native port of the 1998 shooter game Forsaken for the Nintendo 3DS, featuring stereoscopic 3D support."
+      "description": "A native port of the 1998 shooter game Forsaken for the Nintendo 3DS featuring stereoscopic 3D support."
     },
     "joshivalentina/3ds-max-2026-win": {
       "relevant": false,
@@ -9163,7 +9163,7 @@
     },
     "glebububulabubube/recroom-for-3ds": {
       "relevant": true,
-      "description": "A first-person sandbox mini-game developed for the Nintendo 3DS and 2DS consoles, utilizing C2D and software 3D rendering."
+      "description": "A first-person sandbox mini-game developed for the Nintendo 3DS and 2DS consoles using C2D and software 3D rendering."
     },
     "760ceb3b9c0ba4872cadf3ce35a7a494/fediiverse": {
       "relevant": true,
@@ -10075,7 +10075,7 @@
     },
     "TomTheDragon/MKXP-Z-Patcher": {
       "relevant": true,
-      "description": "A patching and porting tool based on the mkxp-z engine for running RPG Maker XP, VX, and VX Ace games on platforms including the Nintendo 3DS."
+      "description": "A patching and porting tool based on the mkxp-z engine for running RPG Maker XP, VX, and VX Ace games on the Nintendo 3DS."
     },
     "BigBubbaLewis/AI1-Emu": {
       "relevant": false,
@@ -10795,7 +10795,7 @@
     },
     "morrisonion/TID-DB": {
       "relevant": true,
-      "description": "TID-DB is a Nintendo 3DS Title ID database that aggregates official game Title IDs from the NUS and homebrew apps from Universal-DB into a single JSON file."
+      "description": "TID-DB is a Nintendo 3DS Title ID database that aggregates official game Title IDs from the NUS and homebrew applications from Universal-DB into a single JSON file."
     },
     "DBBDX/Band-Brothers-P-Voice-Artist": {
       "relevant": true,
@@ -10935,7 +10935,7 @@
     },
     "Nathan1188101/3DS-EDOG-SIM": {
       "relevant": true,
-      "description": "A homebrew project porting the Evolutionary Dynamics on Graphs (EDOG) interactive simulation from PC to the Nintendo 3DS using devkitPro and libctru."
+      "description": "A Nintendo 3DS homebrew port of the Evolutionary Dynamics on Graphs (EDOG) interactive simulation, built using devkitPro and libctru."
     },
     "BIOHAZARDFM/Fluxer3DS": {
       "relevant": true,
@@ -11319,7 +11319,7 @@
     },
     "KaliLugu/hbmenu-plus": {
       "relevant": true,
-      "description": "A Rust-based rewrite of the Nintendo 3DS Homebrew Launcher (3ds-hbmenu) featuring the original behavior, graphics, and translations, plus additional themes and settings."
+      "description": "A Rust-based rewrite of the Nintendo 3DS Homebrew Launcher (3ds-hbmenu) that retains original features while adding new themes and settings."
     },
     "Shield-77/Shield-Web-OS": {
       "relevant": false,
@@ -11471,7 +11471,7 @@
     },
     "Angle-Brackets/UprisingRecompiled": {
       "relevant": true,
-      "description": "A native source-code recompilation project that brings the Nintendo 3DS game Kid Icarus: Uprising to modern platforms like PC and Nintendo Switch."
+      "description": "A native source-code recompilation project that brings the Nintendo 3DS game Kid Icarus: Uprising to modern platforms such as PC, Nintendo Switch, and Android."
     },
     "imprezatech13/ee": {
       "relevant": true,
@@ -11623,7 +11623,7 @@
     },
     "Anxietytimmy/Polaris-3DS": {
       "relevant": true,
-      "description": "Polaris-3DS is a homebrew camera application for Nintendo 3DS and 2DS consoles that provides advanced photography features and custom image capture modes."
+      "description": "Polaris-3DS is a homebrew camera application for Nintendo 3DS and 2DS consoles that offers advanced photography features and custom capture modes."
     },
     "YegorTsyba/3dsMax-Scripts": {
       "relevant": false,
@@ -12355,11 +12355,11 @@
     },
     "goyagoya2986/Tricord-3rd": {
       "relevant": true,
-      "description": "Tricord-3rd is an unofficial build of TriCord, a Discord client designed specifically for the Nintendo 3DS."
+      "description": "Tricord-3rd is an unofficial build of TriCord, which is a Discord client designed specifically for the Nintendo 3DS."
     },
     "journalrobrew/robrewupdate": {
       "relevant": true,
-      "description": "RoBrew is an online homebrew game for the Nintendo 3DS that enables players to build environments, use Lua scripting, and play together."
+      "description": "RoBrew is an online homebrew game for the Nintendo 3DS and Wii that allows players to build environments, use Lua scripting, and play together."
     },
     "sethfrnz33-droid/BrickBase": {
       "relevant": true,
@@ -12695,7 +12695,7 @@
     },
     "kerobero0311/homebrew-station": {
       "relevant": true,
-      "description": "Homebrew Station is a French static website and guide that offers setup instructions and a catalog of homebrew tools for Nintendo consoles, including the 3DS."
+      "description": "Homebrew Station is a French static website and guide providing setup instructions and a catalog of homebrew tools for Nintendo consoles, including the 3DS."
     },
     "faqro/wiistero": {
       "relevant": true,
@@ -12987,7 +12987,7 @@
     },
     "NoSkillTimbs/Oot-mod-studio": {
       "relevant": true,
-      "description": "A Windows desktop application for creating and managing mods for The Legend of Zelda: Ocarina of Time across various platforms, including the Nintendo 3DS."
+      "description": "A Windows desktop application designed for creating and managing mods for The Legend of Zelda: Ocarina of Time, supporting multiple platforms including the Nintendo 3DS."
     },
     "dltmdgh0423/3dst-lab-site": {
       "relevant": false,
@@ -13059,7 +13059,7 @@
     },
     "ch3ngo/pokemon-randomizer-yao": {
       "relevant": true,
-      "description": "Pokemon Randomizer YAO is a ROM randomizer with a modern web interface that supports randomizing and patching Pok\u00e9mon titles from Generation 1 through Generation 7, including Nintendo 3DS games."
+      "description": "Pokemon Randomizer YAO is a ROM randomizer featuring a modern web interface that supports randomizing and patching Pokemon games from Generation 1 through Generation 7, including Nintendo 3DS titles."
     },
     "itsKaizenDev/tugas-uas-ddp-kbd-system-laundry-kelompok-citra": {
       "relevant": false,
@@ -13307,7 +13307,7 @@
     },
     "DarknessMetal7/Tomodachi-Life-Save-Editor-V3": {
       "relevant": true,
-      "description": "A save editor homebrew application for the Nintendo 3DS game Tomodachi Life, allowing users to modify save data such as money, clothes, and items."
+      "description": "A save editor homebrew application for the Nintendo 3DS game Tomodachi Life, allowing users to modify save data like money, clothes, and items."
     },
     "Jus0515/symposium-3Dsimul": {
       "relevant": false,
@@ -13331,7 +13331,7 @@
     },
     "DarknessMetal7/Pokemon-Save-Editor": {
       "relevant": true,
-      "description": "A Pok\u00e9mon save editor for the Nintendo 3DS based on PKSM-Core, designed for modifying game save files directly on the console."
+      "description": "A Pok\u00e9mon save editor for the Nintendo 3DS based on PKSM-Core, allowing users to modify game save files directly on the console."
     },
     "occiedaocelot/3DSTok": {
       "relevant": true,
@@ -13583,7 +13583,7 @@
     },
     "flashporter/fearless": {
       "relevant": true,
-      "description": "A Nintendo 3DS port of the game Fear Less! built using FlashPorter and distributed in 3DSX and CIA formats."
+      "description": "A Nintendo 3DS port of the game Fear Less! created using the FlashPorter tool and distributed in 3DSX and CIA formats."
     },
     "flashporter/levelup": {
       "relevant": true,
@@ -13627,7 +13627,7 @@
     },
     "flashporter/collisionsdemo": {
       "relevant": true,
-      "description": "A Nintendo 3DS homebrew port of an ActionScript and Flash game called Collisions Demo, created using the FlashPorter tool."
+      "description": "A Nintendo 3DS homebrew port of an ActionScript and Flash game called Collisions Demo, built using the FlashPorter tool."
     },
     "flashporter/savedemo": {
       "relevant": true,
@@ -13799,7 +13799,7 @@
     },
     "isaiahboland-dotcom/C2RS-Hunter-Engine": {
       "relevant": true,
-      "description": "C2RS-Hunter-Engine is an unofficial Rust rewrite of the classic game Carnivores 2 targeting multiple platforms, including the Nintendo 3DS and Wii U."
+      "description": "C2RS-Hunter-Engine is an unofficial Rust rewrite of the classic game Carnivores 2 that targets multiple platforms, including the Nintendo 3DS and Wii U."
     },
     "sethfrnz33-droid/Silly-Screens-over-USB": {
       "relevant": true,
@@ -14091,7 +14091,7 @@
     },
     "bukovinianforest/DarkSouls3DS": {
       "relevant": true,
-      "description": "A native demake of the original Dark Souls for the Nintendo 3DS, utilizing a custom citro3d/PICA200 renderer and a PC asset converter."
+      "description": "A native demake of Dark Souls built for the Nintendo 3DS using a custom citro3d/PICA200 renderer and asset converter."
     },
     "lemarchesi09/dibujo-3ds": {
       "relevant": true,
@@ -14183,7 +14183,7 @@
     },
     "Cralex/meritous-ports": {
       "relevant": true,
-      "description": "A multi-platform port of the dungeon action game Meritous, featuring experimental support for the Nintendo DSi and 3DS systems."
+      "description": "A multi-platform port of the dungeon action game Meritous with experimental support for Nintendo DSi and 3DS systems."
     },
     "dogssoulsitb-debug/MVC2-R36S-2": {
       "relevant": true,
@@ -14419,7 +14419,7 @@
     },
     "CheeserLPC/Spyro-PSX2CTR-O3DS": {
       "relevant": true,
-      "description": "A static recompilation project bringing the PlayStation 1 game Spyro the Dragon to the Original Nintendo 3DS and 2DS hardware as a standalone 3DSX binary."
+      "description": "A static recompilation project that ports the PlayStation 1 game Spyro the Dragon to run natively as a standalone 3DSX binary on Original Nintendo 3DS and 2DS hardware."
     },
     "AlexanderGG-0520/azahar-yw": {
       "relevant": true,
@@ -14947,7 +14947,7 @@
     },
     "celikfana-lab/anubis-solver": {
       "relevant": true,
-      "description": "An Anubis proof-of-work client and solver with optimized assembly kernels and multi-platform support."
+      "description": "An Anubis proof-of-work client and solver featuring optimized assembly kernels and multi-platform support."
     },
     "JohannesThoren/ymer": {
       "relevant": false,
@@ -14999,7 +14999,7 @@
     },
     "xClouDuk/PKWalker": {
       "relevant": true,
-      "description": "PKWalker is an open-source retro step-walking companion app and Android/Wear OS hub that integrates with Nintendo handheld and console systems like the 3DS, DSi, and Switch."
+      "description": "PKWalker is an open-source companion app for Android and Wear OS that integrates with Nintendo handheld and console systems like the 3DS, DSi, and Switch."
     },
     "roastme/cyano3ds": {
       "relevant": true,
@@ -15063,7 +15063,7 @@
     },
     "bhuaysan/Okarina-RGDS": {
       "relevant": true,
-      "description": "Okarina-RGDS is a native clean-room runtime port of the Nintendo 3DS game The Legend of Zelda: Ocarina of Time 3D for Anbernic RG DS handheld devices."
+      "description": "Okarina-RGDS is a native clean-room runtime port of the Nintendo 3DS game The Legend of Zelda: Ocarina of Time 3D designed for Anbernic RG DS handheld devices."
     },
     "unowncollectables/Ports-Builder": {
       "relevant": true,
@@ -15099,7 +15099,7 @@
     },
     "antonretro/MultiverseRevival": {
       "relevant": true,
-      "description": "Mario Multiverse Revival is an open-source cross-platform remake and preservation project of the Mario Multiverse fan game and level editor, with support for the Nintendo 3DS."
+      "description": "Mario Multiverse Revival is an open-source cross-platform remake and preservation project of the Mario Multiverse fan game and level editor, featuring support for the Nintendo 3DS."
     },
     "some-3ds-guy/ChatNow-3ds": {
       "relevant": true,
@@ -15443,7 +15443,7 @@
     },
     "vVKamiVv/New-Persona-3D": {
       "relevant": true,
-      "description": "A static recompilation project aimed at running the Nintendo 3DS games Persona Q and Persona Q2 natively on PC."
+      "description": "A static recompilation project designed to run the Nintendo 3DS games Persona Q and Persona Q2 natively on PC."
     },
     "vollod/Universal-3D-Hub": {
       "relevant": false,
@@ -15487,7 +15487,7 @@
     },
     "Mango77x/MHForever": {
       "relevant": true,
-      "description": "An unofficial project focused on native ports of classic Monster Hunter games using static recompilation, including preview support for Nintendo 3DS titles like Monster Hunter 4 Ultimate."
+      "description": "An unofficial project focused on native ports of classic Monster Hunter games using static recompilation, including support for Nintendo 3DS titles like Monster Hunter 4 Ultimate."
     },
     "Weigh13/spelunkr-pc": {
       "relevant": true,
@@ -15499,7 +15499,7 @@
     },
     "albertoha94/Rust.Recomp.REM3D": {
       "relevant": true,
-      "description": "A native PC port of Resident Evil: The Mercenaries 3D created using static recompilation from a user's Nintendo 3DS game copy."
+      "description": "A native PC port of the Nintendo 3DS game Resident Evil: The Mercenaries 3D created using static recompilation."
     },
     "aidunghinh/3dsmax-releases": {
       "relevant": false,
@@ -15611,7 +15611,7 @@
     },
     "juicemj14/lib3DS": {
       "relevant": true,
-      "description": "lib3DS is a C++ development library designed to make simple 2D games for the Nintendo 3DS in an SFML-style interface."
+      "description": "lib3DS is a C++ development library designed to make simple 2D games for the Nintendo 3DS using an SFML-style interface."
     },
     "hazarduz/rommdroid": {
       "relevant": true,
@@ -16023,11 +16023,11 @@
     },
     "XenoHzl/3DS-XPG": {
       "relevant": true,
-      "description": "A graphical download manager and homebrew application built with libnx and SDL2, designed for the Nintendo Switch despite its name."
+      "description": "A graphical download manager and homebrew application designed for the Nintendo Switch, despite its name."
     },
     "DarknessMetal7/Guigo-Fighters-3DS": {
       "relevant": true,
-      "description": "Guigo Fighters 3DS is an original 2D fighting game inspired by KOF 2002, featuring custom hand-drawn fighters based on friends and family for the Nintendo 3DS family of systems."
+      "description": "Guigo Fighters 3DS (also known as Real Fighters 3DS) is an original 2D fighting game for the Nintendo 3DS family of systems."
     },
     "luwin1127/oot3d-arachnophobia": {
       "relevant": true,
@@ -16079,7 +16079,7 @@
     },
     "Scouted444/FLDS": {
       "relevant": true,
-      "description": "FL DS is a pocket loop studio for the Nintendo DS (compatible with 3DS via TWiLight Menu++ and flashcarts), laid out like FL Studio with a channel rack, step sequencer, piano roll, mixer, and playlist."
+      "description": "FL DS is a pocket music loop studio for the Nintendo DS and compatible with the Nintendo 3DS via flashcarts and TWiLight Menu++."
     },
     "XTheGreat/CitraSentinel01PCD": {
       "relevant": true,
@@ -16143,7 +16143,7 @@
     },
     "auseong325-design/3ds-korean-enhanced-edition": {
       "relevant": true,
-      "description": "A homebrew project for Korean Nintendo 3DS consoles that restores missing or disabled features such as HOME menu themes, NNID setup, Miiverse, and Korean localization for foreign apps."
+      "description": "A homebrew project for Korean Nintendo 3DS consoles that restores missing or disabled features such as HOME menu themes, NNID setup, Miiverse, and Korean localization."
     },
     "cooptheclassics/pmd-super-3ds-toolkit": {
       "relevant": true,
@@ -16563,7 +16563,7 @@
     },
     "omatsuriy/Python_new3DS_Youtube": {
       "relevant": true,
-      "description": "A Python-based local streaming server that lets users watch YouTube videos and stream their Windows desktop to a New Nintendo 3DS or New 2DS via the internet browser without needing modifications."
+      "description": "A Python-based local streaming server that allows users to watch YouTube videos and stream their Windows desktop to a New Nintendo 3DS or New 2DS via the internet browser without modifications."
     },
     "Zeroitmods/luna-infinita": {
       "relevant": true,
@@ -16603,7 +16603,7 @@
     },
     "CheeserLPC/Crash-PSX2CTR-N3DS": {
       "relevant": true,
-      "description": "A native static recompilation of the PlayStation game Crash Bandicoot built specifically for the New Nintendo 3DS using the PSX2CTR SDK, featuring stereoscopic 3D, 800px wide mode, and 60fps interpolation."
+      "description": "A native static recompilation of the PlayStation game Crash Bandicoot built specifically for the New Nintendo 3DS, featuring stereoscopic 3D, 800px wide mode, and 60fps interpolation."
     },
     "cheungph/3Dscan": {
       "relevant": false,
@@ -16619,7 +16619,7 @@
     },
     "enzoleite78-svg/GameModeSync": {
       "relevant": true,
-      "description": "GameModeSync is a multi-platform save synchronization tool supporting Windows, Steam Deck, RetroArch, and the Nintendo 3DS via cloud storage like Google Drive."
+      "description": "GameModeSync is a multi-platform save synchronization tool supporting Windows, Steam Deck, RetroArch, and the Nintendo 3DS via cloud storage and local networks."
     },
     "3dsarchs/3ds-workspace-cleanup": {
       "relevant": false,
@@ -16719,11 +16719,11 @@
     },
     "AlPeFe/nagoya-3ds-assets": {
       "relevant": true,
-      "description": "A repository containing optimized 3D assets, textures, and a Blender pipeline for creating urban environments and vehicles specifically tailored for the Nintendo 3DS PICA200 GPU."
+      "description": "A repository of optimized 3D assets, textures, and a Blender pipeline designed to create urban environments and vehicles for the Nintendo 3DS PICA200 GPU."
     },
     "starboard-nx/starboard-recomp": {
       "relevant": true,
-      "description": "Starboard-recomp is a static ARM32-to-AArch64 recompiler and tooling project designed for porting Nintendo 3DS titles to the Nintendo Switch."
+      "description": "Starboard-recomp is a static ARM32-to-AArch64 recompiler and tooling project designed for porting Nintendo 3DS games to the Nintendo Switch."
     },
     "rainbowkappamc/Persona-Q-comp": {
       "relevant": true,
@@ -16899,15 +16899,15 @@
     },
     "ughhlarpers/dub-pocket": {
       "relevant": true,
-      "description": "An offline, two-screen music workstation and groovebox for the Nintendo 3DS and 2DS consoles."
+      "description": "Dub Pocket is an offline, two-screen music workstation and groovebox designed for Nintendo 3DS and 2DS consoles."
     },
     "bryanhull/muse-for-3ds": {
       "relevant": true,
-      "description": "A Meta Muse chat client and gadget homebrew application for the Nintendo 3DS, featuring a custom citro2d interface, streaming chat, and push-to-talk voice notes."
+      "description": "A Meta Muse chat client and gadget homebrew application for the Nintendo 3DS featuring a custom citro2d interface, streaming chat, and voice notes."
     },
     "ItsPoofy/th07-3ds": {
       "relevant": true,
-      "description": "A Nintendo 3DS port of the PC game Touhou 7 (Perfect Cherry Blossom) featuring custom practice modes, layouts, and quality-of-life additions."
+      "description": "A Nintendo 3DS port of the PC game Touhou 7 (Perfect Cherry Blossom) complete with custom practice modes, layouts, and quality-of-life additions."
     },
     "unfly93/retroarch-3dsx-forwarder": {
       "relevant": true,
@@ -16927,11 +16927,11 @@
     },
     "starboard-nx/sm3dl-switch": {
       "relevant": true,
-      "description": "An unofficial native Nintendo Switch port of Super Mario 3D Land, utilizing static recompilation tools originally designed for the Nintendo 3DS version of the game."
+      "description": "An unofficial native Nintendo Switch port of Super Mario 3D Land, utilizing static recompilation tools originally designed for the Nintendo 3DS version."
     },
     "alexandermccafferty/Platformer-with-Sprites": {
       "relevant": true,
-      "description": "A platformer game project developed for the Nintendo 3DS using devkitARM and the SDL Image library to practice physics and map tiling."
+      "description": "A platformer game project developed for the Nintendo 3DS using devkitARM and SDL Image to practice physics and map tiling."
     },
     "Alexispher/pa3ds": {
       "relevant": true,
@@ -16983,7 +16983,7 @@
     },
     "SancioPanza88/The-Torture-Game-2X-3DS-DS": {
       "relevant": true,
-      "description": "An unofficial Nintendo 3DS and Nintendo DS/DSi port of the PC game *The Torture Game 2X*, running at 60 fps with touch controls and 19 different tools."
+      "description": "An unofficial Nintendo 3DS and Nintendo DS/DSi port of the PC game *The Torture Game 2X* featuring touch controls and custom gameplay tools."
     },
     "nebrobeep/majoras-mask-3d-ptbr": {
       "relevant": true,
@@ -17019,7 +17019,7 @@
     },
     "alfatreze/aura": {
       "relevant": true,
-      "description": "A native Nintendo 3DS/2DS custom launcher, hardened CIA/QR/Push installer, and save/profile management engine powered by citro2d and stereoscopic 3D depth."
+      "description": "A native custom launcher, installer, and save management engine designed for the Nintendo 3DS and 2DS consoles."
     },
     "JediBrendon/Ultimate-smash-wars-v3-new-3ds": {
       "relevant": true,
@@ -17039,7 +17039,7 @@
     },
     "MapDex/blockblastds": {
       "relevant": true,
-      "description": "A native Nintendo DS block-puzzle homebrew game based on Block Blast 3DS, featuring dual-screen rendering, stylus or button controls, and persistent FAT saving."
+      "description": "A native Nintendo DS block-puzzle homebrew game based on Block Blast, featuring dual-screen rendering, stylus or button controls, and persistent FAT saving."
     },
     "Rodricell19/Orcs-Elves-II-3DS-port": {
       "relevant": true,
@@ -17075,7 +17075,7 @@
     },
     "meetox80/tcoaal": {
       "relevant": true,
-      "description": "An unofficial fan port of the game 'The Coffin of Andy and Leyley' for the Nintendo 3DS and other legacy consoles, featuring a custom-built C++ engine and a web/desktop builder."
+      "description": "An unofficial fan port of the game 'The Coffin of Andy and Leyley' for the Nintendo 3DS and other legacy consoles, utilizing a custom-built C++ engine."
     },
     "hysquib/3dschool": {
       "relevant": false,
@@ -17091,7 +17091,7 @@
     },
     "kai248online-byte/3DsVideos": {
       "relevant": true,
-      "description": "A video portal web application designed for the Nintendo 3DS."
+      "description": "A video portal web application designed specifically for the Nintendo 3DS."
     },
     "Sggg5/3dshichuang": {
       "relevant": false,
@@ -17163,11 +17163,11 @@
     },
     "kierandevv/ACNL-Place-Anything": {
       "relevant": true,
-      "description": "A Nintendo 3DS mod/plugin for Animal Crossing: New Leaf (ACNL) that allows players to place indoor furniture outdoors."
+      "description": "A Nintendo 3DS mod and plugin for Animal Crossing: New Leaf that enables players to place indoor furniture outdoors."
     },
     "redthing1/binja-armgame-platform": {
       "relevant": true,
-      "description": "An ARM game platform extension for Binary Ninja that provides native architectures, ABIs, OS platforms, and analysis workflows for the Nintendo 3DS, Nintendo DS, GBA, and Nintendo Switch."
+      "description": "An ARM game platform extension for Binary Ninja that provides native architectures, ABIs, OS platforms, and analysis workflows for Nintendo consoles including the 3DS, DS, GBA, and Switch."
     },
     "affemitwaffe091/Pica200-decode": {
       "relevant": true,
@@ -17179,7 +17179,7 @@
     },
     "saku-bruh/mcpe-ctr": {
       "relevant": true,
-      "description": "A source port of Minecraft Pocket Edition v0.6.1 optimized to run on both Old and New Nintendo 3DS hardware using NovaGL and custom SDL layers."
+      "description": "A source port of Minecraft Pocket Edition v0.6.1 optimized to run on Nintendo 3DS hardware using NovaGL and custom SDL layers."
     },
     "Yota1430/Yota-Plugin.3gx": {
       "relevant": true,
@@ -17224,6 +17224,354 @@
     "paulatara06-a11y/UAS_CP_PaulaCitraLestar": {
       "relevant": false,
       "description": "A web application simulating a cloud object storage system for academic administration at Universitas Pamulang, storing data persistently in the browser's IndexedDB."
+    },
+    "meandmydawgcoco-collab/sonic-generations-pc": {
+      "relevant": true,
+      "description": "A static recompilation project that allows Sonic Generations (originally for the Nintendo 3DS) to run natively on Windows."
+    },
+    "LeoTwiliErT7/Maxwells-Puzzling-Demon-3DS-Showcase": {
+      "relevant": true,
+      "description": "An unofficial port showcase and development progress repository for bringing the puzzle game Maxwell's Puzzling Demon to the New Nintendo 3DS."
+    },
+    "Foxyplays610/-Zombie-Arcade-3DS": {
+      "relevant": true,
+      "description": "A top-down zombie survival arcade homebrew game developed for the Nintendo 3DS, available in 3DSX and CIA formats."
+    },
+    "christianball123/azahar-rf-thor": {
+      "relevant": true,
+      "description": "A custom Linux arm64 AppImage build of the Azahar RF 3DS emulator tailored for ArmadaOS on the AYN Thor, featuring an integrated mods menu and automatic update scripts."
+    },
+    "jaluraDEV/azahar-fuji": {
+      "relevant": true,
+      "description": "Azahar Fuji is a native Nintendo 3DS emulator fork for Apple Silicon Macs, featuring a SwiftUI interface and a custom Metal rendering engine."
+    },
+    "gabalva98-hub/Lost-Heroes-3DS-English-Spanish-Translation": {
+      "relevant": true,
+      "description": "An unofficial English and Latin American Spanish fan translation project for the Nintendo 3DS game Lost Heroes and its Bonus Edition."
+    },
+    "Just-a-Spider/SysMon": {
+      "relevant": true,
+      "description": "SysMon is a homebrew application that turns a Nintendo 3DS into a secondary PC telemetry monitor, wireless macro pad, and virtual gamepad controller over Wi-Fi."
+    },
+    "ethangregk-ops/windows-95-os-for-3ds": {
+      "relevant": true,
+      "description": "Panes 95 is a homebrew app for the Nintendo 3DS that provides a Windows 95-style desktop environment and launcher complete with custom apps, games, and themes."
+    },
+    "lerouxarvelo-alt/nsmb2-wii-powerups": {
+      "relevant": true,
+      "description": "A game mod for New Super Mario Bros. 2 Gold Edition on the Nintendo 3DS that brings Wii-style power-ups, spin jumps, and a touch-screen picker to the game."
+    },
+    "thechenyuzhang/3DSubmarineGame": {
+      "relevant": false,
+      "description": "An early Unity study exploring underwater motion and camera perspective."
+    },
+    "DarknessMetal7/Streetpass-Coin-3DS": {
+      "relevant": true,
+      "description": "A Nintendo 3DS homebrew application that instantly fills the system's Play Coins up to the maximum limit of 300."
+    },
+    "World-Tree-Translation/LayerPatches": {
+      "relevant": true,
+      "description": "A Nintendo 3DS homebrew application designed to manage and install LayeredFS translation patches on systems running Luma3DS."
+    },
+    "teton-dev/3comp": {
+      "relevant": true,
+      "description": "An Android application that recompiles Nintendo 3DS games into native ARM64 executables to run directly on handheld devices without emulation."
+    },
+    "toshibandz/SteadyStream": {
+      "relevant": true,
+      "description": "SteadyStream is a two-part tool for the Nintendo 3DS and Windows that enables stable 60 FPS screen streaming with audio over Wi-Fi using the NTR-HR payload."
+    },
+    "Henriquehnnm/Epiphyllum_Neo": {
+      "relevant": true,
+      "description": "Epiphyllum Neo is a modern Nintendo 3DS emulator written in Rust, developed in parallel with its C++ predecessor."
+    },
+    "NawrasRyhan/portal-ai-3dsmax": {
+      "relevant": false,
+      "description": "Portal AI is an AI render enhancement and visual editing tool plugin built specifically for Autodesk 3ds Max."
+    },
+    "gabalva98-hub/Super-Robot-Wars-BX-3DS-English-Spanish-Translation-AI-Assisted": {
+      "relevant": true,
+      "description": "An unofficial English and Latin American Spanish fan translation project for the Nintendo 3DS game Super Robot Wars BX."
+    },
+    "KClough/ship3out": {
+      "relevant": true,
+      "description": "KClough/ship3out is an unofficial reconstruction of WipEout 3: Special Edition for modern platforms, featuring a New Nintendo 3DS port with stereoscopic 3D support."
+    },
+    "SrJxrx/3SwitchDS": {
+      "relevant": true,
+      "description": "3SwitchDS is a homebrew application that allows users to stream Nintendo Switch gameplay and navigate the HOME menu remotely on a New Nintendo 3DS or New Nintendo 3DS XL via a private LAN connection."
+    },
+    "joaovfnandes/emerald-legacy-3ds-tools": {
+      "relevant": true,
+      "description": "A collection of command-line tools designed to assist in porting Pok\u00e9mon Emerald Legacy to the Nintendo 3DS 3D engine project Emerald 3DS."
+    },
+    "ArchiYasserSwid/Atrium": {
+      "relevant": false,
+      "description": "An asset browser plugin for Autodesk 3ds Max designed for organizing and managing 3D models, materials, and lighting."
+    },
+    "ItsPoofy/Bunbunmaru": {
+      "relevant": true,
+      "description": "Bunbunmaru is an in-game update library designed for Touhou ports on the Nintendo 3DS, supporting both 3DSX and CIA installations."
+    },
+    "World-Tree-Translation/DragonQuestXI3DSTranslation": {
+      "relevant": true,
+      "description": "An English fan translation project for the Nintendo 3DS version of Dragon Quest XI."
+    },
+    "World-Tree-Translation/World-Tree-Companion-App": {
+      "relevant": true,
+      "description": "A companion app and bug reporter for the English fan translation of Dragon Quest XI on the Nintendo 3DS, which includes a Luma3DS plugin."
+    },
+    "JoninRecapture/Autodesk-3ds-Max-Cracked": {
+      "relevant": false,
+      "description": "A repository claiming to offer a cracked version of Autodesk 3ds Max, a professional 3D modeling and animation software for Windows."
+    },
+    "FluBBaOfWard/NGPDS": {
+      "relevant": true,
+      "description": "NGPDS is an SNK Neo Geo Pocket and Neo Geo Pocket Color emulator designed for the Nintendo DS, DSi, and Nintendo 3DS systems."
+    },
+    "Protarium-Network/pokemon-gen6-nex": {
+      "relevant": true,
+      "description": "A replacement NEX server for Nintendo 3DS Pok\u00e9mon Generation 6 games (X/Y, Omega Ruby/Alpha Sapphire) supporting matchmaking, PSS, and the GTS."
+    },
+    "Protarium-Network/ice-station-z": {
+      "relevant": true,
+      "description": "A replacement server for the Nintendo 3DS game Ice Station Z, developed as part of the Pretendo Network project."
+    },
+    "Protarium-Network/f1-2011": {
+      "relevant": true,
+      "description": "A custom replacement NEX server for F1 2011 on the Nintendo 3DS, developed for the Pretendo Network."
+    },
+    "galitos1so/robot-football-3ds": {
+      "relevant": true,
+      "description": "A game or project titled 'robot-football-3ds' designed for the Nintendo 3DS console."
+    },
+    "Protarium-Network/nimbus-protarium": {
+      "relevant": true,
+      "description": "Nimbus-protarium is a fork of the Pretendo account manager for the Nintendo 3DS that adds support for the Protarium network alongside Nintendo and Pretendo."
+    },
+    "ayla6/open_agb_firm": {
+      "relevant": true,
+      "description": "open_agb_firm is a bare-metal application designed for running Game Boy Advance games and homebrew natively on the Nintendo 3DS using its built-in GBA hardware."
+    },
+    "VitaExpress75/kit-3ds": {
+      "relevant": true,
+      "description": "VitaExpress75/kit-3ds is a repository containing files and resources related to the Nintendo 3DS console."
+    },
+    "Rowannnk/3Dsneakerhub": {
+      "relevant": false,
+      "description": "A web marketplace application for used sneakers featuring 3D models and AI condition checks."
+    },
+    "Fabien-AILLERIE-3DS/Test_CSF": {
+      "relevant": true,
+      "description": "A development testing repository for Nintendo 3DS related code, specifically involving MCP (Media Control Processor) module tests."
+    },
+    "LAPTOPDDD/obj-fit-toolkit": {
+      "relevant": false,
+      "description": "A toolkit for procedural 3D object modeling from photographs using Node.js and F3D without traditional GUI editors like Blender and 3ds Max."
+    },
+    "flonss/MPlayer": {
+      "relevant": true,
+      "description": "A streaming service player application designed for the Nintendo 3DS console."
+    },
+    "ItsPoofy/Prismriver": {
+      "relevant": true,
+      "description": "A shared sprite rendering framework and graphics pipeline for Touhou ports on the Nintendo 3DS, utilizing citro3d for GPU-accelerated rendering."
+    },
+    "LAPTOPDDD/stream-render-3ddd": {
+      "relevant": false,
+      "description": "A batch rendering script and tool for 3ds Max and Corona renderer to automate generating preview images for 3D asset marketplace catalogs."
+    },
+    "LAPTOPDDD/packmodel-3ddd": {
+      "relevant": false,
+      "description": "A MaxScript tool for 3ds Max designed to automate the preparation and packaging of 3D models for the 3DDD marketplace."
+    },
+    "rmatveichuk/rmatveichuk": {
+      "relevant": false,
+      "description": "A repository showcasing Windows applications and 3ds Max tools for architectural visualization by Roman Matveichuk."
+    },
+    "rmatveichuk/FocusCam": {
+      "relevant": false,
+      "description": "A tool for Autodesk 3ds Max that manages cameras, thumbnails, and batch rendering resolutions."
+    },
+    "rmatveichuk/RM_ImportClean": {
+      "relevant": false,
+      "description": "A 3ds Max script and tool for artists to preview and remove redundant vertices in imported CAD and BIM geometry, as well as find and separate repeated parts."
+    },
+    "DBBDX/Puzzle-Swap-SpotPass-BOSS": {
+      "relevant": true,
+      "description": "A collection of custom SpotPass BOSS files for the Nintendo 3DS game StreetPass Mii Plaza, providing all available puzzles including limited-time events."
+    },
+    "HristoAtanasovDimitrov/ControlShapes": {
+      "relevant": false,
+      "description": "A scripted shape plugin for Autodesk 3ds Max 2027 that provides rig-control spline shapes."
+    },
+    "Hope2023Dcr/fuchuang-viewer": {
+      "relevant": false,
+      "description": "An always-on-top image and video viewer utility for Windows built with PowerShell and HTML, designed to float above applications like CAD, D5, and 3ds Max."
+    },
+    "CheeserLPC/Crash-PSX2CTR-O3DS": {
+      "relevant": true,
+      "description": "A static recompilation project of the PlayStation game Crash Bandicoot targeting Original Nintendo 3DS and 2DS hardware."
+    },
+    "Autodesk-3ds-Max-Windows/.github": {
+      "relevant": false,
+      "description": "A repository containing promotional or informational material for Autodesk 3ds Max, a 3D modeling and animation software for Windows."
+    },
+    "Heartneararm/autodesk-3ds-max": {
+      "relevant": false,
+      "description": "A pre-configured environment and setup guide for Autodesk 3Ds Max, a professional 3D modeling and animation software."
+    },
+    "ptsource/VRGrid": {
+      "relevant": false,
+      "description": "PTSource VRGrid is a Windows desktop application for creating and representing interactive 3D and 2D environments with VR support."
+    },
+    "izzy2lost/3ds-covers": {
+      "relevant": true,
+      "description": "A repository providing Nintendo 3DS box art and game titles downloaded on demand by the Nin3DS app."
+    },
+    "cx2zc1/3DShengdanshu": {
+      "relevant": false,
+      "description": "A WebGL and Three.js based 3D Christmas tree customization and video generation tool."
+    },
+    "StikoNiko/VVVVVV-3DS-English-German-Translation": {
+      "relevant": true,
+      "description": "An English-to-German fan translation patch for the game VVVVVV on the Nintendo 3DS, designed to be used with Luma3DS game patching."
+    },
+    "mujingaesther08-dev/Citra-MUTANDA-Edition.": {
+      "relevant": true,
+      "description": "Citra-MUTANDA-Edition is an experimental Nintendo 3DS emulator optimization designed for legacy Android devices."
+    },
+    "fghmax/FGH-Modifiers": {
+      "relevant": false,
+      "description": "A collection of modifiers for Autodesk 3ds Max 2024 to assist with tasks such as resizing, curling, spline tapering, dashing, and slicing."
+    },
+    "Benjifilly/ALBW": {
+      "relevant": true,
+      "description": "An experimental Windows co-op client for the European Nintendo 3DS edition of The Legend of Zelda: A Link Between Worlds, using static recompilation to enable multiplayer functionality."
+    },
+    "BrookAdvisor/twilight-menu": {
+      "relevant": true,
+      "description": "A Windows 10 and 11 desktop software utility designed to automate the setup, deployment, and management of Nintendo DS and 3DS homebrew environments."
+    },
+    "dexifried/CTRPulse2": {
+      "relevant": true,
+      "description": "CTRPulse2 is a native infrared remote homebrew application for the original Nintendo 3DS (CTR-001) that utilizes the console's built-in rear IR window."
+    },
+    "furkanshaikh313/EOS": {
+      "relevant": true,
+      "description": "EOS is an Android retro game player based on Delta that supports multiple gaming consoles including an emulator core for Nintendo 3DS games."
+    },
+    "divsidiv/pokedaisy-macos": {
+      "relevant": true,
+      "description": "PokeDaisy is an emulator and live companion app for playing Game Boy, Game Boy Color, GBA, and Nintendo DS Pok\u00e9mon games across various platforms including the Nintendo 3DS."
+    },
+    "mdogwoop/VRCDS": {
+      "relevant": true,
+      "description": "VRCDS is a native VRChat companion client for the Nintendo 3DS written in Rust that allows users to view friends, profiles, and world details."
+    },
+    "Visheon/Clamshell": {
+      "relevant": true,
+      "description": "Clamshell is a homebrew Nintendo 3DS application that functions as a touchscreen remote and stream deck for a Windows PC, complete with status panels and a voice-driven Claude assistant."
+    },
+    "cmyksoda/MiiKit": {
+      "relevant": false,
+      "description": "A C library for Wii and Wii U homebrew that reads, changes, and draws Miis."
+    },
+    "onnie81/esporga-azahar": {
+      "relevant": true,
+      "description": "A harness and patch collection for the Azahar libretro core, used for testing and regression of Nintendo 3DS emulation."
+    },
+    "Nazrat450/retro-cloud-dashboard": {
+      "relevant": true,
+      "description": "A self-hosted cloud save synchronization and game library management system for emulators across various platforms, including support for Nintendo 3DS."
+    },
+    "shawny16k/mk7launcher": {
+      "relevant": true,
+      "description": "A launcher and mod utility for Mario Kart 7 on the Nintendo 3DS that enables online play enhancements, anti-cheat features, and render optimizations via custom firmware."
+    },
+    "uhub/awesome-c": {
+      "relevant": false,
+      "description": "A curated list of C frameworks, libraries, software, and resources."
+    },
+    "FebrianAlkadir/UAS-PCD": {
+      "relevant": false,
+      "description": "An Android application utilizing TensorFlow Lite and EfficientNetV2B0 for offline tomato leaf disease classification, developed as a university digital image processing project."
+    },
+    "Skoppa256/pcvk-segmentasi-kebakaran-hutan": {
+      "relevant": false,
+      "description": "A computer vision and remote sensing project for forest fire scar segmentation on Landsat-8 satellite imagery using classical image processing and DeepLabV3+ MobileNetV3-Small."
+    },
+    "azizwijayanto/Laboratorium-Digital-Image-Watermarking-Forensik-HAKI": {
+      "relevant": false,
+      "description": "A full-stack web application for digital image watermarking and cybersecurity forensics, used for intellectual property protection and tamper proofing."
+    },
+    "raihanmufid16/Lomba-Computer-Vision-Klasifikasi-Citra-Kuliner-Nusantara": {
+      "relevant": false,
+      "description": "An image classification project utilizing EfficientNet-B3 to categorize 15 types of Indonesian traditional food."
+    },
+    "Dr1anz/SIMUTEH-2330511027": {
+      "relevant": false,
+      "description": "A computer vision practical coursework portfolio focusing on tea leaf sorting using image processing, machine learning, and deep learning techniques."
+    },
+    "rachelamandaa/Klasifikasi-Penyakit-Mata-Berdasarkan-Citra-Digital-Menggunakan-CNN-dengan-Arsitektur-MobileNetV2": {
+      "relevant": false,
+      "description": "A machine learning project for classifying eye diseases (such as glaucoma, cataract, and diabetic retinopathy) from digital fundus images using MobileNetV2 and transfer learning."
+    },
+    "dimasaja14/Klasifikasi-Penyakit-Ayam-Berbasis-Citra-Feses": {
+      "relevant": false,
+      "description": "A machine learning project comparing MobileNetV2 and EfficientNetB0 models for classifying chicken diseases based on feces images."
+    },
+    "nirnadewi3-web/project-computer-vision-klasifikasi-jenis-ikan": {
+      "relevant": false,
+      "description": "A computer vision project analyzing the effect of patch size on Vision Transformers (ViT-B/16 and ViT-B/32) for fish species classification based on digital images."
+    },
+    "rsyargya/Citra_Daun": {
+      "relevant": false,
+      "description": "A Streamlit-based web application for measuring leaf damage percentage using traditional computer vision techniques like HSV color segmentation and contour analysis."
+    },
+    "Mrkaido24/CollorAssist": {
+      "relevant": false,
+      "description": "A Python and Streamlit-based web application for color identification, color blindness simulation, and image color adjustment using Daltonization for visually impaired users."
+    },
+    "gibranahmadramadhan41-ship-it/FORESTY-EXIF-Retention": {
+      "relevant": false,
+      "description": "A digital forensics research project investigating EXIF metadata retention after image processing operations like cropping, resizing, JPEG compression, and screenshots."
+    },
+    "shelmamunir-commits/SiParu": {
+      "relevant": false,
+      "description": "A machine learning-based early screening system for lung cavities using Chest X-Ray images, semantic segmentation, and radiomic feature extraction."
+    },
+    "anantawijayaid-art/surut-narasi-2027": {
+      "relevant": false,
+      "description": "A research prototype and calculation toolkit for post-flood public building checklists using Sentinel-1 radar imagery, elevation models, and disaster hazard maps."
+    },
+    "Sandrisarumaha/ADVANCED-COMPUTER-VISION-": {
+      "relevant": false,
+      "description": "A computer vision project for a university course focused on implementing Convolutional Neural Networks for rice leaf disease classification."
+    },
+    "Digital-Citra-Kreatif/sunrice-ai-assistant": {
+      "relevant": false,
+      "description": "An AI assistant plugin for the Sunrice Commerce store admin panel that allows administrators to query data and modify products, pages, and themes via chat."
+    },
+    "nabhanathaa/dashboard-tim-pejuang-skripsi": {
+      "relevant": false,
+      "description": "A satellite imagery and machine learning analytics dashboard for early detection and poverty intervention priority mapping across 514 districts/cities in Indonesia."
+    },
+    "ririirawan9-n16a/citra-indra-gymnastics": {
+      "relevant": false,
+      "description": "A web-based club management system for a gymnastics organization named Citra Indra Gymnastics, despite containing the word 'citra' which is coincidentally the name of a 3DS emulator."
+    },
+    "Ucii031/pengolahan-citra-sampah": {
+      "relevant": false,
+      "description": "A repository named 'pengolahan-citra-sampah', which translates to waste image processing in Indonesian."
+    },
+    "adjipratamaa/lab-citra-otsu": {
+      "relevant": false,
+      "description": ""
+    },
+    "asarahma374-prog/UAP-Road-Surface-Classification-CNN-MobileNetV2": {
+      "relevant": false,
+      "description": "A machine learning project that uses CNN and MobileNetV2 to classify road surface conditions such as dry, wet, and fresh snow."
     }
   }
 }
