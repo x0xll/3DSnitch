@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-19T23:44:23Z",
+  "last_run": "2026-12-20T03:50:24Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -4351,7 +4351,7 @@
     },
     "siljamdev/Tebas-Registry": {
       "relevant": true,
-      "description": "Tebas-Registry is a repository providing official templates and plugins for the Tebas ecosystem to facilitate game development for the Nintendo 3DS using devkitPro."
+      "description": "Tebas-Registry is a repository that provides official templates and plugins for the Tebas ecosystem to facilitate game development for the Nintendo 3DS using devkitPro."
     },
     "Lurpigi/DQMJ3P-IT-FanTranslation": {
       "relevant": true,
@@ -4947,7 +4947,7 @@
     },
     "BreadChaser/BreadBox": {
       "relevant": true,
-      "description": "BreadBox is a multi-system emulator for the Nintendo 3DS that allows users to play games from other retro consoles on the handheld system."
+      "description": "BreadBox is a multi-system emulator for the Nintendo 3DS that lets users play retro console games on the handheld system."
     },
     "lxwiq/gba-to-3ds-cia": {
       "relevant": true,
@@ -12179,7 +12179,7 @@
     },
     "Roman808808/3DS-Auto-Shiny-Hunter": {
       "relevant": true,
-      "description": "A Luma3DS plugin script for Pok\u00e9mon Sun, Moon, Ultra Sun, and Ultra Moon that automates shiny hunting via soft resets on the Nintendo 3DS."
+      "description": "A Luma3DS plugin for the Nintendo 3DS that automates shiny hunting via soft resets in Pok\u00e9mon games."
     },
     "gokul2736/EcoSync": {
       "relevant": false,
@@ -15063,7 +15063,7 @@
     },
     "bhuaysan/Okarina-RGDS": {
       "relevant": true,
-      "description": "Okarina-RGDS is a native clean-room runtime port of the Nintendo 3DS game The Legend of Zelda: Ocarina of Time 3D designed for Anbernic RG DS handheld devices."
+      "description": "Okarina-RGDS is a native clean-room runtime port of the Nintendo 3DS game The Legend of Zelda: Ocarina of Time 3D targeting Anbernic RG DS handheld devices."
     },
     "unowncollectables/Ports-Builder": {
       "relevant": true,
@@ -16051,7 +16051,7 @@
     },
     "Akoi89/DQMJ3P-english-fixed": {
       "relevant": true,
-      "description": "An English fan translation and fix project for the Nintendo 3DS game Dragon Quest Monsters: Joker 3 Professional, distributed as xdelta patches."
+      "description": "An English fan translation and fix project for the Nintendo 3DS game Dragon Quest Monsters: Joker 3 Professional, provided as xdelta patches."
     },
     "PharmacistStar/3ds-max-setup": {
       "relevant": false,
@@ -17047,7 +17047,7 @@
     },
     "YanSGod/AoT-3DS-Rendering-Fix": {
       "relevant": true,
-      "description": "A modding and IPS patching tool designed to fix graphical glitches and rendering issues in three Attack on Titan Nintendo 3DS games when played on the Citra emulator."
+      "description": "A modding and IPS patching tool designed to fix graphical glitches and rendering issues in Attack on Titan Nintendo 3DS games when played on the Citra emulator."
     },
     "Vorlain/NintendoRecomp-AutoToolkits": {
       "relevant": true,
@@ -17163,7 +17163,7 @@
     },
     "kierandevv/ACNL-Place-Anything": {
       "relevant": true,
-      "description": "A Nintendo 3DS mod and plugin for Animal Crossing: New Leaf that allows players to place indoor furniture outdoors."
+      "description": "A Nintendo 3DS mod and plugin for Animal Crossing: New Leaf that enables players to place indoor furniture outdoors."
     },
     "redthing1/binja-armgame-platform": {
       "relevant": true,
@@ -17235,7 +17235,7 @@
     },
     "Foxyplays610/-Zombie-Arcade-3DS": {
       "relevant": true,
-      "description": "A top-down zombie survival arcade homebrew game developed for the Nintendo 3DS, available in 3DSX and CIA formats."
+      "description": "A top-down zombie survival arcade homebrew game developed for the Nintendo 3DS, distributed in 3DSX and CIA formats."
     },
     "christianball123/azahar-rf-thor": {
       "relevant": true,
@@ -18387,7 +18387,7 @@
     },
     "ievy3/Peel-Brew-3DS": {
       "relevant": true,
-      "description": "Peel Brew 3DS is a homebrew store designed for the Anbernic RG DS Plus and RG DS running BananaOS, allowing users to browse and download open-source Nintendo 3DS homebrew games and ports to play via Peel 3DS."
+      "description": "Peel Brew 3DS is a homebrew store designed to browse and download open-source Nintendo 3DS homebrew games and ports."
     },
     "shiqi446-blip/chatgpt-plus-card-declined": {
       "relevant": false,
@@ -18459,7 +18459,7 @@
     },
     "mooseymimes/Black3DS": {
       "relevant": true,
-      "description": "Black3DS is a native ARM11 port of Pok\u00e9mon Black for the Nintendo 3DS that utilizes the Eidos runtime, featuring stereo rendering, local wireless save transfers, and a Hard AI engine."
+      "description": "Black3DS is a native ARM11 port of Pok\u00e9mon Black for the Nintendo 3DS featuring stereo rendering, local wireless save transfers, and a Hard AI engine."
     },
     "3ds-larper/test-for-3ds-e-reader-": {
       "relevant": true,
@@ -18479,7 +18479,7 @@
     },
     "vinisuxz/Phantom360": {
       "relevant": true,
-      "description": "OptiCraft Heritage is a clean-room C++ reimplementation of classic Minecraft-era voxel gameplay optimized for constrained and legacy hardware, including the Nintendo 3DS."
+      "description": "Phantom360 (formerly OptiCraft Heritage) is a clean-room C++ reimplementation of classic Minecraft-era voxel gameplay optimized for constrained and legacy hardware, including the Nintendo 3DS."
     },
     "dhmetha/dqix3ds": {
       "relevant": true,
@@ -18492,6 +18492,86 @@
     "0riginal0range/CitraCore": {
       "relevant": false,
       "description": "CitraCore is a console-style game library and launcher designed for homebrew-enabled PlayStation 5 systems and PC, navigated entirely via controller."
+    },
+    "3DSYUN/3DSPACE": {
+      "relevant": false,
+      "description": "A self-hostable, multi-tenant Web 3D showroom platform and asset marketplace built with Python standard library and SQLite."
+    },
+    "DarknessMetal7/Aquela-Galera-The-Fighting-Game-3DS": {
+      "relevant": true,
+      "description": "Aquela Galera - The Fighting Game 3DS is an original KOF 2002-style fighting game developed specifically for the Nintendo 3DS."
+    },
+    "Sebaister/3dswebpokedex": {
+      "relevant": true,
+      "description": "A lightweight web-based Pok\u00e9dex specifically optimized to be compatible with the built-in web browser of the Nintendo 3DS."
+    },
+    "DisLoPik/Sonic-Fighter-3DS-Port": {
+      "relevant": true,
+      "description": "A native port of the 1996 arcade game Sonic the Fighters for the Nintendo 3DS, created by translating the original game's code into C."
+    },
+    "AndreasChristianson/handheld-gaming-device": {
+      "relevant": true,
+      "description": "A 3D-printed 3DS-style clamshell case designed for a homemade ESP32-based handheld gaming device."
+    },
+    "BulbaTrainerYT/RetroAchievements-for-3DS-Virtual-Console": {
+      "relevant": true,
+      "description": "A Luma3DS and CTRPluginFramework plugin prototype designed to bring RetroAchievements support to Nintendo 3DS Virtual Console titles."
+    },
+    "WINDROID-EMU/RECOMP-MAJORAS-MASK-3DS-ANDROID": {
+      "relevant": true,
+      "description": "A static recompiler that turns Nintendo 3DS games into native applications for various operating systems including Android, macOS, Linux, and iOS."
+    },
+    "adh64/Parallel3DS": {
+      "relevant": true,
+      "description": "Parallel3DS is a port of the ParaLLEl N64 emulator specifically designed for the New Nintendo 3DS."
+    },
+    "snake759494/aikatsu-my-no1-stage-3ds-korean-patch": {
+      "relevant": true,
+      "description": "An unofficial Korean translation patch and toolset for the Nintendo 3DS rhythm game Aikatsu! My No.1 Stage! (Japanese version)."
+    },
+    "TheWDebugger/FlipNES-3DS": {
+      "relevant": true,
+      "description": "A port of the FlipNES emulator to Nintendo 3DS homebrew, allowing users to play NES games on the handheld console."
+    },
+    "snake759494/daitoua-kouboushi-dx-3ds-korean-patch": {
+      "relevant": true,
+      "description": "An unofficial Korean language patch and translation toolset for the Nintendo 3DS turn-based strategy game Daitoua Kouboushi DX."
+    },
+    "fisarana4-dot/3dsite": {
+      "relevant": false,
+      "description": "A website project (3dsite) featuring product text, an Etsy shop page, design elements, and contact services."
+    },
+    "402144456/ducumon-iku2-zh-localization": {
+      "relevant": true,
+      "description": "A localization project that provides Chinese translation notes, scripts, and modified files for the Nintendo 3DS ROM hack 'Ducumon Iku 2' (based on Pok\u00e9mon X)."
+    },
+    "kiyoshithekidd/TomodachiLife_3DS_SaveEditor": {
+      "relevant": true,
+      "description": "TomodachiLife_3DS_SaveEditor is a native Nintendo 3DS homebrew application designed to directly edit Tomodachi Life save files on physical cartridges, digital copies, and Checkpoint exports."
+    },
+    "MegaLuc-dev/3MediaDS": {
+      "relevant": true,
+      "description": "3MediaDS is an open-source media player designed for the New Nintendo 3DS, featuring a 2000s-inspired dual-screen aesthetic for local and streaming audio, photo viewing, and video playback."
+    },
+    "idiout/Yu-": {
+      "relevant": true,
+      "description": "IR Beam is a Nintendo 3DS homebrew application designed to record and transmit infrared signals using the console's built-in IR port and libctru."
+    },
+    "Tazendo64/PrettaDS": {
+      "relevant": true,
+      "description": "PrettaDS is a multi-console emulator and cloud suite for Game Boy Advance, Nintendo DS, DSi, and Nintendo 3DS featuring Libretro cores, JIT dynamic compilation, and networking features."
+    },
+    "Muzaraar22/makalah1-citra-gaussian-splatting-compression": {
+      "relevant": false,
+      "description": "An academic paper and Python/MATLAB implementation analyzing 2D Gaussian Splatting for image compression compared against JPEG and JPEG2000."
+    },
+    "diibul/cbmir-citra-medis": {
+      "relevant": false,
+      "description": "A Streamlit-based web application demo for Content-Based Medical Image Retrieval (CBMIR) developed as an academic final project at Universitas Muhammadiyah Malang."
+    },
+    "TegarReskiPratama/prisma-ml": {
+      "relevant": false,
+      "description": "A machine learning dashboard application featuring image classification, sentiment analysis, revenue prediction, and handwritten digit recognition."
     }
   }
 }
