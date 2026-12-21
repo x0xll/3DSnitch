@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T16:55:00Z",
+  "last_run": "2026-12-21T04:12:51Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -239,7 +239,7 @@
     },
     "better-devils/netpass": {
       "relevant": true,
-      "description": "NetPass is a homebrew application for the Nintendo 3DS console that enables users to receive StreetPass data over the internet."
+      "description": "NetPass is a homebrew application for the Nintendo 3DS console that allows users to receive StreetPass data over the internet."
     },
     "Tweebbo/gopenguin-3ds": {
       "relevant": true,
@@ -551,7 +551,7 @@
     },
     "NekoGun45/-3DS-Super-Robot-Wars-UX---Full-English-Translation-Patch-Release-Experimental-": {
       "relevant": true,
-      "description": "An unofficial full English translation patch for the Nintendo 3DS game Super Robot Wars UX, compatible with Luma3DS LayeredFS and the Citra emulator."
+      "description": "An unofficial full English translation patch for the Nintendo 3DS game Super Robot Wars UX, designed to work with Luma3DS LayeredFS and the Citra emulator."
     },
     "Faveing2/th06-3ds-native": {
       "relevant": true,
@@ -1771,7 +1771,7 @@
     },
     "devkitPro/libctru": {
       "relevant": true,
-      "description": "libctru \u2014 \u0446\u0435 \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0430 \u0440\u043e\u0437\u0440\u043e\u0431\u043a\u0438 \u0434\u043b\u044f \u0441\u0442\u0432\u043e\u0440\u0435\u043d\u043d\u044f homebrew-\u0434\u043e\u0434\u0430\u0442\u043a\u0456\u0432 \u0434\u043b\u044f \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0446\u044c\u043a\u043e\u0433\u043e \u0440\u0435\u0436\u0438\u043c\u0443 ARM11 \u043d\u0430 Nintendo 3DS."
+      "description": "libctru is a development library used for creating user-mode homebrew applications for the ARM11 processor on the Nintendo 3DS."
     },
     "Quant120/srb2-final-demo-on-3ds": {
       "relevant": true,
@@ -1783,7 +1783,7 @@
     },
     "mockmodular/topos_3ds-video-player": {
       "relevant": true,
-      "description": "Topos is a video player homebrew application for the Nintendo 3DS featuring support for side-by-side (SBS) 3D video playback."
+      "description": "Topos is a video player homebrew application for the Nintendo 3DS that supports side-by-side (SBS) 3D video playback."
     },
     "deathbygin/pixeldungeon-3ds": {
       "relevant": true,
@@ -2919,7 +2919,7 @@
     },
     "Raihwy3/eyes-of-gold": {
       "relevant": true,
-      "description": "Eyes of Gold is a native port of the game GoldenEye 007 for the Nintendo 3DS featuring dual-screen support, stereoscopic 3D, and custom controls."
+      "description": "Eyes of Gold is a native port of GoldenEye 007 for the Nintendo 3DS featuring dual-screen support, stereoscopic 3D, and custom controls."
     },
     "Givemegitpls/awesome-switch": {
       "relevant": false,
@@ -3163,7 +3163,7 @@
     },
     "johanderohan/shin-megami-tensei-devil-survivor-overclocked-traduccion-es": {
       "relevant": true,
-      "description": "\u0426\u0435 \u043f\u0440\u043e\u0454\u043a\u0442 \u043f\u0435\u0440\u0435\u043a\u043b\u0430\u0434\u0443 \u0456\u0441\u043f\u0430\u043d\u0441\u044c\u043a\u043e\u044e \u043c\u043e\u0432\u043e\u044e \u0433\u0440\u0438 Shin Megami Tensei: Devil Survivor Overclocked \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0456 Nintendo 3DS."
+      "description": "A Spanish fan translation project for the Nintendo 3DS game Shin Megami Tensei: Devil Survivor Overclocked."
     },
     "profchauchuty/cepk-3dsb-ciencia-de-dados": {
       "relevant": false,
@@ -4147,7 +4147,7 @@
     },
     "AleFunky/gd3ds": {
       "relevant": true,
-      "description": "A fan-made demake of the rhythm-based platformer Geometry Dash specifically designed for the Nintendo 3DS."
+      "description": "A fan-made demake of the rhythm-based platformer Geometry Dash built specifically for the Nintendo 3DS."
     },
     "rvtr/rmc_3ds": {
       "relevant": true,
@@ -5523,7 +5523,7 @@
     },
     "Snakyjoel/SnakeEngine": {
       "relevant": true,
-      "description": "Friday Night Funkin': Snake Engine \u2014 \u0446\u0435 \u043a\u0430\u0441\u0442\u043e\u043c\u043d\u0438\u0439 \u0456\u0433\u0440\u043e\u0432\u0438\u0439 \u0440\u0443\u0448\u0456\u0439 \u0442\u0430 \u043f\u043e\u0440\u0442 \u0433\u0440\u0438 Friday Night Funkin', \u0440\u043e\u0437\u0440\u043e\u0431\u043b\u0435\u043d\u0438\u0439 \u043d\u0430 C++ \u0441\u043f\u0435\u0446\u0456\u0430\u043b\u044c\u043d\u043e \u0434\u043b\u044f \u0441\u0456\u043c\u0435\u0439\u0441\u0442\u0432\u0430 \u0441\u0438\u0441\u0442\u0435\u043c Nintendo 3DS."
+      "description": "Friday Night Funkin': Snake Engine is a custom game engine and port of Friday Night Funkin' developed in C++ specifically for the Nintendo 3DS family of systems."
     },
     "KoyFC/FriedEngine": {
       "relevant": true,
@@ -7435,7 +7435,7 @@
     },
     "eHerbaciarz/reclaw-engine": {
       "relevant": true,
-      "description": "ReClaw is an unofficial port of the 1997 game engine Captain Claw targeting various gaming consoles, including the Nintendo 3DS."
+      "description": "ReClaw is an unofficial game engine port of the 1997 platformer Captain Claw targeting various platforms, including the Nintendo 3DS."
     },
     "abchamb/3DS-System-Info": {
       "relevant": true,
@@ -8327,7 +8327,7 @@
     },
     "michvllni/rmxp3ds": {
       "relevant": true,
-      "description": "\u0426\u0435 \u0441\u0435\u0440\u0435\u0434\u043e\u0432\u0438\u0449\u0435 \u0432\u0438\u043a\u043e\u043d\u0430\u043d\u043d\u044f \u0442\u0430 \u043a\u043e\u043d\u0432\u0435\u0440\u0442\u0435\u0440 \u0434\u043b\u044f \u0437\u0430\u043f\u0443\u0441\u043a\u0443 \u0456\u0433\u043e\u0440 \u043d\u0430 \u0434\u0432\u0438\u0436\u043a\u0443 RPG Maker XP (\u0437\u043e\u043a\u0440\u0435\u043c\u0430 Pok\u00e9mon Essentials) \u043d\u0430 \u043a\u043e\u043d\u0441\u043e\u043b\u0456 New Nintendo 3DS \u0456\u0437 \u043f\u0456\u0434\u0442\u0440\u0438\u043c\u043a\u043e\u044e \u0441\u0442\u0435\u0440\u0435\u043e\u0441\u043a\u043e\u043f\u0456\u0447\u043d\u043e\u0433\u043e 3D."
+      "description": "A runtime environment and converter designed to run RPG Maker XP games, including Pok\u00e9mon Essentials, on the New Nintendo 3DS console with stereoscopic 3D support."
     },
     "CupOfApplesauce/Mobile-OoT3D_Randomizer-Tracker": {
       "relevant": true,
@@ -8455,7 +8455,7 @@
     },
     "Team-Lodestone/libLodestone": {
       "relevant": true,
-      "description": "A library designed for reading, writing, and converting Minecraft formats and worlds for various editions, including New Nintendo 3DS Edition."
+      "description": "A library designed for reading, writing, and converting Minecraft formats and worlds, supporting various editions including New Nintendo 3DS Edition."
     },
     "ocean-3ds/BSP-files": {
       "relevant": false,
@@ -8811,7 +8811,7 @@
     },
     "tobid7/palladium": {
       "relevant": true,
-      "description": "Palladium is a framework and game engine built on RenderD7 for developing homebrew applications and games on the Nintendo 3DS."
+      "description": "Palladium is a framework and game engine built on RenderD7 designed for developing homebrew applications and games on the Nintendo 3DS."
     },
     "Digital-Citra-Kreatif/MockupDemo": {
       "relevant": false,
@@ -9107,7 +9107,7 @@
     },
     "ReiKatari/STORM_3DS": {
       "relevant": true,
-      "description": "STORM 3DS is a hybrid Nintendo 3DS emulator for Android and Windows based on the Azahar core, Citra MMJ, and librashader."
+      "description": "STORM 3DS is a hybrid Nintendo 3DS emulator for Android and Windows based on projects like Citra and Azahar."
     },
     "roman-chencode1904b4/cad-3d-engineering-suite-autodesk-2026-autocad-revit-porta": {
       "relevant": false,
@@ -11171,7 +11171,7 @@
     },
     "danibeas3/nintendo-lab": {
       "relevant": true,
-      "description": "\u0426\u0435 \u0432\u0435\u0431-\u043b\u0430\u0443\u043d\u0447\u0435\u0440 \u0440\u0435\u0442\u0440\u043e-\u0456\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u0456\u0432 \u0434\u043b\u044f \u043a\u043e\u043d\u0441\u043e\u043b\u0435\u0439 Nintendo, \u044f\u043a\u0438\u0439 \u043c\u0456\u0441\u0442\u0438\u0442\u044c \u0443\u0442\u0438\u043b\u0456\u0442\u0438 Switch Check \u0442\u0430 3DS KeyGen."
+      "description": "A web launcher for retro Nintendo console tools that includes utilities like Switch Check and 3DS KeyGen."
     },
     "ghepsi/URUSE-NA-2019": {
       "relevant": true,
@@ -11319,7 +11319,7 @@
     },
     "KaliLugu/hbmenu-plus": {
       "relevant": true,
-      "description": "A Rust-based rewrite of the Nintendo 3DS Homebrew Launcher (3ds-hbmenu) featuring support for custom themes and settings."
+      "description": "A Rust-based rewrite of the Nintendo 3DS Homebrew Launcher (3ds-hbmenu) with support for custom themes and settings."
     },
     "Shield-77/Shield-Web-OS": {
       "relevant": false,
@@ -11623,7 +11623,7 @@
     },
     "Anxietytimmy/Polaris-3DS": {
       "relevant": true,
-      "description": "Polaris-3DS is a homebrew camera application for Nintendo 3DS and 2DS consoles that offers advanced photography features and custom capture modes."
+      "description": "Polaris-3DS is a homebrew camera application for Nintendo 3DS and 2DS consoles that provides advanced photography features and custom capture modes."
     },
     "YegorTsyba/3dsMax-Scripts": {
       "relevant": false,
@@ -12359,7 +12359,7 @@
     },
     "journalrobrew/robrewupdate": {
       "relevant": true,
-      "description": "RoBrew is an online homebrew game for the Nintendo 3DS and Wii that enables players to build environments, use Lua scripting, and play together."
+      "description": "RoBrew is an online homebrew game for the Nintendo 3DS and Wii that allows players to build environments, use Lua scripting, and play together."
     },
     "sethfrnz33-droid/BrickBase": {
       "relevant": true,
@@ -12835,7 +12835,7 @@
     },
     "WarriorCrystal/Inviz3Dmals": {
       "relevant": true,
-      "description": "An unofficial native port of the PSP game Invizimals for the New Nintendo 3DS, utilizing a static recompiler to generate installable .cia files."
+      "description": "An unofficial native port of the PSP game Invizimals for the New Nintendo 3DS using a static recompiler to create installable CIA files."
     },
     "Tru3onYT/Randomon-by-Tru3": {
       "relevant": true,
@@ -12851,7 +12851,7 @@
     },
     "unowncollectables/Jak-and-Daxter-New3ds": {
       "relevant": true,
-      "description": "A native port of the PlayStation 2 game Jak and Daxter: The Precursor Legacy for the New Nintendo 3DS using OpenGOAL and citro3d."
+      "description": "A native port of the PlayStation 2 game Jak and Daxter: The Precursor Legacy for the New Nintendo 3DS utilizing OpenGOAL and citro3d."
     },
     "reanimus/firmftp": {
       "relevant": true,
@@ -13167,7 +13167,7 @@
     },
     "sp00nznet/clamshell": {
       "relevant": true,
-      "description": "Clamshell is a browser-based build of the Azahar Nintendo 3DS emulator, compiled with Emscripten to run homebrew .3dsx files directly in web pages."
+      "description": "Clamshell is a browser-based build of the Azahar Nintendo 3DS emulator compiled with Emscripten to run homebrew .3dsx files directly in web pages."
     },
     "SHMH-MCPs/max-mcp-releases": {
       "relevant": false,
@@ -13351,7 +13351,7 @@
     },
     "DarknessMetal7/Pokedex-3DS-edition": {
       "relevant": true,
-      "description": "A national Pok\u00e9dex application for the Nintendo 3DS offering a complete guide in Portuguese for all Pok\u00e9mon and their forms."
+      "description": "A national Pok\u00e9dex application for the Nintendo 3DS providing a complete guide in Portuguese for all Pok\u00e9mon and their forms."
     },
     "RSA000/rsa000.github.io": {
       "relevant": true,
@@ -13411,7 +13411,7 @@
     },
     "fvig2001/InputRedirectionClient3DS": {
       "relevant": true,
-      "description": "A Nintendo 3DS homebrew application that streams local console inputs and motion data over Wi-Fi to another 3DS system."
+      "description": "A Nintendo 3DS homebrew application designed to stream local console inputs and motion data over Wi-Fi to another 3DS system."
     },
     "meerok/3dstube": {
       "relevant": true,
@@ -13819,7 +13819,7 @@
     },
     "Tsaef/twitch-3ds": {
       "relevant": true,
-      "description": "A Twitch stream manager homebrew application for the Nintendo 3DS that displays live chat and stream controls across the dual screens."
+      "description": "A Twitch stream manager homebrew application for the Nintendo 3DS that utilizes the dual screens for live chat and stream controls."
     },
     "ergonomicdesignuz-sketch/PerfWall": {
       "relevant": false,
@@ -14955,7 +14955,7 @@
     },
     "affemitwaffe091/luma3ds-remote": {
       "relevant": true,
-      "description": "Luma3DS Remote is an unofficial modification of the Luma3DS custom firmware that adds a network remote-control server to Rosalina, accompanied by a Python command-line client for input simulation, screen capture, and file transfer."
+      "description": "Luma3DS Remote is an unofficial modification of the Luma3DS custom firmware that adds a network remote-control server to Rosalina with a Python CLI client for input simulation, screen capture, and file transfer."
     },
     "sthifen/lienzo": {
       "relevant": false,
@@ -14963,7 +14963,7 @@
     },
     "edwarly999plus/Cave-Story-3D-Spanish-Fan-Translation": {
       "relevant": true,
-      "description": "A Spanish fan translation project for the Nintendo 3DS game Cave Story 3D, designed to be loaded via LayeredFS."
+      "description": "A Spanish fan translation project for the Nintendo 3DS game Cave Story 3D, intended for use via LayeredFS."
     },
     "AnEntrypoint/awesome-github": {
       "relevant": false,
@@ -15063,7 +15063,7 @@
     },
     "bhuaysan/Okarina-RGDS": {
       "relevant": true,
-      "description": "Okarina-RGDS is a native clean-room runtime port of the Nintendo 3DS game The Legend of Zelda: Ocarina of Time 3D designed to run on Anbernic RG DS handheld devices."
+      "description": "Okarina-RGDS is a native clean-room runtime port of the Nintendo 3DS title The Legend of Zelda: Ocarina of Time 3D built to run on Anbernic RG DS handheld devices."
     },
     "unowncollectables/Ports-Builder": {
       "relevant": true,
@@ -15407,7 +15407,7 @@
     },
     "ievy3/Peel-3DS": {
       "relevant": true,
-      "description": "Peel 3DS is a standalone Nintendo 3DS emulator designed for resource-constrained handheld devices."
+      "description": "Peel 3DS is a standalone Nintendo 3DS emulator designed specifically for resource-constrained handheld devices."
     },
     "vjt/3ds-decrypt-cia": {
       "relevant": true,
@@ -16051,7 +16051,7 @@
     },
     "Akoi89/DQMJ3P-english-fixed": {
       "relevant": true,
-      "description": "An English fan translation and fix project for the Nintendo 3DS game Dragon Quest Monsters: Joker 3 Professional, provided as xdelta patches."
+      "description": "An English fan translation and fix project for the Nintendo 3DS game Dragon Quest Monsters: Joker 3 Professional, distributed as xdelta patches."
     },
     "PharmacistStar/3ds-max-setup": {
       "relevant": false,
@@ -16307,7 +16307,7 @@
     },
     "kyannon/gba-ds": {
       "relevant": true,
-      "description": "A Game Boy Advance emulator designed for dual-screen handhelds and devices with secondary screens, featuring tailored dual-screen layouts for specific games including Nintendo 3DS builds."
+      "description": "A Game Boy Advance emulator designed for dual-screen handhelds and devices with secondary screens, featuring tailored dual-screen layouts including Nintendo 3DS builds."
     },
     "bobberdolle1/DSiCitrus": {
       "relevant": true,
@@ -16967,7 +16967,7 @@
     },
     "kiyoshithekidd/Fantasy-Life-3DS-Save-Editor": {
       "relevant": true,
-      "description": "An on-device save editor for the game Fantasy Life on the Nintendo 3DS, designed to allow direct save editing on the handheld console."
+      "description": "An on-device save editor homebrew application for the Nintendo 3DS game Fantasy Life, allowing players to edit stats, names, and currency directly on the console."
     },
     "idkdjd/Android-3DS-CIA-Decryptor": {
       "relevant": true,
@@ -17047,7 +17047,7 @@
     },
     "YanSGod/AoT-3DS-Rendering-Fix": {
       "relevant": true,
-      "description": "A modding and IPS patching tool designed to fix graphical glitches and rendering issues in Attack on Titan Nintendo 3DS games when played on the Citra emulator."
+      "description": "A modding and IPS patching tool designed to fix graphical glitches, rendering issues, missing dialogue, and GPU errors in Attack on Titan Nintendo 3DS games when played on the Citra emulator."
     },
     "Vorlain/NintendoRecomp-AutoToolkits": {
       "relevant": true,
@@ -17235,7 +17235,7 @@
     },
     "Foxyplays610/-Zombie-Arcade-3DS": {
       "relevant": true,
-      "description": "A top-down zombie survival arcade homebrew game developed for the Nintendo 3DS, distributed in 3DSX and CIA formats."
+      "description": "A top-down zombie survival arcade homebrew game developed for the Nintendo 3DS and distributed in 3DSX and CIA formats."
     },
     "christianball123/azahar-rf-thor": {
       "relevant": true,
@@ -17279,7 +17279,7 @@
     },
     "toshibandz/SteadyStream": {
       "relevant": true,
-      "description": "SteadyStream is a two-part tool for the Nintendo 3DS and Windows that enables stable 60 FPS screen streaming with audio over Wi-Fi using the NTR-HR payload."
+      "description": "SteadyStream is a tool consisting of a Nintendo 3DS client and a Windows application that allows stable 60 FPS screen streaming with audio over Wi-Fi using the NTR-HR payload."
     },
     "Henriquehnnm/Epiphyllum_Neo": {
       "relevant": true,
@@ -17471,7 +17471,7 @@
     },
     "Visheon/Clamshell": {
       "relevant": true,
-      "description": "Clamshell is a Nintendo 3DS homebrew application that turns the handheld into a touchscreen remote and stream deck for Windows PCs, featuring status panels and an AI voice assistant."
+      "description": "Clamshell is a Nintendo 3DS homebrew application that transforms the handheld into a touchscreen remote and stream deck for Windows PCs, complete with status panels and an AI voice assistant."
     },
     "cmyksoda/MiiKit": {
       "relevant": false,
@@ -17583,7 +17583,7 @@
     },
     "gerrrciu/3dsteger.pl": {
       "relevant": true,
-      "description": "A web project associated with the Nintendo 3DS community, specifically hosting content for 3dsteger.pl."
+      "description": "A web project and community portal associated with the Nintendo 3DS community, hosting content for 3dsteger.pl."
     },
     "mu22le/cuhs-reader": {
       "relevant": true,
@@ -17939,7 +17939,7 @@
     },
     "meandmydawgcoco-collab/superstar-saga-pc": {
       "relevant": true,
-      "description": "A static recompilation project that ports the Nintendo 3DS game Mario & Luigi: Superstar Saga + Bowser's Minions to run natively on Windows with PC enhancements."
+      "description": "A static recompilation project that ports the Nintendo 3DS game Mario & Luigi: Superstar Saga + Bowser's Minions to run natively on Windows."
     },
     "ievy3/Peel-3DS-Achievements": {
       "relevant": true,
@@ -18019,7 +18019,7 @@
     },
     "DapperMickie/T3DS": {
       "relevant": true,
-      "description": "T3DS is a native Nintendo 3DS homebrew client that connects to T3 Code over Tailscale, enabling users to browse projects and participate in threads across both screens."
+      "description": "T3DS is a native Nintendo 3DS homebrew client that connects to T3 Code over Tailscale, allowing users to browse projects, participate in threads, and use remote controls across both screens."
     },
     "saentabolonov-creator/3dskebob": {
       "relevant": false,
@@ -18191,7 +18191,7 @@
     },
     "Avidalduck/slow-trail": {
       "relevant": true,
-      "description": "Slow Trail is an off-road homebrew game developed for the New Nintendo 3DS family that features a cozy valley drive."
+      "description": "Slow Trail is an off-road homebrew driving game developed specifically for the New Nintendo 3DS family."
     },
     "Britishgamer26/P3p3ds": {
       "relevant": true,
@@ -18215,7 +18215,7 @@
     },
     "connormatthewdouglas/pax-terminal": {
       "relevant": true,
-      "description": "A homebrew terminal application for the New Nintendo 3DS XL featuring the character Pax Calloway."
+      "description": "Pax Terminal is a homebrew terminal application for the New Nintendo 3DS XL featuring the character Pax Calloway."
     },
     "dougscodesontheloose/neon_flight-3dsim": {
       "relevant": false,
@@ -18235,7 +18235,7 @@
     },
     "robinKrykket/readDS": {
       "relevant": true,
-      "description": "readDS is an audiobook player homebrew application for the Nintendo 3DS, designed to be held sideways like a book with dual-screen support."
+      "description": "readDS is an audiobook player homebrew application for the Nintendo 3DS designed to be held sideways like a book with dual-screen support."
     },
     "AlienGurke/Advance-Menu": {
       "relevant": true,
@@ -18283,7 +18283,7 @@
     },
     "lucdubois/dq11-3ds-en-mods": {
       "relevant": true,
-      "description": "A collection of code patches and a CTRPluginFramework plugin for the Nintendo 3DS version of Dragon Quest XI to accompany the English fan translation."
+      "description": "A collection of code patches and a CTRPluginFramework plugin for the Nintendo 3DS version of Dragon Quest XI to support the English fan translation."
     },
     "ccwav/Vermillion3DS": {
       "relevant": true,
@@ -18427,7 +18427,7 @@
     },
     "LunarWerxs/SageThumbs-2k": {
       "relevant": true,
-      "description": "SageThumbs 2K is a Windows 11 shell extension written in Rust that provides Explorer thumbnails for hundreds of file formats."
+      "description": "A Windows 11 shell extension written in Rust that provides Explorer thumbnails for various file formats."
     },
     "Gatchh13/LOA": {
       "relevant": true,
@@ -18459,7 +18459,7 @@
     },
     "mooseymimes/Black3DS": {
       "relevant": true,
-      "description": "Black3DS is a native ARM11 port of Pok\u00e9mon Black for the Nintendo 3DS featuring stereo rendering, local wireless save transfers, and a Hard AI engine."
+      "description": "Black3DS is a native ARM11 port of Pok\u00e9mon Black for the Nintendo 3DS featuring stereo rendering and a Hard AI engine."
     },
     "3ds-larper/test-for-3ds-e-reader-": {
       "relevant": true,
@@ -18479,7 +18479,7 @@
     },
     "vinisuxz/Phantom360": {
       "relevant": true,
-      "description": "Phantom360 is a clean-room C++ reimplementation of classic Minecraft-era voxel gameplay optimized for legacy and constrained hardware, including the Nintendo 3DS."
+      "description": "Phantom360 is a C++ reimplementation of classic Minecraft-era voxel gameplay optimized for constrained and legacy hardware, including the Nintendo 3DS and Xbox 360."
     },
     "dhmetha/dqix3ds": {
       "relevant": true,
@@ -18511,7 +18511,7 @@
     },
     "AndreasChristianson/handheld-gaming-device": {
       "relevant": true,
-      "description": "A 3D-printed 3DS-style clamshell case designed for a homemade ESP32-based handheld gaming device."
+      "description": "A 3D-printed clamshell case styled after the Nintendo 3DS, designed for a homemade ESP32-based handheld gaming device."
     },
     "BulbaTrainerYT/RetroAchievements-for-3DS-Virtual-Console": {
       "relevant": true,
@@ -18519,11 +18519,11 @@
     },
     "WINDROID-EMU/RECOMP-MAJORAS-MASK-3DS-ANDROID": {
       "relevant": true,
-      "description": "A static recompiler that ports Nintendo 3DS games into native applications for operating systems like Android, macOS, Linux, and iOS."
+      "description": "A static recompiler project designed to port Nintendo 3DS games into native applications for various operating systems including Android, macOS, Linux, and iOS."
     },
     "adh64/Parallel3DS": {
       "relevant": true,
-      "description": "Parallel3DS is a port of the ParaLLEl N64 emulator specifically designed for the New Nintendo 3DS."
+      "description": "Parallel3DS is a port of the ParaLLEl N64 emulator specifically designed to run Nintendo 64 games on the New Nintendo 3DS."
     },
     "snake759494/aikatsu-my-no1-stage-3ds-korean-patch": {
       "relevant": true,
@@ -18555,11 +18555,11 @@
     },
     "idiout/Yu-": {
       "relevant": true,
-      "description": "IR Beam is a Nintendo 3DS homebrew application designed to record and transmit infrared signals using the console's built-in IR port and libctru."
+      "description": "IR Beam is a Nintendo 3DS homebrew application that uses the console's built-in infrared port to record and transmit IR remote control signals."
     },
     "Tazendo64/PrettaDS": {
       "relevant": true,
-      "description": "PrettaDS is a multi-console emulator and cloud suite for Android, Windows, and Linux that includes support for Nintendo 3DS, DS, DSi, and Game Boy Advance emulation."
+      "description": "PrettaDS is a multi-console emulator and cloud suite for Android, Windows, and Linux that features support for Nintendo 3DS, DS, DSi, and Game Boy Advance emulation."
     },
     "Muzaraar22/makalah1-citra-gaussian-splatting-compression": {
       "relevant": false,
@@ -18587,7 +18587,7 @@
     },
     "hamsterb0t/3ds-kor-feature-unlock": {
       "relevant": true,
-      "description": "A homebrew application for Korean Nintendo 3DS consoles that unlocks features like HOME Menu themes, badges, NNID settings, and Miiverse."
+      "description": "A homebrew application specifically designed for Korean Nintendo 3DS consoles to unlock region-locked or restricted features like HOME Menu themes, badges, NNID settings, and Miiverse."
     },
     "hamsterb0t/fontswap-3ds": {
       "relevant": true,
@@ -18651,7 +18651,7 @@
     },
     "sourmelee/ffseraph": {
       "relevant": true,
-      "description": "FFSeraph is a native C++ engine reimplementation for Final Fantasy Dimensions / Final Fantasy Legends that supports Windows, Linux, and experimental console ports."
+      "description": "FFSeraph is a native C++ engine reimplementation for Final Fantasy Dimensions / Final Fantasy Legends that supports Windows, Linux, and experimental console ports including the New 3DS."
     },
     "Dxrmy/gm14-x86_64": {
       "relevant": true,
@@ -18707,7 +18707,7 @@
     },
     "kirklandsig/h700-ports": {
       "relevant": true,
-      "description": "A repository providing native ports of Nintendo 3DS and Wii games (such as Mario Kart 7 and Super Smash Bros. Brawl) to run on Anbernic handhelds with the Allwinner H700 chip."
+      "description": "A repository that provides native ports of Nintendo 3DS and Wii games to run on Anbernic handhelds utilizing the Allwinner H700 chip."
     },
     "tanapi/3ds-vrm": {
       "relevant": true,
@@ -18764,6 +18764,202 @@
     "arSen-dot/Tugas-Besar-PCD-PECEDEYMBRO": {
       "relevant": false,
       "description": "A digital image processing college assignment implementing automated formal photo background replacement using MODNet, Otsu-morphology, and GrabCut."
+    },
+    "adh64/Dolphin3DS": {
+      "relevant": true,
+      "description": "Dolphin3DS is a homebrew port of the Dolphin GameCube and Wii emulator for the New Nintendo 3DS and New 2DS XL."
+    },
+    "Adriel-Alves-Moreira/scapists_3ds": {
+      "relevant": true,
+      "description": "An unofficial homebrew port of The Escapists for the Nintendo 3DS, written in C++17 using devkitARM, libctru, and citro2d."
+    },
+    "chr5122/GBARunner3-Slot2-Online": {
+      "relevant": true,
+      "description": "GBARunner3-Slot2-Online is a community fork of GBARunner3 for Nintendo DS/DS Lite and Nintendo 3DS that adds Game Boy Advance Slot-2 cartridge support, ROM loading from SD cards, and online/local multiplayer via native Wi-Fi."
+    },
+    "vollod/Universal3DHub": {
+      "relevant": false,
+      "description": "A Windows 3D bridge and AI copilot connecting DAZ Studio, Blender, 3ds Max, inZOI ModKit, Unreal Engine, and Unity for 3D asset management and pipeline automation."
+    },
+    "occiedaocelot/Slither3DS": {
+      "relevant": true,
+      "description": "Slither3DS is an unofficial port of the multiplayer game slither.io for the Nintendo 3DS, allowing users to play online against others using official servers."
+    },
+    "starboard-nx/albw-switch": {
+      "relevant": true,
+      "description": "An unofficial native Nintendo Switch port of The Legend of Zelda: A Link Between Worlds built using static recompilation of the original Nintendo 3DS game binaries."
+    },
+    "andrewseiverth/cast-3ds": {
+      "relevant": true,
+      "description": "Cast-3ds is a homebrew fishing game port for the Nintendo 3DS family of consoles, originally created as an engineering class project."
+    },
+    "xxxxskyxxx/BlackBoxRender": {
+      "relevant": false,
+      "description": "A GPU/CPU GI renderer plugin for 3ds Max 2023\u20132027."
+    },
+    "nzrbits/zakuro-alola-ps5": {
+      "relevant": true,
+      "description": "Zakuro Alola is a PS5 homebrew application that uses static recompilation and emulation to run Pok\u00e9mon Ultra Sun on a standard PlayStation 5 with DualSense touchpad support."
+    },
+    "robinKrykket/fifthTube": {
+      "relevant": true,
+      "description": "An unofficial YouTube client homebrew application for the Nintendo 3DS, forked from FourthTube."
+    },
+    "akn369/Refine-AI-ken": {
+      "relevant": false,
+      "description": "A plugin for 3ds Max, SketchUp, Revit, and Archicad that converts viewport captures into photorealistic renders using a ComfyUI workflow on RunningHub."
+    },
+    "ASAP177/warriors-way-save-editor": {
+      "relevant": true,
+      "description": "A standalone, browser-local save editor for the Warrior's Way game in Nintendo 3DS StreetPass Mii Plaza."
+    },
+    "3p1cball-code/eldorado-76": {
+      "relevant": false,
+      "description": "A 3D model and BeamNG.drive soft-body mod of a 1976 Cadillac Fleetwood Eldorado Convertible, originally created in 3ds Max and remodeled in Blender."
+    },
+    "occiedaocelot/OcciesNextbots": {
+      "relevant": true,
+      "description": "A homebrew game for the Nintendo 3DS inspired by Nico's Nextbots, where players run away from pursuing bots across various maps using both screens."
+    },
+    "Fjjorda/fw-3ds-port": {
+      "relevant": true,
+      "description": "A project focused on porting firmware or software to the Nintendo 3DS."
+    },
+    "YardworkLabs/sprinkler": {
+      "relevant": true,
+      "description": "Sprinkler is a collection of community console targets and packaging tools for the Backyard game engine, including official support for building games as .3dsx and .cia files on the Nintendo 3DS."
+    },
+    "ThatGirlLeyley/Borealis": {
+      "relevant": true,
+      "description": "Borealis is a patch and plugin manager for AuroraOS on the Nintendo 3DS, allowing users to install fixes and Aurora Menu plugins directly from their console."
+    },
+    "ThatGirlLeyley/Afterglow": {
+      "relevant": true,
+      "description": "Afterglow is a homebrew theme manager for AuroraOS on the Nintendo 3DS and 2DS, allowing users to browse, download, and apply themes from Themezer and ThemePlaza."
+    },
+    "ThatGirlLeyley/Borealis-Catalog": {
+      "relevant": true,
+      "description": "A catalog of patches and plugins for AuroraOS on the Nintendo 3DS, containing BPS patches and source code for system fixes."
+    },
+    "ThatGirlLeyley/Lighthouse": {
+      "relevant": true,
+      "description": "Lighthouse is a homebrew web-based file manager for the Nintendo 3DS running AuroraOS, allowing users to manage their SD card from any browser over Wi-Fi."
+    },
+    "turtle-insect/DQMTerry3D": {
+      "relevant": true,
+      "description": "A save data editor for the Nintendo 3DS game Dragon Quest Monsters: Terry's Wonderland 3D, built with C# and WPF."
+    },
+    "turtle-insect/DQM2IruRuka": {
+      "relevant": true,
+      "description": "A save editor tool for the Nintendo 3DS game Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key, built with C# and WPF."
+    },
+    "abid664/FC26-3Dsoccer-game": {
+      "relevant": false,
+      "description": "A soccer game project potentially related to FC26, though lacking clear evidence of being for the Nintendo 3DS console."
+    },
+    "Falioro/ykw3-re-data-map": {
+      "relevant": true,
+      "description": "A technical reverse-engineering data map and toolset for Yo-kai Watch 3 on the Nintendo 3DS, documenting file formats, RAM addresses, save encryption, and game mechanics."
+    },
+    "erluza/OCBHx3DS": {
+      "relevant": true,
+      "description": "OCBHx3DS is a native Nintendo 3DS port of the OptiCraft Heritage DS/DSi codebase, built using libctru and citro3d for Old and New 3DS hardware."
+    },
+    "mangoasan/sf2-3ds": {
+      "relevant": true,
+      "description": "An unofficial, native C/C++ port of Shadow Fight 2 built for the Nintendo 3DS family of systems, featuring 60 FPS gameplay and stereoscopic 3D support."
+    },
+    "superseb2105/BottleOS": {
+      "relevant": true,
+      "description": "BottleOS is a launcher for Crossover designed to mimic the look and feel of the Nintendo 3DS home menu."
+    },
+    "dipanshumourya7-collab/Corona-Render-Automation": {
+      "relevant": false,
+      "description": "An automation tool for Autodesk 3ds Max and Corona Renderer designed to streamline architectural visualization workflows."
+    },
+    "comadrejarottingitself/Manga3DS": {
+      "relevant": true,
+      "description": "Manga3DS is an experimental manga reader homebrew application for the Nintendo 3DS family of systems."
+    },
+    "DawGamingYT/TicTacToe-3DS": {
+      "relevant": true,
+      "description": "TicTacToe3DS is an online Wi-Fi and solo Tic-Tac-Toe homebrew game developed in C using citro2d for the Nintendo 3DS and 2DS consoles."
+    },
+    "feb-sh/3DS": {
+      "relevant": true,
+      "description": "An Android launcher app that mimics the Nintendo 3DS HOME Menu interface for dual-screen devices and retro gaming setups."
+    },
+    "DawGamingYT/Connect4-3DS": {
+      "relevant": true,
+      "description": "Connect4-3DS is a homebrew Connect 4 game for the Nintendo 3DS featuring online Wi-Fi multiplayer, solo play against an AI bot, and dual-screen controls."
+    },
+    "Ramalisprogramer/threelender": {
+      "relevant": false,
+      "description": "A browser-based 3D modeling, sculpting, and animation studio built with React, TypeScript, and Three.js."
+    },
+    "Falioro/ykw-re-data-map": {
+      "relevant": true,
+      "description": "A technical mapping and reverse-engineering documentation project for the European release of Yo-kai Watch 1 on the Nintendo 3DS, including Python tools and data analysis of formats, RAM addresses, and save files."
+    },
+    "Falioro/Yo-kai-Watch-2-Psychic-Specters-data-map": {
+      "relevant": true,
+      "description": "A technical reverse-engineering data map and toolset for Yo-kai Watch 2: Psychic Specters on the Nintendo 3DS, documenting file formats, memory addresses, and game mechanics."
+    },
+    "alexceend/tresigma": {
+      "relevant": true,
+      "description": "An unofficial Signal messaging client designed for the Nintendo 3DS, built in Rust and supporting homebrew execution via .3dsx, .cia, or .3ds formats."
+    },
+    "StepPhone/medarot-dual-kabuto-english": {
+      "relevant": true,
+      "description": "An unofficial English fan translation patch for the Nintendo 3DS game Medarot Dual: Kabuto Ver., delivered as a LayeredFS mod package for emulators like Azahar and modded hardware running Luma3DS."
+    },
+    "cedkechat01/Protarium-3DS-Patcher": {
+      "relevant": true,
+      "description": "A patching tool designed for the Nintendo 3DS homebrew project Protarium."
+    },
+    "cchschmch/3DScenes": {
+      "relevant": false,
+      "description": "A project involving 3D scenes or 3D model loading (potentially related to 3D Studio Max or general 3D graphics), not the Nintendo 3DS console."
+    },
+    "NuclleaR/fbi-sender": {
+      "relevant": true,
+      "description": "A desktop application that allows users to easily send .cia, .tik, .cetk, .3dsx, and DS games to a Nintendo 3DS running FBI Remote Install or an FTP server."
+    },
+    "gminustwo/recomp-force": {
+      "relevant": true,
+      "description": "A static recompilation project that turns Metroid Prime: Federation Force for the Nintendo 3DS into a native, single-screen PC game."
+    },
+    "oail-itera/itera-atmospheric-seeing-tools": {
+      "relevant": false,
+      "description": "A web-based local tool for calculating atmospheric seeing from star trail images, developed for the Itera Astronomical Observatory in Indonesia."
+    },
+    "nadilahumaira00/website_deteksi-kesegaran_ikan": {
+      "relevant": false,
+      "description": "A website application for detecting fish freshness using digital image processing and machine learning."
+    },
+    "hanifan2006/Pembangkit_Citra_DDA": {
+      "relevant": false,
+      "description": "A repository titled Pembangkit_Citra_DDA whose purpose is unclear from the available metadata."
+    },
+    "hanifan2006/pembangkit-citra-dda": {
+      "relevant": false,
+      "description": "A repository with no clear connection to the Nintendo 3DS ecosystem."
+    },
+    "Faraby23/lowlight-retinexformer-dexter": {
+      "relevant": false,
+      "description": "A Streamlit web application for low-light image denoising using the Retinexformer deep learning architecture as part of a university final project."
+    },
+    "sefriadiahmad/belajar-pengolahan-citra": {
+      "relevant": false,
+      "description": "A repository for digital image processing learning materials."
+    },
+    "orangkaya1234/deteksiairsungai": {
+      "relevant": false,
+      "description": "A river water detection project that uses image processing methods."
+    },
+    "Trifebri3/Reduksi-Noise-Citra-Low-Light": {
+      "relevant": false,
+      "description": "A deep learning-based research repository and web application for low-light image noise reduction and restoration using PyTorch and ONNX Runtime."
     }
   }
 }
