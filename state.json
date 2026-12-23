@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T20:41:32Z",
+  "last_run": "2026-12-23T01:03:52Z",
   "repos": {
     "cftrreanor/3ds": {
       "relevant": false,
@@ -443,7 +443,7 @@
     },
     "vitorjordao/Trino": {
       "relevant": true,
-      "description": "A cross-platform game engine written in Rust that enables developers to target the Nintendo 3DS, Nintendo 64, and PC from a single codebase."
+      "description": "A cross-platform game engine written in Rust that allows developers to target the Nintendo 3DS, Nintendo 64, and PC from a single codebase."
     },
     "ethancawse/undertale-3ds": {
       "relevant": true,
@@ -511,7 +511,7 @@
     },
     "Ryan3DSMods/Sims3DS": {
       "relevant": true,
-      "description": "Sims3DS is an unofficial native port of The Sims (2000) Complete Collection for the New Nintendo 3DS, featuring dual-screen support and all expansions."
+      "description": "Sims3DS is an unofficial native port of The Sims (2000) Complete Collection for the Nintendo 3DS family of systems."
     },
     "luokerenx4/ludens-3ds-driver": {
       "relevant": true,
@@ -555,7 +555,7 @@
     },
     "Faveing2/th06-3ds-native": {
       "relevant": true,
-      "description": "A native Nintendo 3DS port of the Touhou 6 PC decompilation utilizing the Citro3d graphics library."
+      "description": "A native Nintendo 3DS port of the Touhou 6 PC decompilation using the Citro3d graphics library."
     },
     "tayyab3245/game-stash": {
       "relevant": true,
@@ -2023,7 +2023,7 @@
     },
     "EzequielLuppino/Star3D": {
       "relevant": true,
-      "description": "Star3D is an unofficial port of a 2002 GameCube adventure game for the New Nintendo 3DS, developed using its decompilation and the custom Stellaris engine."
+      "description": "Star3D is an unofficial port of a 2002 GameCube adventure game for the New Nintendo 3DS, built using its decompilation and the custom Stellaris engine."
     },
     "motitschka/Game37": {
       "relevant": false,
@@ -2567,7 +2567,7 @@
     },
     "weeniemount/googleballs-app": {
       "relevant": true,
-      "description": "A cross-platform port of a 2010 Google Doodle game that supports multiple platforms including the Nintendo 3DS."
+      "description": "A cross-platform port of a 2010 Google Doodle game that supports multiple platforms, including the Nintendo 3DS."
     },
     "3DS-CLG/3DS": {
       "relevant": false,
@@ -11087,7 +11087,7 @@
     },
     "scarletnx/amberlith": {
       "relevant": true,
-      "description": "Amberlith is a multi-platform testing and benchmarking program designed to compare console and emulator behavior, providing builds for the Nintendo 3DS in 3DSX format."
+      "description": "Amberlith is a multi-platform testing and benchmarking program that compares console and emulator behavior, providing builds for the Nintendo 3DS in 3DSX format."
     },
     "comaro-sudo/MMBN-Decomp": {
       "relevant": true,
@@ -11363,7 +11363,7 @@
     },
     "FantasticDima/Panama": {
       "relevant": true,
-      "description": "Panama is a homebrew application for the Nintendo 3DS that acts as a J2ME Loader, allowing users to run classic Java games and applications."
+      "description": "Panama is a homebrew application for the Nintendo 3DS that functions as a J2ME Loader to run classic Java games and applications."
     },
     "VanarTechlab/Golden-Balloon-3DS": {
       "relevant": true,
@@ -12315,7 +12315,7 @@
     },
     "tr1p0p/Pokemon-Pinball-R-B-3DS-Port": {
       "relevant": true,
-      "description": "A native Nintendo 3DS port of Pok\u00e9mon Pinball: Ruby & Sapphire that recompiles the game's C sources to run natively at 60 fps across both screens."
+      "description": "A native Nintendo 3DS port of Pok\u00e9mon Pinball: Ruby & Sapphire that recompiles the game's C sources to run at 60 fps across both screens."
     },
     "smelvinmelvin/King-Von-3DS-Stuff": {
       "relevant": true,
@@ -12351,7 +12351,7 @@
     },
     "MajorLOL/AIPlaysAll": {
       "relevant": true,
-      "description": "An automated controller input and Pok\u00e9mon Automation tool designed for the Nintendo Switch and mobile platforms."
+      "description": "An automated controller input and Pok\u00e9mon automation tool primarily designed for the Nintendo Switch and mobile platforms."
     },
     "goyagoya2986/Tricord-3rd": {
       "relevant": true,
@@ -13387,7 +13387,7 @@
     },
     "flashporter/flashporter": {
       "relevant": true,
-      "description": "Flashporter is a toolset and runtime designed to translate Adobe Flash ActionScript 3 games into C for execution on the Nintendo 3DS."
+      "description": "Flashporter is a toolset and runtime designed to translate Adobe Flash ActionScript games into C for execution on the Nintendo 3DS."
     },
     "Perrodevs/Perrodevs": {
       "relevant": false,
@@ -16067,7 +16067,7 @@
     },
     "aruantec/AES_Oxide": {
       "relevant": true,
-      "description": "AES Oxide is a multi-system emulation frontend and multimedia player written in Rust that includes a built-in Nintendo 3DS core called AruanNEX."
+      "description": "AES Oxide is a multi-system emulation frontend and multimedia player written in Rust that features a built-in Nintendo 3DS core named AruanNEX."
     },
     "pakinimo/daisylite": {
       "relevant": true,
@@ -16075,7 +16075,7 @@
     },
     "aruantec/AES_NEX": {
       "relevant": true,
-      "description": "A standalone library crate written in Rust that provides clean-room Nintendo console emulator cores, including support for the Nintendo 3DS."
+      "description": "A standalone Rust library crate that provides clean-room Nintendo console emulator cores, featuring support for the Nintendo 3DS."
     },
     "Scouted444/FLDS": {
       "relevant": true,
@@ -16619,7 +16619,7 @@
     },
     "enzoleite78-svg/GameModeSync": {
       "relevant": true,
-      "description": "GameModeSync is a multi-platform save synchronization tool that supports Windows, Steam Deck, RetroArch, and the Nintendo 3DS via cloud storage and local networks."
+      "description": "GameModeSync is a multi-platform save synchronization tool that supports Windows, Steam Deck, RetroArch, and the Nintendo 3DS."
     },
     "3dsarchs/3ds-workspace-cleanup": {
       "relevant": false,
@@ -16819,7 +16819,7 @@
     },
     "lilmik/shin-rebuild": {
       "relevant": true,
-      "description": "A C++17 recreation of the classic Crayon Shin-Chan side-scrolling platformer game with multi-platform support, including the Nintendo 3DS."
+      "description": "A C++17 multi-platform recreation of the classic Crayon Shin-Chan side-scrolling platformer game, with support for the Nintendo 3DS alongside other platforms."
     },
     "soraxiom-source/retrocartlan": {
       "relevant": true,
@@ -17471,7 +17471,7 @@
     },
     "Visheon/Clamshell": {
       "relevant": true,
-      "description": "Clamshell is a Nintendo 3DS homebrew application that turns the handheld into a touchscreen remote and stream deck for Windows PCs, featuring status panels and an AI voice assistant."
+      "description": "Clamshell is a Nintendo 3DS homebrew application that turns the handheld into a touchscreen remote and stream deck for Windows PCs."
     },
     "cmyksoda/MiiKit": {
       "relevant": false,
@@ -17863,7 +17863,7 @@
     },
     "IkerPlays/Iker-s-Music-Player": {
       "relevant": true,
-      "description": "A native multi-platform music player written in Rust and C with a dedicated Nintendo 3DS homebrew version featuring background playback support."
+      "description": "A native multi-platform music player written in Rust and C with a dedicated Nintendo 3DS homebrew version supporting background playback."
     },
     "eternal-mu/os": {
       "relevant": true,
@@ -18059,7 +18059,7 @@
     },
     "sinjunyoung/Omega": {
       "relevant": true,
-      "description": "Omega is a multi-system emulator frontend for Android inspired by Delta, supporting various consoles including the Nintendo 3DS through emulation cores."
+      "description": "Omega is a multi-system emulator frontend for Android inspired by Delta, supporting various consoles including the Nintendo 3DS."
     },
     "Larvouu/RetroPal": {
       "relevant": true,
@@ -18427,7 +18427,7 @@
     },
     "LunarWerxs/SageThumbs-2k": {
       "relevant": true,
-      "description": "A Windows 11 shell extension written in Rust that provides Explorer thumbnails for various file formats."
+      "description": "A Windows shell extension written in Rust that provides Explorer thumbnails and utility features like screen recording and screenshots for various file formats."
     },
     "Gatchh13/LOA": {
       "relevant": true,
@@ -18519,7 +18519,7 @@
     },
     "WINDROID-EMU/RECOMP-MAJORAS-MASK-3DS-ANDROID": {
       "relevant": true,
-      "description": "A static recompiler project designed to port Nintendo 3DS games, specifically Majora's Mask 3D, into native applications for operating systems like Android, macOS, Linux, and iOS."
+      "description": "A static recompiler project aimed at porting Nintendo 3DS games, such as Majora's Mask 3D, into native applications for Android, macOS, Linux, and iOS."
     },
     "adh64/Parallel3DS": {
       "relevant": true,
@@ -18767,7 +18767,7 @@
     },
     "adh64/Dolphin3DS": {
       "relevant": true,
-      "description": "Dolphin3DS is a homebrew port of the Dolphin GameCube and Wii emulator for the New Nintendo 3DS and New 2DS XL."
+      "description": "Dolphin3DS is a homebrew port of the Dolphin GameCube and Wii emulator tailored for the New Nintendo 3DS and New 2DS XL systems."
     },
     "Adriel-Alves-Moreira/scapists_3ds": {
       "relevant": true,
@@ -19035,7 +19035,7 @@
     },
     "haritos90/universal-homebrew-info": {
       "relevant": true,
-      "description": "A metadata collection and table builder tool designed for Nintendo 3DS homebrew apps, sourcing data from Universal-DB to support Universal-Updater clients."
+      "description": "A metadata collection and table builder tool designed for Nintendo 3DS homebrew apps, which sources data from Universal-DB to support Universal-Updater clients."
     },
     "ShuZhongQiang/3DStagePhotoWall": {
       "relevant": false,
@@ -19107,7 +19107,7 @@
     },
     "ethangregk-ops/halcyon-the-Windows-remake-for-the-3ds": {
       "relevant": true,
-      "description": "Halcyon is an original 90s-style desktop operating system and bare-metal firmware for the Nintendo 3DS that runs without Horizon OS, featuring its own web browser, email, and programs."
+      "description": "Halcyon is an original 90s-style desktop operating system and bare-metal firmware for the Nintendo 3DS that runs without Horizon OS."
     },
     "Gyninn/3DS-Chunker-Web-Edition": {
       "relevant": true,
@@ -19323,7 +19323,7 @@
     },
     "SilvioSFS/TouEmu-MultiConsoles-emulator": {
       "relevant": true,
-      "description": "TouEmu is a multi-console emulator written in Java for Linux, Windows, and Android that includes experimental support for Nintendo 3DS alongside other systems."
+      "description": "TouEmu is a multi-console emulator written in Java for Linux, Windows, and Android that includes experimental support for the Nintendo 3DS alongside other systems."
     },
     "lazbutton/TakoTakt-DS": {
       "relevant": true,
@@ -19351,7 +19351,7 @@
     },
     "ByteOSDev/3DSML": {
       "relevant": true,
-      "description": "A multipurpose loader application and utility collection designed for the original and New Nintendo 3DS consoles, featuring a two-screen interface inspired by the system menus."
+      "description": "A multipurpose loader application and utility collection designed for the original and New Nintendo 3DS consoles, featuring a two-screen interface inspired by system menus."
     },
     "juliajohannesen/pico8-virtual-console": {
       "relevant": true,
@@ -19367,11 +19367,11 @@
     },
     "wSedlacek/boundless-vol-2": {
       "relevant": true,
-      "description": "A unified monorepo for Pok\u00e9mon Boundless Black 2, including a reproducible NDS build pipeline, a native New 3DS port with widescreen support, and an interactive web strategy guide."
+      "description": "A unified monorepo for Pok\u00e9mon Boundless Black 2 featuring a native New 3DS port with widescreen support alongside the NDS version and web guide."
     },
     "Yota1430/3gxStore": {
       "relevant": true,
-      "description": "A Nintendo 3DS homebrew application designed for discovering, downloading, and managing 3gx plugins directly on the console."
+      "description": "A Nintendo 3DS homebrew application for discovering, downloading, and managing 3gx plugins directly on the console."
     },
     "SoyMrClement/evangelion-girlfriend-of-steel-3ds": {
       "relevant": true,
@@ -19600,6 +19600,46 @@
     "vijaysanthuru2007-cyber/Citra-Co-website-2": {
       "relevant": false,
       "description": "A website for an independent brand or project named Citra & Co., consisting of HTML, CSS, and JavaScript files."
+    },
+    "denisxavier701-source/marimbondo-3ds": {
+      "relevant": true,
+      "description": "A homebrew project or application developed for the Nintendo 3DS."
+    },
+    "Lazy-BOT19/xmb-3ds": {
+      "relevant": true,
+      "description": "XMB3DS is a CrossMediaBar (XMB)-inspired homebrew launcher for the Nintendo 3DS family featuring hardware-accelerated 60 FPS rendering, a dynamic wave and theme engine, and support for launching 3DS titles, DS cartridges, and 3DSX/NDS files."
+    },
+    "wgsgmilo-bit/WinDS-3DS": {
+      "relevant": true,
+      "description": "WinDS 95 is a retro Windows 95/98-style desktop environment homebrew application for the Nintendo 3DS, featuring a taskbar, start menu, window management, read-only file manager, and notepad."
+    },
+    "the1leon98/3ds-ai-deck": {
+      "relevant": true,
+      "description": "A homebrew application and companion Python bridge for the Nintendo 3DS that turns the console into a status monitor and touch remote control for Claude Code on Windows."
+    },
+    "SloppyTheClown/DBFusions-Recomp": {
+      "relevant": true,
+      "description": "A static recompilation project that brings the Nintendo 3DS game Dragon Ball Fusions to Windows as a native application with a mod loader and save editor."
+    },
+    "graypfroot/eff1gy-bytte": {
+      "relevant": true,
+      "description": "A desktop tool built with Electron and React that allows Pok\u00e9mon trading between save files for emulators and hardware, including Nintendo 3DS and Switch generations."
+    },
+    "NathaTheLion/NathasReader": {
+      "relevant": true,
+      "description": "LionDen (formerly Natha's Reader) is a Nintendo 3DS homebrew application that functions as both a manga reader and an anime player."
+    },
+    "mrthszr0/habitus": {
+      "relevant": true,
+      "description": "Habit3DS is a comprehensive productivity and habit tracking homebrew application designed from scratch for the Nintendo 3DS, featuring a stationery aesthetic, vocabulary flashcards, an agenda, Markdown notes, and a focus timer."
+    },
+    "toxicUnicorn/nds-nx": {
+      "relevant": true,
+      "description": "A static recompilation tool that converts Nintendo DS games into native Nintendo Switch homebrew programs, built on concepts originating from the 3ds-nx project."
+    },
+    "sitiaisahamanda27-dev/P12_Perbandingan_CItra": {
+      "relevant": false,
+      "description": "A university computer vision practical assignment repository focusing on Convolutional Neural Networks (CNN) and Transfer Learning for plant leaf classification."
     }
   }
 }
